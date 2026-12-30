@@ -13,7 +13,7 @@ import os
 import sys
 import time
 
-from agent import ask, tracing
+from agent import ask, check_key, tracing
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -45,7 +45,6 @@ async def main(ids):
 
 
 if __name__ == "__main__":
-    if not os.environ.get("OPENAI_API_KEY"):
-        sys.exit("Set OPENAI_API_KEY in .env (copy .env.example to .env first).")
+    check_key()
     tracing()
     asyncio.run(main(sys.argv[1:]))

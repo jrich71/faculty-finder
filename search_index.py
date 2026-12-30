@@ -7,7 +7,7 @@ How we split, and why: each passage should answer one question on its own.
     profiles          by section; publication titles in groups of 10, without author lists
     funding calls     about 180 words with a 40-word overlap, labelled with the page or heading
     talks             about 60 seconds with a 15-second overlap, keeping a link every few seconds
-Search combines meaning (embeddings in Qdrant) with exact words (BM25), so names and acronyms are found.
+Search combines meaning (embeddings made on this computer, stored in Qdrant) with exact words (BM25), so names and acronyms are found.
 """
 
 import glob
@@ -24,7 +24,7 @@ load_dotenv()
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS, VIDEOS = os.path.join(HERE, "data", "docs"), os.path.join(HERE, "data", "videos")
 INDEX = os.path.join(HERE, "data", "index")
-EMBED = os.environ.get("EMBED_MODEL", "text-embedding-3-small")
+EMBED = os.environ.get("EMBED_MODEL", "BAAI/bge-small-en-v1.5")
 
 
 def words(text):
@@ -128,12 +128,16 @@ def load_passages():
     return out
 
 
-def embed(texts):
-    from openai import OpenAI
-    client, vectors = OpenAI(), []
-    for i in range(0, len(texts), 200):
-        vectors += [d.embedding for d in client.embeddings.create(model=EMBED, input=texts[i:i + 200]).data]
-    return vectors
+@lru_cache(1)
+def embedder():
+    from fastembed import TextEmbedding
+    return TextEmbedding(EMBED)
+
+
+def embed(texts, query=False):
+    """Runs on this computer: no key, no cost, and nothing is sent anywhere."""
+    model = embedder()
+    return [v.tolist() for v in (model.query_embed(texts) if query else model.embed(texts, batch_size=32))]
 
 
 @lru_cache(1)
@@ -149,12 +153,17 @@ def store():
     return client, passages, counts, df
 
 
-def search(query, kind, k=8, per_file=3):
+GROUPS = {"partners": ("ighs-global",), "profiles": ("profile-",), "calls": ("evah-", "unitaid-")}
+
+
+def search(query, kind, k=8, per_file=3, group=""):
     from qdrant_client import models
     client, passages, counts, df = store()
     only = models.Filter(must=[models.FieldCondition(key="kind", match=models.MatchValue(value=kind))])
-    by_meaning = [p.id for p in client.query_points("passages", query=embed([query])[0], query_filter=only, limit=40).points]
-    pool = [i for i, p in passages.items() if p["kind"] == kind]
+    by_meaning = [p.id for p in client.query_points("passages", query=embed([query], query=True)[0], query_filter=only, limit=len(passages)).points]
+    pool = [i for i, p in passages.items() if p["kind"] == kind and p["file"].startswith(GROUPS.get(group, ("",)))]
+    allowed = set(pool)
+    by_meaning = [i for i in by_meaning if i in allowed][:40]
     average = sum(sum(counts[i].values()) for i in pool) / len(pool)
 
     def bm25(i):

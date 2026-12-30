@@ -17,6 +17,7 @@ import sys
 import requests
 from dotenv import load_dotenv
 from google.adk import Agent
+from google.adk.models.google_llm import Gemini
 from google.adk.models.lite_llm import LiteLlm
 from google.adk.runners import InMemoryRunner
 from google.adk.tools.mcp_tool import McpToolset, StdioConnectionParams
@@ -28,7 +29,16 @@ from search_index import search
 
 load_dotenv()
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODEL = LiteLlm(model=os.environ.get("MODEL", "openai/gpt-5.6-luna"))
+MODEL_NAME = os.environ.get("MODEL", "gemini-flash-latest")
+# A name with a slash (openai/...) goes through LiteLLM. Otherwise it is Gemini, which waits and retries when busy.
+MODEL = LiteLlm(model=MODEL_NAME) if "/" in MODEL_NAME else Gemini(
+    model=MODEL_NAME, retry_options=types.HttpRetryOptions(attempts=5, initial_delay=5, max_delay=60))
+
+
+def check_key():
+    key = "GOOGLE_API_KEY" if "/" not in MODEL_NAME else MODEL_NAME.split("/")[0].upper() + "_API_KEY"
+    if not os.environ.get(key):
+        sys.exit(f"Set {key} in .env first.")
 
 
 def tracing():
@@ -46,12 +56,14 @@ def tracing():
 
 # ---------------------------------------------------------------- documents and videos
 
-def search_docs(query: str) -> str:
+def search_docs(query: str, group: str = "all") -> str:
     """Search funding calls, UCSF researcher profiles and the list of IGHS global partners.
 
+    group: "partners" (IGHS global partners), "profiles" (UCSF researchers), "calls" (funding calls) or "all".
+    When looking for people, search "partners" and "profiles" separately: long profiles crowd out short partner bios.
     Returns the best passages, each with its file name and section. Search for one topic or person at a time."""
     try:
-        hits = search(query, "doc")
+        hits = search(query, "doc", group=group)
     except Exception as error:
         return f"Search error: {type(error).__name__}: {error}"
     return "\n\n".join(f"[{h['file']} | {h['section']} | {h['link']}]\n{h['text']}" for h in hits) or "No results found."
@@ -166,8 +178,7 @@ async def ask(question: str) -> dict:
 
 
 if __name__ == "__main__":
-    if not os.environ.get("OPENAI_API_KEY"):
-        sys.exit("Set OPENAI_API_KEY in .env (copy .env.example to .env first).")
+    check_key()
     tracing()
     result = asyncio.run(ask(" ".join(sys.argv[1:]) or "What tables do I have?"))
     for step in result["steps"]:
