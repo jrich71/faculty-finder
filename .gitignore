@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+data/app.db
+
+# faculty-finder: original faculty files stay on Google Drive and this Mac
+data/source/
+.DS_Store
+.vscode/
