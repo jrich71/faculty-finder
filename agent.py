@@ -29,7 +29,7 @@ from google.genai import types
 from mcp import StdioServerParameters
 
 from checks import MAX_WEB, MIN_WEB, check_status, same_search, score_team
-from search_index import search
+from search_index import overviews, search
 
 load_dotenv()
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -73,14 +73,17 @@ def tracing():
 
 # ---------------------------------------------------------------- documents and videos
 
-def search_docs(query: str, group: str = "all") -> str:
+def search_docs(query: str, group: str = "all", call: str = "") -> str:
     """Search funding calls, UCSF researcher profiles and the list of IGHS global partners.
 
     group: "partners" (IGHS global partners), "profiles" (UCSF researchers), "calls" (funding calls) or "all".
+    call: "EVAH" or "Unitaid", to search only that funding call. Always set it for a question about one call, and leave
+    the funder's name out of the query.
     When looking for people, search "partners" and "profiles" separately: long profiles crowd out short partner bios.
     Returns the best passages, each with its file name and section. Search for one topic or person at a time."""
     try:
-        hits = search(query, "doc", group=group)
+        hits = search(query, "doc", group=group, call=call)
+        hits += overviews(hits, set())
     except Exception as error:
         return f"Search error: {type(error).__name__}: {error}"
     return "\n\n".join(f"[{h['file']} | {h['section']} | {h['link']}]\n{h['text']}" for h in hits) or "No results found."
@@ -90,14 +93,16 @@ def find_people(requirements: list[str]) -> str:
     """Find people for a funding call. Always use this to suggest people or a team.
 
     requirements: 3 to 6 short phrases, one idea in each, for the expertise the call needs, such as "tuberculosis care".
+    Never a location or a rule on who may lead: those are not expertise.
     For each requirement it searches IGHS global partners first, then UCSF profiles, then recorded talks."""
-    out = []
+    out, seen = [], set()
     try:
         for need in requirements[:6]:
             out.append(f"##### REQUIREMENT: {need}")
             for label, hits in (("GLOBAL PARTNERS", search(need, "doc", k=5, group="partners")),
                                 ("UCSF PROFILES", search(need, "doc", k=5, per_file=1, group="profiles"))):
                 out.append(f"--- {label}")
+                hits += overviews(hits, seen)
                 out += [f"[{h['file']} | {h['section']} | {h['link']}]\n{h['text']}" for h in hits]
             out.append("--- TALKS (the speakers are candidates too)")
             for h in search(need, "video", k=2, per_file=1):
@@ -194,8 +199,8 @@ Naming sources
 - When an answer uses more than one kind of source, say which part came from which.
 
 Suggesting people
-- Search the call twice: once for the expertise it requires, and once for who is eligible to lead, including any
-  rule on location or budget share. State that rule in your answer, with its source.
+- Search the call twice, with call set: once for the expertise it requires, and once for "leadership, location and
+  budget share". Rules from one call never apply to another. State that rule in your answer, with its source.
 - Then call find_people with those requirements, and score_team with every good match from its results: global
   partners, UCSF people and talk speakers. Match one person to several requirements when the evidence is
   there, with a different quote for each that mentions that requirement. Fix rejected matches, and add anyone

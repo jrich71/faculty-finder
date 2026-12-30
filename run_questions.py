@@ -24,10 +24,10 @@ async def main(ids):
         sys.exit("No questions.json yet: run `cp questions.example.json questions.json`, then write your own.")
     questions = json.load(open(path))
     questions = [q for q in questions if not ids or q["id"] in ids]
-    one_at_a_time = asyncio.Semaphore(1)          # keeps us under the free limit
+    slots = asyncio.Semaphore(int(os.environ.get("AT_ONCE", "1")))      # 1 suits the free plan; more needs billing
 
     async def run(q):
-        async with one_at_a_time:
+        async with slots:
             r = await ask(q["question"])            # a model error is recorded as failed; it never stops the run
             print(f"{q['id']} {r['status']} · {r['model']} · tools: {', '.join(s['tool'] for s in r['steps']) or 'none'}", flush=True)
             return {**q, **r}

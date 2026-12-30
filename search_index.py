@@ -156,12 +156,35 @@ def store():
 GROUPS = {"partners": ("ighs-global",), "profiles": ("profile-",), "calls": ("evah-", "unitaid-")}
 
 
-def search(query, kind, k=8, per_file=3, group="", speaker=""):
+def calls_named(text):
+    """The funding calls a text names, by funder, such as {"unitaid-"}."""
+    return {c for c in GROUPS["calls"] if c.strip("-") in words(text)}
+
+
+def overviews(hits, seen):
+    """The overview of each person whose profile is in the results, unless already shown."""
+    out = []
+    for name in dict.fromkeys(h["file"] for h in hits if h["file"].startswith("profile-")):
+        for p in store()[1].values():
+            if p["file"] == name and p["section"] == "overview" and p["text"] not in seen and p not in hits:
+                seen.add(p["text"])
+                out.append(p)
+    return out
+
+
+def search(query, kind, k=8, per_file=3, group="", speaker="", call=""):
     from qdrant_client import models
     client, passages, counts, df = store()
     only = models.Filter(must=[models.FieldCondition(key="kind", match=models.MatchValue(value=kind))])
     by_meaning = [p.id for p in client.query_points("passages", query=embed([query], query=True)[0], query_filter=only, limit=len(passages)).points]
     pool = [i for i, p in passages.items() if p["kind"] == kind and p["file"].startswith(GROUPS.get(group, ("",)))]
+    named = calls_named(call) or calls_named(query)
+    if named:        # never mix one funder's rules with another's
+        others = tuple(set(GROUPS["calls"]) - named)
+        pool = [i for i in pool if not passages[i]["file"].startswith(others)]
+    if call and calls_named(call):
+        pool = [i for i in pool if passages[i]["file"].startswith(tuple(named))] or pool
+        per_file = k
     if speaker:      # only that person's talks, if we have any
         last = words(speaker)[-1:]
         pool = [i for i in pool if last and last[0] in words(passages[i].get("speaker", ""))] or pool

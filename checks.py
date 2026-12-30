@@ -10,6 +10,8 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
+from search_index import GROUPS, calls_named
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 EVIDENCE = ("work", "stated", "keyword")
 MIN_WEB, MAX_WEB = 2, 4        # web searches needed before "Not found", and the most allowed for one question
@@ -119,7 +121,7 @@ def overlooked_partners(requirements, people):
         needs = [r for r in requirements if (words := [w for w in plain(r).split() if w not in GENERAL])
                  and all(on_topic(w, entry) for w in words)]
         if needs and plain(name) not in people:
-            out.append((-len(needs), f"{name} (for: {', '.join(needs)})"))
+            out.append((-len(needs), f"{name} (for: {', '.join(needs)}). Entry: {lines[i + 3]}"))
     return [text for _, text in sorted(out)[:5]]
 
 
@@ -235,6 +237,8 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
     urls = {u.rstrip(".,;:)]}>*_\"'") for u in re.findall(r"https?://[^\s)\]>\"|]+", answer)}
     problems += [f"link not in any result: {u}" for u in urls if u not in body]
     files = set(re.findall(r"\b((?:profile|evah|unitaid|ighs)-[\w.-]*?\w)(?:\.txt)?(?=[^\w.-]|\.?(?:\s|$)|\.txt)", answer))
+    made_up = {f for f in re.findall(r"\b((?:profile|evah|unitaid|ighs)-[\w.-]*?\w\.txt)\b", answer) if f not in sources()}
+    problems += [f"no such file: {f}" for f in sorted(made_up)]
     files = {f.removesuffix(".txt") for f in files if f.removesuffix(".txt") + ".txt" in sources() or f.endswith(".txt")}
     problems += [f"file not in any result: {f}" for f in files if f not in body]
     if not urls and not files:
@@ -254,6 +258,10 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
     for number in sorted(set(re.findall(r"\d+(?:\.\d+)?", text.replace(",", "")))):
         if len(number) > 1 and number not in have:
             problems.append(f"number not in any result: {number}")
+    asked_about = calls_named(question)
+    wrong_call = sorted(f for f in files if asked_about and f.startswith(GROUPS["calls"]) and not f.startswith(tuple(asked_about)))
+    if wrong_call:
+        problems.append("it used another call's document: " + ", ".join(wrong_call))
     if errors:
         problems.append("a tool failed: " + ", ".join(sorted(set(errors))))
     if any(s["tool"] == "find_people" for s in steps):
