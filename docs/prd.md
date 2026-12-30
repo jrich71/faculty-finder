@@ -51,13 +51,16 @@ This depends on what kind of evidence we hold, not on a proportion or a number o
 
 | Label | Rule |
 |---|---|
-| Full profile | We hold the person's UCSF profile, and it lists at least one grant or publication |
-| Insufficient profile | Anything else, such as a brief bio only |
+| Full profile | We hold the person's UCSF profile, and it lists at least one RELEVANT grant or publication |
+| Insufficient profile | Anything else, such as a brief bio only, or a UCSF profile with no relevant grant or publication |
 
-- **Why this rule:** 3 points need evidence shown in someone's work. Without a list of grants or publications, a
+- **Relevant** means the grant or publication relates to at least one requirement of the funding opportunity. So the
+  same person can be "full" for one opportunity and "insufficient" for another.
+- **Why this rule:** 3 points need evidence shown in someone's work. Without a relevant grant or publication, a
   person can earn 3 points only from a recorded talk. Otherwise the most they can get is 2 for each requirement.
 - **What it does not mean:** "insufficient" describes the information we hold, not the person's experience.
-- **As of Dec 30, 2026:** 8 UCSF researchers have full profiles. The 31 global partners have bios of 34 to 71 words.
+- **As of Dec 30, 2026:** we hold UCSF profiles with grants or publications for 8 researchers, so only they
+  can be "full". The 31 global partners have bios of 34 to 71 words.
 
 ## Example
 A researcher gives it the EVAH call on AI tools for frontline health workers. The agent reports that

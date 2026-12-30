@@ -138,13 +138,31 @@ def surname(person):
     return parts[-1] if parts else ""
 
 
-def has_full_profile(person):
-    """Full: we hold this person's UCSF profile, and it lists at least one grant or publication. Length does not count."""
+@lru_cache(1)
+def work_items():
+    """Each grant and publication title on its own, by profile file."""
+    from search_index import load_passages
+    out = {}
+    for p in load_passages():
+        kind = p["section"].split()[0] if p["file"].startswith("profile-") else ""
+        if kind in ("funding", "publications"):
+            body = p["text"].partition("\n")[2]
+            items = body.splitlines() if kind == "publications" else re.split(r"Role: ?", body)
+            out.setdefault(p["file"], []).extend(plain(x) for x in items if x.strip())
+    return out
+
+
+def has_full_profile(person, requirements):
+    """Full: we hold this person's UCSF profile, and it lists at least one relevant grant or publication.
+    Relevant: one grant or title mentions every specific word of a requirement, or a close synonym."""
     first = plain(person).split()[:1]
-    for name in shown_in_work():
+    for name, items in work_items().items():
         parts = plain(name.removeprefix("profile-").removesuffix(".txt")).split()
         if first and parts[-1] == surname(person) and parts[0][0] == first[0][0]:
-            return True
+            for need in requirements:
+                specific = [w for w in plain(need).split() if w not in GENERAL]
+                if specific and any(all(on_topic(w, item) for w in specific) for item in items):
+                    return True
     return False
 
 
@@ -190,7 +208,8 @@ def score_team(requirements: list[str], matches: list[Match]) -> str:
     ranked = sorted(people.values(), key=lambda p: -sum(n[0] for n in p["needs"].values()))[:10]
     out = [f"Scores are out of {3 * len(requirements)}. They measure evidence found, not the quality of the researcher."]
     for n, p in enumerate(ranked, 1):
-        full = has_full_profile(p["name"])
+        in_work = any(x[0] == 3 and str(source_key(x[2])).startswith("profile-") for x in p["needs"].values())
+        full = in_work or has_full_profile(p["name"], requirements)
         out.append(f"{n}. {p['name']}: {sum(x[0] for x in p['needs'].values())} of {3 * len(requirements)} "
                    f"({'full' if full else 'insufficient'} profile)")
         out += [f"   {need}: {x[0]} | \"{x[1]}\" | {x[2]}" for need, x in p["needs"].items()]

@@ -51,7 +51,7 @@ The questions themselves did not change, and neither did the other 12.
 
 ## Known limits
 
-- Only 8 UCSF researchers have full profiles here. They tend to score higher than people with short bios.
+- Only 8 UCSF researchers have profiles with grants or publications here. They tend to score higher than people with short bios.
 - Captions are automatic, so names and terms in talk quotes can be misspelled.
 - A score measures the evidence found, not the quality of the researcher.
 - Asked about one organization, it can answer with facts about its country instead. Check the source.
