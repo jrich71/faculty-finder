@@ -309,5 +309,5 @@ if __name__ == "__main__":
     tracing()
     result = asyncio.run(ask(" ".join(sys.argv[1:]) or "What tables do I have?"))
     for step in result["steps"]:
-        print(f"\n> {step['tool']}({step['args']})\n{step['result'][:400]}")
+        print(f"\n> {step['tool']}({str(step['args'])[:160]})\n{step['result'][:200]} ...")
     print(f"\n{result['answer']}\n\nStatus: {result['status']} ({result['reason']})\nModel: {result['model']}")
