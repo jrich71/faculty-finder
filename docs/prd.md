@@ -1,6 +1,6 @@
 # Faculty Finder: scope and requirements
 
-Status: APPROVED Dec 29, 2026, for Assignment 3.
+Status: APPROVED Dec 29, 2026, for Assignment 3. Updated Dec 30, 2026.
 
 ## The problem
 IGHS has hundreds of faculty and affiliates, plus a global network of partners. There is no easy way
@@ -59,6 +59,10 @@ evaluation experience and ties to that country. It says which needs it could not
 - The database is read-only.
 - No emails, phone numbers or internal notes.
 - It never predicts who will win.
+- **It says "I don't know" when it doesn't.** This applies to every funding opportunity, from any funder. Some
+  questions have no published answer, such as "How many proposals is this opportunity likely to receive?" The agent
+  says what it could not find and does not estimate. It may share related published facts, with sources. The answer
+  is never marked "done".
 
 ## Sources
 | Part | Source | Content |
@@ -81,6 +85,10 @@ evaluation experience and ties to that country. It says which needs it could not
 | Requirements that have a person or are reported as a gap | All |
 
 The last two are our own measures, checked by hand. The rest come from the assignment.
+
+Graded question 15 tests this rule. Its purpose is not to get a "right" answer, but to test the limits of what the
+agent knows and whether it says "I don't know". It names the Unitaid call only because each graded question needs a
+specific call.
 
 ## Not in this version
 - Scoring whether a suggestion is new or surprising to the researcher. New connections are still the
