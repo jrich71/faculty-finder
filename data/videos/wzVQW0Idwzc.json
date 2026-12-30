@@ -1,0 +1,6611 @@
+{
+"id": "wzVQW0Idwzc",
+"title": "Reimagining TB Diagnosis",
+"captions": "auto-generated",
+"segments": [
+{
+"start": 0,
+"text": "Everyone"
+},
+{
+"start": 2,
+"text": "get started."
+},
+{
+"start": 20,
+"text": ">> Good afternoon and welcome to um March's"
+},
+{
+"start": 25,
+"text": "uh grand rounds. IGHS grand rounds."
+},
+{
+"start": 29,
+"text": "Well, I'm going to do my introduction"
+},
+{
+"start": 31,
+"text": "and then it'll be 12:10 when you come"
+},
+{
+"start": 33,
+"text": "up. But, uh, this is part of our IGHS"
+},
+{
+"start": 35,
+"text": "connect series. Um, March's theme is"
+},
+{
+"start": 39,
+"text": "tuberculosis, a topic near and dear to"
+},
+{
+"start": 42,
+"text": "my heart, but uh, um, we have um, today"
+},
+{
+"start": 45,
+"text": "the privilege of um, one of my"
+},
+{
+"start": 48,
+"text": "colleagues Adithia Kadamanchi speaking"
+},
+{
+"start": 50,
+"text": "to us. Um other events for this month"
+},
+{
+"start": 54,
+"text": "for your awareness is on March 11th we"
+},
+{
+"start": 56,
+"text": "have an innovation pathways session with"
+},
+{
+"start": 59,
+"text": "Dr. Suzanne Dufour uh in Epib Biostats"
+},
+{
+"start": 63,
+"text": "who who will be discussing um"
+},
+{
+"start": 66,
+"text": "innovations and trials methodologies."
+},
+{
+"start": 68,
+"text": "The as you may recall each month each"
+},
+{
+"start": 71,
+"text": "theme we have a open house or what we're"
+},
+{
+"start": 73,
+"text": "calling center forum where you learn"
+},
+{
+"start": 76,
+"text": "about what each center is doing in um"
+},
+{
+"start": 79,
+"text": "public health and and global health and"
+},
+{
+"start": 81,
+"text": "this month will be the center for"
+},
+{
+"start": 82,
+"text": "tuberculosis. That's on March 18th. And"
+},
+{
+"start": 85,
+"text": "then we've had our very successful"
+},
+{
+"start": 87,
+"text": "global partner spotlight series that"
+},
+{
+"start": 90,
+"text": "will be on March 19th. That's by Zoom 8"
+},
+{
+"start": 93,
+"text": "to 9. Join while you're commuting into"
+},
+{
+"start": 95,
+"text": "work. Um they've been really well"
+},
+{
+"start": 98,
+"text": "attended and it's an opportunity for us"
+},
+{
+"start": 100,
+"text": "to hear from our international partners"
+},
+{
+"start": 102,
+"text": "uh um and from the field. Uh today we"
+},
+{
+"start": 106,
+"text": "have Professor Adithia Kadamanchi um"
+},
+{
+"start": 110,
+"text": "who's a longtime colleague and"
+},
+{
+"start": 112,
+"text": "collaborator with me. Um, Adith is has"
+},
+{
+"start": 117,
+"text": "maintained somehow double role at UCSF"
+},
+{
+"start": 121,
+"text": "as being a integral part of our"
+},
+{
+"start": 124,
+"text": "leadership and and mentorship pipeline"
+},
+{
+"start": 128,
+"text": "at the center for tuberculosis at UCSF,"
+},
+{
+"start": 130,
+"text": "but he's also uh the chief of pulmonary"
+},
+{
+"start": 133,
+"text": "and critical care medicine at the"
+},
+{
+"start": 134,
+"text": "University of California, Irvine. um his"
+},
+{
+"start": 138,
+"text": "research over the past 18 years has been"
+},
+{
+"start": 141,
+"text": "focused on uh the um epidemiology of"
+},
+{
+"start": 144,
+"text": "tuberculosis with a particular emphasis"
+},
+{
+"start": 147,
+"text": "on development, evaluation,"
+},
+{
+"start": 149,
+"text": "implementation of TB diagnostics"
+},
+{
+"start": 152,
+"text": "um in high burden countries. Um he has a"
+},
+{
+"start": 156,
+"text": "unique and invaluable um expertise in"
+},
+{
+"start": 159,
+"text": "implementation science um which has as"
+},
+{
+"start": 162,
+"text": "I'm sure you've appreciated become u"
+},
+{
+"start": 165,
+"text": "really a a a much um higher priority"
+},
+{
+"start": 170,
+"text": "investment from from donors and sponsors"
+},
+{
+"start": 173,
+"text": "and just awareness has has about its"
+},
+{
+"start": 176,
+"text": "importance has increased in part thanks"
+},
+{
+"start": 178,
+"text": "to to to Adithia and others at UCSF. Um,"
+},
+{
+"start": 183,
+"text": "Adith serves on multiple WHO guideline"
+},
+{
+"start": 186,
+"text": "development panels. He's on the board of"
+},
+{
+"start": 188,
+"text": "advisers for the CDC TB epidemiologic uh"
+},
+{
+"start": 192,
+"text": "studies consortium and on the CDC"
+},
+{
+"start": 195,
+"text": "advisory council for elimination of TB."
+},
+{
+"start": 198,
+"text": "Uh, one of the things that I'm deeply"
+},
+{
+"start": 200,
+"text": "grateful for, uh, to Adithia for is his,"
+},
+{
+"start": 204,
+"text": "um, really uh, enduring and highly"
+},
+{
+"start": 208,
+"text": "impactful mentorship of of a pipeline of"
+},
+{
+"start": 211,
+"text": "early stage investigators and junior"
+},
+{
+"start": 214,
+"text": "um, scholars entering this field. uh and"
+},
+{
+"start": 218,
+"text": "in relation to that he's deeply engaged"
+},
+{
+"start": 221,
+"text": "in the um NHLBI K12 and implementation"
+},
+{
+"start": 224,
+"text": "research and the implementation science"
+},
+{
+"start": 226,
+"text": "training program at UCSF."
+},
+{
+"start": 229,
+"text": "Um I could go on and on but I think I'll"
+},
+{
+"start": 232,
+"text": "stop there starting he's starting to get"
+},
+{
+"start": 235,
+"text": "annoyed. Uh so I'll just welcome Adifia"
+},
+{
+"start": 238,
+"text": "and thank you again for for giving this."
+},
+{
+"start": 240,
+"text": "Thank you."
+},
+{
+"start": 243,
+"text": ">> Great. Thanks Pam. Um, should we check"
+},
+{
+"start": 245,
+"text": "if people can be here on Zoom or do we"
+},
+{
+"start": 247,
+"text": "do we know that?"
+},
+{
+"start": 248,
+"text": ">> Yeah,"
+},
+{
+"start": 248,
+"text": ">> we know that. All right, great. Awesome."
+},
+{
+"start": 251,
+"text": "Um, it's great to uh be here. Thank you"
+},
+{
+"start": 253,
+"text": "all for uh coming. Um, it's nice to see"
+},
+{
+"start": 255,
+"text": "a lot of familiar faces uh both in our"
+},
+{
+"start": 258,
+"text": "larger TV group and and others. Um, and"
+},
+{
+"start": 261,
+"text": "really uh uh glad to sort of, you know,"
+},
+{
+"start": 263,
+"text": "have an opportunity to speak with"
+},
+{
+"start": 265,
+"text": "especially any students here and and"
+},
+{
+"start": 266,
+"text": "tell tell you all a little bit about"
+},
+{
+"start": 267,
+"text": "sort of opportunities to get involved"
+},
+{
+"start": 269,
+"text": "in, you know, some of our work. Um I"
+},
+{
+"start": 271,
+"text": "titled this talk uh reimagining TB"
+},
+{
+"start": 273,
+"text": "diagnosis from implementation science"
+},
+{
+"start": 275,
+"text": "innovation and back again. Um I'm going"
+},
+{
+"start": 277,
+"text": "to start with uh you know kind of a bit"
+},
+{
+"start": 278,
+"text": "of background. So bear with me for those"
+},
+{
+"start": 280,
+"text": "of many of you who uh know this"
+},
+{
+"start": 282,
+"text": "background already around TB. Uh but"
+},
+{
+"start": 284,
+"text": "then talk a little bit about our work uh"
+},
+{
+"start": 286,
+"text": "around sort of implementation of a novel"
+},
+{
+"start": 288,
+"text": "test for TB that started about 10 years"
+},
+{
+"start": 290,
+"text": "ago. uh use that to kind of get into"
+},
+{
+"start": 293,
+"text": "sort of what we've been doing with"
+},
+{
+"start": 294,
+"text": "developing novel tests and then come"
+},
+{
+"start": 296,
+"text": "back to sort of our future plans for uh"
+},
+{
+"start": 299,
+"text": "uh kind of thinking about how to better"
+},
+{
+"start": 300,
+"text": "implement those novel tests."
+},
+{
+"start": 303,
+"text": "Um I think many of you know this uh the"
+},
+{
+"start": 306,
+"text": "global burden of TB is substantial. Um"
+},
+{
+"start": 308,
+"text": "it's now the leading cause of infectious"
+},
+{
+"start": 310,
+"text": "uh death again worldwide briefly"
+},
+{
+"start": 312,
+"text": "replaced by uh by COVID. Um it's now"
+},
+{
+"start": 316,
+"text": "about you know 10.7 million estimated"
+},
+{
+"start": 318,
+"text": "new cases a year uh over you know one"
+},
+{
+"start": 321,
+"text": "point nearly a one and a quarter million"
+},
+{
+"start": 322,
+"text": "deaths uh and then a large burden of"
+},
+{
+"start": 324,
+"text": "drugresistant TB that's increasing and"
+},
+{
+"start": 326,
+"text": "predicted to be one of the largest"
+},
+{
+"start": 328,
+"text": "contributor to antimicrobial resistance"
+},
+{
+"start": 330,
+"text": "deaths over the next 25 years. Um yet"
+},
+{
+"start": 333,
+"text": "despite this um you know the the problem"
+},
+{
+"start": 336,
+"text": "uh is largely uh uh ignored. Many people"
+},
+{
+"start": 338,
+"text": "especially in the US will even say I'm"
+},
+{
+"start": 340,
+"text": "studying TB will ask me oh we didn't"
+},
+{
+"start": 342,
+"text": "realize that was still a thing right and"
+},
+{
+"start": 344,
+"text": "so yes it's still a thing and it's a big"
+},
+{
+"start": 346,
+"text": "thing worldwide right and and"
+},
+{
+"start": 348,
+"text": "increasingly we're we're seeing these"
+},
+{
+"start": 349,
+"text": "outbreaks in locally as well many of you"
+},
+{
+"start": 351,
+"text": "know about the high school outbreak"
+},
+{
+"start": 353,
+"text": "happening here in San Francisco and"
+},
+{
+"start": 355,
+"text": "similar sort of outbreaks happening um"
+},
+{
+"start": 356,
+"text": "you know across the country um so"
+},
+{
+"start": 358,
+"text": "definitely uh TB uh is real"
+},
+{
+"start": 362,
+"text": "we are nowhere on track to achieve uh"
+},
+{
+"start": 364,
+"text": "NTB targets um uh the NTB targets which"
+},
+{
+"start": 367,
+"text": "were published in 2015 aimed to reduce"
+},
+{
+"start": 371,
+"text": "uh the incidence of TB by uh 80%"
+},
+{
+"start": 373,
+"text": "compared to 2015 levels by 2030 and"
+},
+{
+"start": 376,
+"text": "mortality by 90%. Um you know the target"
+},
+{
+"start": 379,
+"text": "the the 2015 levels are shown to the"
+},
+{
+"start": 381,
+"text": "left of each graph. Uh the middle is you"
+},
+{
+"start": 384,
+"text": "know the current you know uh uh where we"
+},
+{
+"start": 386,
+"text": "are and then year 2030 is all on the"
+},
+{
+"start": 388,
+"text": "right. And so with the incident cases um"
+},
+{
+"start": 392,
+"text": "you know they actually were higher in"
+},
+{
+"start": 393,
+"text": "2023 than they were in 2015 and were"
+},
+{
+"start": 396,
+"text": "obviously nowhere near an 80% reduction."
+},
+{
+"start": 398,
+"text": "And for mortality it dropped a bit um in"
+},
+{
+"start": 400,
+"text": "2023 but nowhere near uh uh as much as"
+},
+{
+"start": 404,
+"text": "it needs to be to be sort of on target"
+},
+{
+"start": 405,
+"text": "to reach uh uh to reach these goals."
+},
+{
+"start": 410,
+"text": "So why are we not on track? Um this"
+},
+{
+"start": 412,
+"text": "slide is sort of summarized from a"
+},
+{
+"start": 414,
+"text": "lecture given last year at World TV Day"
+},
+{
+"start": 416,
+"text": "by Jeremiah Chakaya. Right. So I think"
+},
+{
+"start": 418,
+"text": "it's important to recognize that, you"
+},
+{
+"start": 420,
+"text": "know, social drivers are really uh kind"
+},
+{
+"start": 422,
+"text": "of a major force in in perpetuating"
+},
+{
+"start": 424,
+"text": "further disease. Um I think many of you"
+},
+{
+"start": 427,
+"text": "probably have read this book, Everything"
+},
+{
+"start": 429,
+"text": "is TV. If you haven't and you're a"
+},
+{
+"start": 430,
+"text": "public in public health, it's really a"
+},
+{
+"start": 432,
+"text": "must readad. Um it's by John Green who's"
+},
+{
+"start": 434,
+"text": "a you know activist, a YouTube star, um"
+},
+{
+"start": 437,
+"text": "an author. Um and in it he writes that"
+},
+{
+"start": 441,
+"text": "um the disease exploits power systems"
+},
+{
+"start": 443,
+"text": "that devalue human lives. And what he"
+},
+{
+"start": 446,
+"text": "means by this is that you know over 80%"
+},
+{
+"start": 448,
+"text": "of TB cases and deaths affect are not"
+},
+{
+"start": 451,
+"text": "just in high burden countries but affect"
+},
+{
+"start": 452,
+"text": "the most marginalized communities in"
+},
+{
+"start": 454,
+"text": "high burden countries right and so in"
+},
+{
+"start": 457,
+"text": "terms of what's driving this um many of"
+},
+{
+"start": 459,
+"text": "the first thing you have to sort of talk"
+},
+{
+"start": 460,
+"text": "about um is poverty you know social"
+},
+{
+"start": 462,
+"text": "deprivation growth of urban slums we"
+},
+{
+"start": 466,
+"text": "know that in the US in Western Europe um"
+},
+{
+"start": 468,
+"text": "even before uh the availability of"
+},
+{
+"start": 470,
+"text": "antibiotics in the 1950s and 70s the the"
+},
+{
+"start": 473,
+"text": "burden of TV dropped substantially right"
+},
+{
+"start": 476,
+"text": "uh in these places right um and that was"
+},
+{
+"start": 477,
+"text": "just because incomes income levels rose"
+},
+{
+"start": 480,
+"text": "housing conditions improved"
+},
+{
+"start": 482,
+"text": "but you know today you know over we've"
+},
+{
+"start": 485,
+"text": "really made no meaningful reduction in"
+},
+{
+"start": 486,
+"text": "global poverty and nearly you know 200"
+},
+{
+"start": 489,
+"text": "million or more live you know on less"
+},
+{
+"start": 490,
+"text": "than sort of you know $2 a day so until"
+},
+{
+"start": 493,
+"text": "we address these issues right uh this"
+},
+{
+"start": 495,
+"text": "disease is going to continue to thrive"
+},
+{
+"start": 497,
+"text": "another sort of trend globally is these"
+},
+{
+"start": 499,
+"text": "large the growth of urban sort of slums"
+},
+{
+"start": 500,
+"text": "right so you have these large slums as"
+},
+{
+"start": 502,
+"text": "as more urbanization is happening"
+},
+{
+"start": 505,
+"text": "And you know now I think in many hybrid"
+},
+{
+"start": 507,
+"text": "countries over 80% of TB cases are in"
+},
+{
+"start": 510,
+"text": "urban areas right so um as we continue"
+},
+{
+"start": 513,
+"text": "to have a growth of these conditions in"
+},
+{
+"start": 515,
+"text": "which TB thrives it's going to be"
+},
+{
+"start": 517,
+"text": "difficult to sort of end this disease a"
+},
+{
+"start": 519,
+"text": "second key driver is that you know um"
+},
+{
+"start": 521,
+"text": "prevalent risk factors um including"
+},
+{
+"start": 523,
+"text": "what's listed there on the slide um many"
+},
+{
+"start": 526,
+"text": "of them are beyond the control of TB"
+},
+{
+"start": 528,
+"text": "programs and they're responsible for"
+},
+{
+"start": 529,
+"text": "more than a third of cases so"
+},
+{
+"start": 531,
+"text": "malnutrition is the leading one um of"
+},
+{
+"start": 533,
+"text": "these Right. And you have faculty like"
+},
+{
+"start": 535,
+"text": "Dr. Shete working sort of on this issue"
+},
+{
+"start": 537,
+"text": "to bridge you know world food pro"
+},
+{
+"start": 539,
+"text": "program sort of delivery along with sort"
+},
+{
+"start": 541,
+"text": "of TB care but short of that right"
+},
+{
+"start": 543,
+"text": "without addressing malnutrition which"
+},
+{
+"start": 545,
+"text": "you know both increases the risk of"
+},
+{
+"start": 547,
+"text": "acquiring infection the risk of"
+},
+{
+"start": 548,
+"text": "progressing to disease and the risk of"
+},
+{
+"start": 550,
+"text": "dying from disease we're really not"
+},
+{
+"start": 552,
+"text": "going to end this disease. And then"
+},
+{
+"start": 554,
+"text": "last, you know, I think Jeremiah really"
+},
+{
+"start": 555,
+"text": "powerfully talked about the impact of uh"
+},
+{
+"start": 557,
+"text": "climate change, right? Um whether you"
+},
+{
+"start": 560,
+"text": "believe in climate change or not, uh we"
+},
+{
+"start": 562,
+"text": "can all uh agree that um you know,"
+},
+{
+"start": 564,
+"text": "natural disasters are increasing in"
+},
+{
+"start": 566,
+"text": "frequency. They're more intense. They"
+},
+{
+"start": 568,
+"text": "lead to more displacement of people uh"
+},
+{
+"start": 570,
+"text": "which further worsens poverty which then"
+},
+{
+"start": 572,
+"text": "you know further drives transmission and"
+},
+{
+"start": 573,
+"text": "disease vulnerability. Right? So for all"
+},
+{
+"start": 576,
+"text": "these reasons um you know it's uh that's"
+},
+{
+"start": 579,
+"text": "why I think TB is such a fascinating"
+},
+{
+"start": 581,
+"text": "disease and uh you know a great thing to"
+},
+{
+"start": 583,
+"text": "kind of think about as you're studying"
+},
+{
+"start": 584,
+"text": "public health right it really"
+},
+{
+"start": 586,
+"text": "encompasses both sort of biomedical sort"
+},
+{
+"start": 588,
+"text": "of public health but a lot of sort of"
+},
+{
+"start": 590,
+"text": "social factors that sort of drive this"
+},
+{
+"start": 592,
+"text": "disease persisting"
+},
+{
+"start": 595,
+"text": "you might hear all that and say well you"
+},
+{
+"start": 596,
+"text": "know many of those things are things"
+},
+{
+"start": 598,
+"text": "that I'm not going to be able to address"
+},
+{
+"start": 600,
+"text": "right in public health or with with"
+},
+{
+"start": 601,
+"text": "biomedical interventions. I mean that's"
+},
+{
+"start": 602,
+"text": "okay, right? Um there's still a large"
+},
+{
+"start": 604,
+"text": "cost to inaction and this is a slide"
+},
+{
+"start": 606,
+"text": "from the the NTV report and what it"
+},
+{
+"start": 608,
+"text": "shows is that you know the red line is"
+},
+{
+"start": 610,
+"text": "kind of what is expected to happen with"
+},
+{
+"start": 612,
+"text": "TV cases if we sort of just continued"
+},
+{
+"start": 614,
+"text": "along the current path. Um the green"
+},
+{
+"start": 617,
+"text": "line shows um what we could achieve with"
+},
+{
+"start": 619,
+"text": "better implementation of the current"
+},
+{
+"start": 620,
+"text": "tools that we have. We can avert over"
+},
+{
+"start": 622,
+"text": "16.8 million cases over eight years"
+},
+{
+"start": 625,
+"text": "compared with kind of just doing what"
+},
+{
+"start": 626,
+"text": "we're currently doing. And then you know"
+},
+{
+"start": 628,
+"text": "the blue line shows if we actually"
+},
+{
+"start": 629,
+"text": "develop new tools right better"
+},
+{
+"start": 631,
+"text": "diagnostics which we'll talk about today"
+},
+{
+"start": 633,
+"text": "perhaps even a modestly effective"
+},
+{
+"start": 634,
+"text": "vaccine or shorter treatment right we"
+},
+{
+"start": 636,
+"text": "can avert an additional 26.5 million"
+},
+{
+"start": 639,
+"text": "cases so yeah it's still important to"
+},
+{
+"start": 641,
+"text": "sort of uh address this disease from a"
+},
+{
+"start": 643,
+"text": "public health and biomedical standpoint"
+},
+{
+"start": 645,
+"text": "and we can be doing a lot better"
+},
+{
+"start": 650,
+"text": "so in terms of sort of why um you know"
+},
+{
+"start": 652,
+"text": "current implementation of current tools"
+},
+{
+"start": 654,
+"text": "is important right so um the TB care"
+},
+{
+"start": 656,
+"text": "process is really sort of a maze, right?"
+},
+{
+"start": 658,
+"text": "When people enter that process, right,"
+},
+{
+"start": 660,
+"text": "with symptoms perhaps starting to seek"
+},
+{
+"start": 662,
+"text": "care, there's many sort of dead ends,"
+},
+{
+"start": 664,
+"text": "right? And wrong turns and many people"
+},
+{
+"start": 666,
+"text": "it either takes a long time to get out"
+},
+{
+"start": 668,
+"text": "the other side and be successfully"
+},
+{
+"start": 669,
+"text": "treated and many people just get lost in"
+},
+{
+"start": 671,
+"text": "this maze, right? And so, um, the the"
+},
+{
+"start": 675,
+"text": "graph on the right shows, you know,"
+},
+{
+"start": 676,
+"text": "what's called a care cascade, right? So"
+},
+{
+"start": 678,
+"text": "it it it talks about sort of where do we"
+},
+{
+"start": 680,
+"text": "have losses along the processes of care"
+},
+{
+"start": 682,
+"text": "that are required to diagnose, treat and"
+},
+{
+"start": 684,
+"text": "cure someone with TB. What you can"
+},
+{
+"start": 687,
+"text": "appreciate that is that diagnosis is by"
+},
+{
+"start": 689,
+"text": "far the largest gap and nearly half of"
+},
+{
+"start": 691,
+"text": "people with TB are lost before they're"
+},
+{
+"start": 694,
+"text": "diagnosed and linked to treatment,"
+},
+{
+"start": 696,
+"text": "right? Uh and so if we're not even"
+},
+{
+"start": 698,
+"text": "finding people and treating them, right,"
+},
+{
+"start": 700,
+"text": "we're not going to be able to make a"
+},
+{
+"start": 701,
+"text": "dent in sort of reducing transmission"
+},
+{
+"start": 703,
+"text": "and sort of improving outcomes."
+},
+{
+"start": 707,
+"text": "So that's been sort of the the overall f"
+},
+{
+"start": 709,
+"text": "focus of my research group, right? Is"
+},
+{
+"start": 711,
+"text": "bringing these things together. How can"
+},
+{
+"start": 712,
+"text": "we improve TD case detection and linkage"
+},
+{
+"start": 715,
+"text": "to treatment and you know our group"
+},
+{
+"start": 717,
+"text": "really focuses on better diagnostics but"
+},
+{
+"start": 719,
+"text": "also sort of how can we deliver them in"
+},
+{
+"start": 721,
+"text": "a in a way that improves access and"
+},
+{
+"start": 723,
+"text": "leads to strengthen health systems right"
+},
+{
+"start": 725,
+"text": "and all three are really needed to"
+},
+{
+"start": 727,
+"text": "achieve this goal of increasing TV case"
+},
+{
+"start": 729,
+"text": "detection."
+},
+{
+"start": 731,
+"text": "So I'm going to start again you know"
+},
+{
+"start": 733,
+"text": "kind of a journey when I started on"
+},
+{
+"start": 734,
+"text": "faculty in 2010 this new uh uh test came"
+},
+{
+"start": 738,
+"text": "out it was called expert MTB riff um"
+},
+{
+"start": 741,
+"text": "before that right we didn't have any"
+},
+{
+"start": 743,
+"text": "easy to do PCR test for TB it required a"
+},
+{
+"start": 747,
+"text": "large you know semiquantitative p uh"
+},
+{
+"start": 749,
+"text": "quantitative PCR machines and lab"
+},
+{
+"start": 751,
+"text": "expertise etc."
+},
+{
+"start": 754,
+"text": "Excuse me. So this was the first test"
+},
+{
+"start": 756,
+"text": "that was semi-automated. It was"
+},
+{
+"start": 757,
+"text": "cartridge based. Um it it required"
+},
+{
+"start": 759,
+"text": "minimal training uh and you know it"
+},
+{
+"start": 761,
+"text": "could be done uh you know by relatively"
+},
+{
+"start": 765,
+"text": "uh uh you know uh minimally trained sort"
+},
+{
+"start": 767,
+"text": "of laboratory workers in high burden"
+},
+{
+"start": 769,
+"text": "countries. So this was endorsed by the"
+},
+{
+"start": 771,
+"text": "WHO in 2010. It detects both TB and"
+},
+{
+"start": 773,
+"text": "revamp resistance in just two hours with"
+},
+{
+"start": 775,
+"text": "much higher sensitivity than speed smear"
+},
+{
+"start": 777,
+"text": "microscopy which was the test that was"
+},
+{
+"start": 779,
+"text": "being used and very high specificity."
+},
+{
+"start": 781,
+"text": "And so this was you know exciting. It"
+},
+{
+"start": 783,
+"text": "was you know in an editorial at the time"
+},
+{
+"start": 785,
+"text": "was called a potential gamecher. There"
+},
+{
+"start": 787,
+"text": "was rapid scale up and significant donor"
+},
+{
+"start": 789,
+"text": "and country investment in this"
+},
+{
+"start": 790,
+"text": "technology. Um this is just again shown"
+},
+{
+"start": 793,
+"text": "in the first sort of 5 years or even"
+},
+{
+"start": 795,
+"text": "four years right more than 4,000 nearly"
+},
+{
+"start": 798,
+"text": "4,000 instruments almost 10 million"
+},
+{
+"start": 799,
+"text": "cartridges were procured and the curve"
+},
+{
+"start": 801,
+"text": "was just going sort of rapidly uh steep"
+},
+{
+"start": 803,
+"text": "up right and there's a huge expectation"
+},
+{
+"start": 805,
+"text": "that's going to have a large impact."
+},
+{
+"start": 807,
+"text": "Uganda was a place I was working at the"
+},
+{
+"start": 809,
+"text": "time thanks to one of my mentors Dr. Dr."
+},
+{
+"start": 812,
+"text": "Lawrence Wong who's I'm grateful he's"
+},
+{
+"start": 813,
+"text": "here today. Um and in Uganda at the time"
+},
+{
+"start": 816,
+"text": "it was a global global leader in"
+},
+{
+"start": 818,
+"text": "molecular testing scale up right it had"
+},
+{
+"start": 820,
+"text": "procured over 200 gene expert devices"
+},
+{
+"start": 823,
+"text": "and more than 400,000 cartridges. It had"
+},
+{
+"start": 825,
+"text": "deployed them in a hub and spoke model"
+},
+{
+"start": 827,
+"text": "in the graph there you see in red all of"
+},
+{
+"start": 830,
+"text": "the the gene expert hubs that they had"
+},
+{
+"start": 832,
+"text": "created across the country. So in nearly"
+},
+{
+"start": 833,
+"text": "every district there was a gene expert"
+},
+{
+"start": 835,
+"text": "testing site. By hub and spoke model"
+},
+{
+"start": 838,
+"text": "what I mean is that you know these the"
+},
+{
+"start": 839,
+"text": "the hubs were the gene expert testing"
+},
+{
+"start": 842,
+"text": "sites and then the spokes were the other"
+},
+{
+"start": 844,
+"text": "health centers in that region that"
+},
+{
+"start": 846,
+"text": "either referred samples or sent patients"
+},
+{
+"start": 847,
+"text": "there for testing."
+},
+{
+"start": 849,
+"text": "And if you look kind of anecdotally"
+},
+{
+"start": 851,
+"text": "right at outcomes before 2010 and then"
+},
+{
+"start": 854,
+"text": "in the first 5 years as the scale up was"
+},
+{
+"start": 856,
+"text": "happening you get some sense that it was"
+},
+{
+"start": 858,
+"text": "having an impact right there was a"
+},
+{
+"start": 859,
+"text": "nearly four-fold increase in MDRT TB"
+},
+{
+"start": 862,
+"text": "cases. There was an increase in the"
+},
+{
+"start": 864,
+"text": "proportion of bacterial confirmed cases."
+},
+{
+"start": 866,
+"text": "um from 60 to 64% to a little bit more"
+},
+{
+"start": 869,
+"text": "than 70% and there was a slight uptick"
+},
+{
+"start": 871,
+"text": "in Timmy case notifications right from"
+},
+{
+"start": 873,
+"text": "the low 40s to the mid-40s right so all"
+},
+{
+"start": 876,
+"text": "potentially positive positive signs that"
+},
+{
+"start": 878,
+"text": "this was having some impact but at the"
+},
+{
+"start": 880,
+"text": "time there were also a lot of unresolved"
+},
+{
+"start": 881,
+"text": "questions right how well are these"
+},
+{
+"start": 883,
+"text": "expert hub and spoke referral networks"
+},
+{
+"start": 885,
+"text": "functioning is what's the quality of"
+},
+{
+"start": 888,
+"text": "diagnostic care within these networks"
+},
+{
+"start": 889,
+"text": "and are there policy changes or"
+},
+{
+"start": 891,
+"text": "co-inventions that could further enhance"
+},
+{
+"start": 893,
+"text": "expert implementation and not just"
+},
+{
+"start": 895,
+"text": "expert without a future sort of rapid"
+},
+{
+"start": 897,
+"text": "molecular test as we'll get to in a"
+},
+{
+"start": 899,
+"text": "second."
+},
+{
+"start": 901,
+"text": "So uh at the time we designed a series"
+},
+{
+"start": 903,
+"text": "of studies which eventually became"
+},
+{
+"start": 905,
+"text": "called expel TB which stands for expert"
+},
+{
+"start": 907,
+"text": "performance evaluation to facilitate"
+},
+{
+"start": 909,
+"text": "linkage to TB care. Um the aims were to"
+},
+{
+"start": 912,
+"text": "quantify the gaps in TB diagnosis at"
+},
+{
+"start": 914,
+"text": "health centers linked to expert testing"
+},
+{
+"start": 915,
+"text": "sites to identify modifiable barriers to"
+},
+{
+"start": 918,
+"text": "high quality TB diagnostic services at a"
+},
+{
+"start": 920,
+"text": "provider patient and health system level"
+},
+{
+"start": 922,
+"text": "and then to develop and test"
+},
+{
+"start": 923,
+"text": "theorydriven solutions to improve the"
+},
+{
+"start": 925,
+"text": "quality of diagnostic services."
+},
+{
+"start": 928,
+"text": "I'm going to summarize a lot of work uh"
+},
+{
+"start": 930,
+"text": "fairly quickly. Um uh but you know for"
+},
+{
+"start": 932,
+"text": "for AI1 we wanted to first just define"
+},
+{
+"start": 934,
+"text": "what we call the quality gap, right? So"
+},
+{
+"start": 936,
+"text": "we picked uh 24 uh health centers in"
+},
+{
+"start": 938,
+"text": "Uganda that were spokes that were linked"
+},
+{
+"start": 940,
+"text": "to 16 gene expert testing hubs. Um we"
+},
+{
+"start": 942,
+"text": "just selected these based on having"
+},
+{
+"start": 944,
+"text": "reasonable uh TB case notifications. Um"
+},
+{
+"start": 947,
+"text": "and we designed a prospective cohort"
+},
+{
+"start": 949,
+"text": "study of you know all adults who are"
+},
+{
+"start": 950,
+"text": "undergoing TB evaluation. And TB is a"
+},
+{
+"start": 953,
+"text": "reportable disease. So anyone who gets"
+},
+{
+"start": 954,
+"text": "tested for TB and who has a positive"
+},
+{
+"start": 957,
+"text": "test and is treated, those are all in"
+},
+{
+"start": 958,
+"text": "sort of a standard national registers."
+},
+{
+"start": 961,
+"text": "So we developed a system to take capture"
+},
+{
+"start": 963,
+"text": "photos of those registers and extract"
+},
+{
+"start": 965,
+"text": "data from them to understand what was"
+},
+{
+"start": 968,
+"text": "happening to everyone who was referred"
+},
+{
+"start": 969,
+"text": "for TB testing uh and then sort of what"
+},
+{
+"start": 972,
+"text": "happened to them during the testing"
+},
+{
+"start": 973,
+"text": "process and whether they were linked to"
+},
+{
+"start": 974,
+"text": "care."
+},
+{
+"start": 975,
+"text": "So this is the uh kind of one of the"
+},
+{
+"start": 977,
+"text": "first studies we published. Um and this"
+},
+{
+"start": 979,
+"text": "was uh uh around you know 200 adults"
+},
+{
+"start": 982,
+"text": "were undergoing TV evaluation um uh at"
+},
+{
+"start": 985,
+"text": "the study site over about a one-year"
+},
+{
+"start": 986,
+"text": "period. Um the first indicator is how"
+},
+{
+"start": 989,
+"text": "many of them were referred for sputum"
+},
+{
+"start": 991,
+"text": "based testing right which is what's"
+},
+{
+"start": 992,
+"text": "recommended for anyone who's suspected"
+},
+{
+"start": 994,
+"text": "of having TB and that was about 80%."
+},
+{
+"start": 997,
+"text": "Right? And then the second indicator was"
+},
+{
+"start": 999,
+"text": "of those or who were referred who"
+},
+{
+"start": 1001,
+"text": "completed testing. So at the time that"
+},
+{
+"start": 1003,
+"text": "meant either getting two speedome smears"
+},
+{
+"start": 1005,
+"text": "done or having your sample sent to a"
+},
+{
+"start": 1008,
+"text": "expert hub for expert testing and that"
+},
+{
+"start": 1010,
+"text": "was only 55% right um and then the third"
+},
+{
+"start": 1013,
+"text": "indicator that if you had a positive"
+},
+{
+"start": 1015,
+"text": "test result either a speedome smear or"
+},
+{
+"start": 1017,
+"text": "expert were you treated right within 14"
+},
+{
+"start": 1019,
+"text": "days and that was about 73%. So what"
+},
+{
+"start": 1022,
+"text": "that means though is that if you were a"
+},
+{
+"start": 1024,
+"text": "person with TB who was entering any of"
+},
+{
+"start": 1026,
+"text": "these facilities on average you had a"
+},
+{
+"start": 1028,
+"text": "probability of being diagnosed and"
+},
+{
+"start": 1029,
+"text": "treated of just 33%. Right? So despite"
+},
+{
+"start": 1032,
+"text": "having high coverage of expert testing"
+},
+{
+"start": 1035,
+"text": "right the actual ability to get"
+},
+{
+"start": 1036,
+"text": "diagnosis and treatment was not that"
+},
+{
+"start": 1038,
+"text": "great. There are other issues right in"
+},
+{
+"start": 1041,
+"text": "um you know um only 17% of patients were"
+},
+{
+"start": 1043,
+"text": "even referred for expert testing"
+},
+{
+"start": 1045,
+"text": "including just about a third of those"
+},
+{
+"start": 1046,
+"text": "with HIV for whom it should have been a"
+},
+{
+"start": 1048,
+"text": "first-line test. Less than 5% of"
+},
+{
+"start": 1050,
+"text": "patients referred for expert as a"
+},
+{
+"start": 1051,
+"text": "first-line test. So they were being told"
+},
+{
+"start": 1053,
+"text": "to get microscopy. If that was negative"
+},
+{
+"start": 1055,
+"text": "they would come back have to get test"
+},
+{
+"start": 1057,
+"text": "referred come back again for test"
+},
+{
+"start": 1058,
+"text": "results. So not surprisingly a lot of"
+},
+{
+"start": 1061,
+"text": "people were lost right in that care"
+},
+{
+"start": 1062,
+"text": "maze. Um and then you know uh less than"
+},
+{
+"start": 1065,
+"text": "half of expert positive patients were"
+},
+{
+"start": 1066,
+"text": "actually initiating treatment. Again"
+},
+{
+"start": 1068,
+"text": "getting back to the idea that that the"
+},
+{
+"start": 1070,
+"text": "process of TB care is is a complex maze."
+},
+{
+"start": 1074,
+"text": "So again um just high coverage which is"
+},
+{
+"start": 1076,
+"text": "what often we talk about in in in global"
+},
+{
+"start": 1078,
+"text": "health especially what's the coverage of"
+},
+{
+"start": 1080,
+"text": "various interventions whether that's"
+},
+{
+"start": 1081,
+"text": "interventions for for maternal and child"
+},
+{
+"start": 1083,
+"text": "health or others right it doesn't really"
+},
+{
+"start": 1085,
+"text": "mean that high quality of care is"
+},
+{
+"start": 1087,
+"text": "occurring right so we need to look"
+},
+{
+"start": 1088,
+"text": "beyond coverage and actually look at"
+},
+{
+"start": 1090,
+"text": "sort of care delivery to understand"
+},
+{
+"start": 1092,
+"text": "what's happening"
+},
+{
+"start": 1094,
+"text": "um so for AM2 we wanted to understand"
+},
+{
+"start": 1096,
+"text": "the quality gap and here we used a kind"
+},
+{
+"start": 1098,
+"text": "of implementation science approach um"
+},
+{
+"start": 1100,
+"text": "here we picked a particular behavioral"
+},
+{
+"start": 1101,
+"text": "theory called the theory of planned"
+},
+{
+"start": 1103,
+"text": "behavior"
+},
+{
+"start": 1103,
+"text": "the details of the the the the theory"
+},
+{
+"start": 1106,
+"text": "are not that important, but in in"
+},
+{
+"start": 1107,
+"text": "implementation science, we use these"
+},
+{
+"start": 1108,
+"text": "theories to help us to guide instructor"
+},
+{
+"start": 1110,
+"text": "data collection in order to sort of"
+},
+{
+"start": 1112,
+"text": "understand sort of a problem. And so"
+},
+{
+"start": 1114,
+"text": "here we posited that um you know"
+},
+{
+"start": 1116,
+"text": "knowledge, skills, attitudes, social"
+},
+{
+"start": 1118,
+"text": "norms and the self-efficacy of health"
+},
+{
+"start": 1119,
+"text": "workers would predict their intention to"
+},
+{
+"start": 1121,
+"text": "follow guidelines. Um and then you know"
+},
+{
+"start": 1124,
+"text": "uh and then based off those who had"
+},
+{
+"start": 1125,
+"text": "intention were more likely to follow"
+},
+{
+"start": 1126,
+"text": "guidelines which would then ultimately"
+},
+{
+"start": 1128,
+"text": "lead to case detection and treatment."
+},
+{
+"start": 1131,
+"text": "because we're working in sort of a a"
+},
+{
+"start": 1133,
+"text": "high burden low resource setting, we"
+},
+{
+"start": 1135,
+"text": "also wanted to collect data on patient"
+},
+{
+"start": 1137,
+"text": "factors that and and health system"
+},
+{
+"start": 1138,
+"text": "factors that could mediate um going from"
+},
+{
+"start": 1141,
+"text": "intention to act actual guideline"
+},
+{
+"start": 1143,
+"text": "adherence."
+},
+{
+"start": 1146,
+"text": "Um so this is kind of a quick summary of"
+},
+{
+"start": 1148,
+"text": "the of a number of of qualitative"
+},
+{
+"start": 1150,
+"text": "studies that we did. Um they're all"
+},
+{
+"start": 1151,
+"text": "cited on the bottom. Um u and they're"
+},
+{
+"start": 1154,
+"text": "summarized according to another"
+},
+{
+"start": 1155,
+"text": "implementation science framework called"
+},
+{
+"start": 1157,
+"text": "the proceed framework which helps to"
+},
+{
+"start": 1158,
+"text": "move from theory to action. Right?"
+},
+{
+"start": 1160,
+"text": "Right. So this framework suggests that"
+},
+{
+"start": 1162,
+"text": "for you know complex interventions they"
+},
+{
+"start": 1164,
+"text": "should target factors across three areas"
+},
+{
+"start": 1166,
+"text": "predisposing, enabling and reinforcing"
+},
+{
+"start": 1168,
+"text": "factors. And so for us um the key"
+},
+{
+"start": 1170,
+"text": "preisposing factors were time and"
+},
+{
+"start": 1173,
+"text": "resource constraints resulting uh due to"
+},
+{
+"start": 1175,
+"text": "a high workload particularly of labor"
+},
+{
+"start": 1177,
+"text": "laboratory staff and that led to sort of"
+},
+{
+"start": 1179,
+"text": "a low sense of self-efficacy that they"
+},
+{
+"start": 1181,
+"text": "could do TB testing rapidly. There was"
+},
+{
+"start": 1183,
+"text": "also a pervasive belief that TB"
+},
+{
+"start": 1185,
+"text": "evaluation is not urgent, right? which"
+},
+{
+"start": 1187,
+"text": "was completely opposite of a kid who"
+},
+{
+"start": 1188,
+"text": "with a fever who came in with possible"
+},
+{
+"start": 1190,
+"text": "malaria. There they got the blood test"
+},
+{
+"start": 1192,
+"text": "right away and if it was positive they"
+},
+{
+"start": 1194,
+"text": "made sure the kid was treated for TV."
+},
+{
+"start": 1196,
+"text": "There was just this sense historically"
+},
+{
+"start": 1197,
+"text": "that oh yeah you can send them home"
+},
+{
+"start": 1199,
+"text": "they'll come back whenever if they don't"
+},
+{
+"start": 1201,
+"text": "come back maybe they'll come back later"
+},
+{
+"start": 1203,
+"text": "we don't know right that was just the"
+},
+{
+"start": 1205,
+"text": "attitude sort of of what was going on"
+},
+{
+"start": 1207,
+"text": "with TB enabling factors right um uh"
+},
+{
+"start": 1211,
+"text": "again the patients we learned this very"
+},
+{
+"start": 1214,
+"text": "quickly in all of our work right it was"
+},
+{
+"start": 1215,
+"text": "very difficult for them to return after"
+},
+{
+"start": 1217,
+"text": "their initial visit to a health center"
+},
+{
+"start": 1219,
+"text": "um this is again work that uh that that"
+},
+{
+"start": 1221,
+"text": "that Prio led right that because of time"
+},
+{
+"start": 1224,
+"text": "and costs right um it cost people nearly"
+},
+{
+"start": 1227,
+"text": "uh half of their median monthly income"
+},
+{
+"start": 1228,
+"text": "to complete a health center visit,"
+},
+{
+"start": 1230,
+"text": "right? So, of course, they're not going"
+},
+{
+"start": 1232,
+"text": "to come back again to get test results"
+},
+{
+"start": 1233,
+"text": "or a third time to drop off specimens."
+},
+{
+"start": 1236,
+"text": "Um there was also inconsistent and"
+},
+{
+"start": 1237,
+"text": "delayed specimen transport to expert"
+},
+{
+"start": 1239,
+"text": "sites. Uh health centers didn't have an"
+},
+{
+"start": 1241,
+"text": "ability to track and follow up patients"
+},
+{
+"start": 1242,
+"text": "as we talked about. In terms of"
+},
+{
+"start": 1244,
+"text": "reinforcing factors, um you know, one of"
+},
+{
+"start": 1247,
+"text": "the big things we heard was that there"
+},
+{
+"start": 1248,
+"text": "was very little communication and"
+},
+{
+"start": 1249,
+"text": "coordination right between staff. they"
+},
+{
+"start": 1251,
+"text": "didn't really understand where the"
+},
+{
+"start": 1253,
+"text": "problems were, what the gaps were, what"
+},
+{
+"start": 1255,
+"text": "they needed to address and they had"
+},
+{
+"start": 1257,
+"text": "insufficient oversight from the NTP."
+},
+{
+"start": 1260,
+"text": "Um, so these were the things that we"
+},
+{
+"start": 1261,
+"text": "wanted to address and so to do that we"
+},
+{
+"start": 1263,
+"text": "went through a process where we reviewed"
+},
+{
+"start": 1265,
+"text": "evidence on what types of interventions"
+},
+{
+"start": 1267,
+"text": "were helpful for addressing these types"
+},
+{
+"start": 1268,
+"text": "of barriers. We consulted with"
+},
+{
+"start": 1270,
+"text": "stakeholders locally predominantly to"
+},
+{
+"start": 1272,
+"text": "think about sort of uh feasibility of"
+},
+{
+"start": 1274,
+"text": "various types of interventions that"
+},
+{
+"start": 1276,
+"text": "could be done and we worked with them to"
+},
+{
+"start": 1277,
+"text": "prioritize barriers, select"
+},
+{
+"start": 1279,
+"text": "interventions and specify how those"
+},
+{
+"start": 1280,
+"text": "interventions were going to be delivered"
+},
+{
+"start": 1282,
+"text": "in this context."
+},
+{
+"start": 1284,
+"text": "So what we came up with was this expel"
+},
+{
+"start": 1286,
+"text": "TB strategy. Um so at the time uh there"
+},
+{
+"start": 1289,
+"text": "was a a next iteration of a gene expert"
+},
+{
+"start": 1292,
+"text": "device. It was called the gene expert"
+},
+{
+"start": 1293,
+"text": "edge. It was battery operated so it"
+},
+{
+"start": 1295,
+"text": "could be placed at lower level health"
+},
+{
+"start": 1297,
+"text": "centers like the ones we were working"
+},
+{
+"start": 1298,
+"text": "at. It was encased in this blue dust"
+},
+{
+"start": 1301,
+"text": "resistant um kind of cover which again"
+},
+{
+"start": 1304,
+"text": "made it sort of operable in in more"
+},
+{
+"start": 1306,
+"text": "harsh environments outside of uh air"
+},
+{
+"start": 1308,
+"text": "conditioned laboratories. And so the"
+},
+{
+"start": 1310,
+"text": "goal was to use uh this on-site expert"
+},
+{
+"start": 1313,
+"text": "testing as a replacement for speed of"
+},
+{
+"start": 1314,
+"text": "microscopy uh at the health clinic level"
+},
+{
+"start": 1317,
+"text": "rather than the hub and spoke model. The"
+},
+{
+"start": 1319,
+"text": "goal was here to address barriers"
+},
+{
+"start": 1320,
+"text": "relating to reduce workload, increased"
+},
+{
+"start": 1322,
+"text": "speed, and the accuracy of testing. Uh,"
+},
+{
+"start": 1325,
+"text": "but in addition to this technology,"
+},
+{
+"start": 1327,
+"text": "right, that doesn't address all of the"
+},
+{
+"start": 1329,
+"text": "other barriers that we talked about,"
+},
+{
+"start": 1330,
+"text": "right? So, we included also a kind of a"
+},
+{
+"start": 1333,
+"text": "using a uh, you know, quality"
+},
+{
+"start": 1335,
+"text": "improvement process to facilitate uh,"
+},
+{
+"start": 1338,
+"text": "same day testing and treatment. That"
+},
+{
+"start": 1340,
+"text": "sounds complex, but what that really"
+},
+{
+"start": 1342,
+"text": "meant was just working with each health"
+},
+{
+"start": 1343,
+"text": "center to help them realize that what's"
+},
+{
+"start": 1346,
+"text": "happening at your health centers is that"
+},
+{
+"start": 1347,
+"text": "a patient is coming in They're asked to"
+},
+{
+"start": 1349,
+"text": "sit and wait in the waiting sit and wait"
+},
+{
+"start": 1351,
+"text": "sometimes four, five, six hours to see,"
+},
+{
+"start": 1353,
+"text": "you know, a clinician, right? And in"
+},
+{
+"start": 1355,
+"text": "that time, you could have had and you"
+},
+{
+"start": 1357,
+"text": "should be actually doing infection"
+},
+{
+"start": 1358,
+"text": "screening for cough. If they had cough,"
+},
+{
+"start": 1360,
+"text": "you could have asked them to go to the"
+},
+{
+"start": 1362,
+"text": "lab and get a sputum. So by the time"
+},
+{
+"start": 1364,
+"text": "they're seen by a clinician, the sputum"
+},
+{
+"start": 1365,
+"text": "results is available. It actually is a"
+},
+{
+"start": 1367,
+"text": "very lowcost intervention. And most you"
+},
+{
+"start": 1369,
+"text": "know sites actually figured out very"
+},
+{
+"start": 1370,
+"text": "easily sort of how to redesign their"
+},
+{
+"start": 1373,
+"text": "workflows to prioritize infection"
+},
+{
+"start": 1375,
+"text": "screening or cough screening which was"
+},
+{
+"start": 1376,
+"text": "supposed to be part of infection control"
+},
+{
+"start": 1378,
+"text": "guidelines and then get people tested so"
+},
+{
+"start": 1380,
+"text": "that the results were available uh to"
+},
+{
+"start": 1382,
+"text": "the clinicians. And then again as part"
+},
+{
+"start": 1384,
+"text": "of sort of improving communication what"
+},
+{
+"start": 1386,
+"text": "we did was we extracted data from the"
+},
+{
+"start": 1388,
+"text": "registers and just fed them back as"
+},
+{
+"start": 1389,
+"text": "quality indicators. the same indicators"
+},
+{
+"start": 1391,
+"text": "I showed you previously to help um and"
+},
+{
+"start": 1393,
+"text": "then uh talk them to review the"
+},
+{
+"start": 1395,
+"text": "indicators and think about sort of"
+},
+{
+"start": 1397,
+"text": "interventions and talk about"
+},
+{
+"start": 1398,
+"text": "interventions they could do to try to"
+},
+{
+"start": 1399,
+"text": "sort of address whatever they thought"
+},
+{
+"start": 1401,
+"text": "was leading to the indicators not being"
+},
+{
+"start": 1403,
+"text": "uh at target levels."
+},
+{
+"start": 1405,
+"text": "So we were fortunate to get funding to"
+},
+{
+"start": 1408,
+"text": "do a cluster randomized trial um of this"
+},
+{
+"start": 1410,
+"text": "strategy. Um this was um uh the"
+},
+{
+"start": 1413,
+"text": "objective here was to evaluate it its"
+},
+{
+"start": 1415,
+"text": "effectiveness, implementation and cost"
+},
+{
+"start": 1417,
+"text": "effectiveness. Um the figure shows uh"
+},
+{
+"start": 1420,
+"text": "the two kind of interventions and"
+},
+{
+"start": 1421,
+"text": "routine care. So the the the diagnostic"
+},
+{
+"start": 1424,
+"text": "strategy uh the intervention strategy"
+},
+{
+"start": 1426,
+"text": "was what I just described on-site"
+},
+{
+"start": 1427,
+"text": "molecular testing um as the first line"
+},
+{
+"start": 1429,
+"text": "test using gene expert edge streamline"
+},
+{
+"start": 1432,
+"text": "clinical and laboratory and pharmacy"
+},
+{
+"start": 1433,
+"text": "workflows to enable same day treatment"
+},
+{
+"start": 1435,
+"text": "initiation and then monthly performance"
+},
+{
+"start": 1437,
+"text": "feedback indicators and routine care was"
+},
+{
+"start": 1440,
+"text": "what was happening right which was speed"
+},
+{
+"start": 1441,
+"text": "and stream microscopy as a first-line"
+},
+{
+"start": 1443,
+"text": "test and referral of certain patients to"
+},
+{
+"start": 1446,
+"text": "uh molecular testing hubs for expert"
+},
+{
+"start": 1447,
+"text": "testing. Um so again uh we uh were"
+},
+{
+"start": 1451,
+"text": "looking at uh 20 community health"
+},
+{
+"start": 1452,
+"text": "centers in Uganda and we evaluated"
+},
+{
+"start": 1455,
+"text": "similarly collected data on all adults"
+},
+{
+"start": 1458,
+"text": "evaluated for pulmonary TB from 2018 to"
+},
+{
+"start": 1461,
+"text": "2020. Um don't know if I highlighted"
+},
+{
+"start": 1464,
+"text": "this here. Um I kind of left this part"
+},
+{
+"start": 1466,
+"text": "about but one of the things I want to"
+},
+{
+"start": 1467,
+"text": "highlight about this trial just as a"
+},
+{
+"start": 1468,
+"text": "from a epidemic standpoint is that like"
+},
+{
+"start": 1470,
+"text": "this is one of the first the most"
+},
+{
+"start": 1472,
+"text": "pragmatic trials uh in TB and I'll get"
+},
+{
+"start": 1474,
+"text": "to it enrolled included over 10,000"
+},
+{
+"start": 1476,
+"text": "people which is probably the largest"
+},
+{
+"start": 1478,
+"text": "trial of TB diagnostics uh ever done u"
+},
+{
+"start": 1481,
+"text": "and the reason for that and the reason"
+},
+{
+"start": 1482,
+"text": "I'm highlighting this is because you"
+},
+{
+"start": 1484,
+"text": "know I think if we really want to"
+},
+{
+"start": 1485,
+"text": "understand how interventions are done in"
+},
+{
+"start": 1487,
+"text": "kale we really have to move toward more"
+},
+{
+"start": 1489,
+"text": "pragmatic trials. So what do I mean by"
+},
+{
+"start": 1490,
+"text": "that? Right? So for this trial, right,"
+},
+{
+"start": 1492,
+"text": "we intentionally designed it so we had"
+},
+{
+"start": 1495,
+"text": "no staff at any of the health centers,"
+},
+{
+"start": 1496,
+"text": "right? Other than visiting quarterly to"
+},
+{
+"start": 1498,
+"text": "sort of collect data and do sub studies."
+},
+{
+"start": 1501,
+"text": "Um we uh all of the data collection"
+},
+{
+"start": 1503,
+"text": "relied on existing health center data,"
+},
+{
+"start": 1505,
+"text": "right? The TB registers. We didn't"
+},
+{
+"start": 1506,
+"text": "introduce any new systems which"
+},
+{
+"start": 1508,
+"text": "themselves might sort of change care,"
+},
+{
+"start": 1510,
+"text": "especially sort of routine care. We"
+},
+{
+"start": 1512,
+"text": "didn't add any procedures. Often times"
+},
+{
+"start": 1514,
+"text": "studies will want to do culture or do"
+},
+{
+"start": 1516,
+"text": "X-rays, right? Because they want to"
+},
+{
+"start": 1517,
+"text": "understand what's going on. But all of"
+},
+{
+"start": 1519,
+"text": "those things you know lead to sort of"
+},
+{
+"start": 1521,
+"text": "changes in uh what's happening under"
+},
+{
+"start": 1523,
+"text": "routine care but also sort of lead to"
+},
+{
+"start": 1526,
+"text": "sort of more uh uh research staff sort"
+},
+{
+"start": 1528,
+"text": "of doing sort of more and more things"
+},
+{
+"start": 1530,
+"text": "which sort of doesn't allow you to study"
+},
+{
+"start": 1532,
+"text": "what's happening actually at the health"
+},
+{
+"start": 1533,
+"text": "center level. I just wanted to highlight"
+},
+{
+"start": 1535,
+"text": "sort of that this as a sort of a highly"
+},
+{
+"start": 1537,
+"text": "sort of pragmatic trial. Um as I"
+},
+{
+"start": 1539,
+"text": "mentioned there was nearly there was"
+},
+{
+"start": 1540,
+"text": "10,644 participants. Um and what the"
+},
+{
+"start": 1544,
+"text": "results show in red is the primary"
+},
+{
+"start": 1546,
+"text": "outcome was the the number who were"
+},
+{
+"start": 1548,
+"text": "treated for confirmed TB within 14 days."
+},
+{
+"start": 1550,
+"text": "Uh there was a 56% improvement uh in"
+},
+{
+"start": 1554,
+"text": "that uh in that count. um the at 14 days"
+},
+{
+"start": 1557,
+"text": "all of the other secondary outcomes were"
+},
+{
+"start": 1559,
+"text": "also improved and the improvements were"
+},
+{
+"start": 1561,
+"text": "even more substantial if you looked"
+},
+{
+"start": 1562,
+"text": "across the care cascade when you look at"
+},
+{
+"start": 1564,
+"text": "same day outcomes right so the number"
+},
+{
+"start": 1566,
+"text": "who were tested according to guidelines"
+},
+{
+"start": 1569,
+"text": "were diagnosed with confirmed TB treated"
+},
+{
+"start": 1571,
+"text": "on the same day and you know um uh uh"
+},
+{
+"start": 1574,
+"text": "for either for confirmed TB or for TB"
+},
+{
+"start": 1576,
+"text": "overall all of those sort of improved"
+},
+{
+"start": 1578,
+"text": "substantially sort of during the"
+},
+{
+"start": 1579,
+"text": "intervention period or at sorry at the"
+},
+{
+"start": 1581,
+"text": "intervention health centers"
+},
+{
+"start": 1586,
+"text": "the but of course right that comes at a"
+},
+{
+"start": 1588,
+"text": "cost right and that and that's always"
+},
+{
+"start": 1589,
+"text": "sort of an issue for sort of global"
+},
+{
+"start": 1591,
+"text": "health in particular um so as cost"
+},
+{
+"start": 1594,
+"text": "effectiveness studies do we looked at"
+},
+{
+"start": 1596,
+"text": "the in incremental cost effectiveness"
+},
+{
+"start": 1598,
+"text": "ratio and if you stop there right I mean"
+},
+{
+"start": 1600,
+"text": "that's there's a it's a the additional"
+},
+{
+"start": 1602,
+"text": "cost per TB diagnosis was modest about"
+},
+{
+"start": 1604,
+"text": "$1300 the additional cost per person"
+},
+{
+"start": 1607,
+"text": "treated rapidly was even lower at $687"
+},
+{
+"start": 1610,
+"text": "right so all very reasonable if you look"
+},
+{
+"start": 1612,
+"text": "at sort of willingness to pay thresholds"
+},
+{
+"start": 1614,
+"text": "But the problem is budgets, right? Um"
+},
+{
+"start": 1617,
+"text": "the cost per uh patient tested doubled,"
+},
+{
+"start": 1620,
+"text": "right? Um from uh under $10 to sort of"
+},
+{
+"start": 1623,
+"text": "over $20, right? So essentially you're"
+},
+{
+"start": 1625,
+"text": "telling um TV programs that you'll have"
+},
+{
+"start": 1628,
+"text": "to double your budget for diagnostics if"
+},
+{
+"start": 1630,
+"text": "you want to sort of implement this sort"
+},
+{
+"start": 1632,
+"text": "of decentralized sort of molecular"
+},
+{
+"start": 1633,
+"text": "testing, which uh was a non-starter even"
+},
+{
+"start": 1636,
+"text": "before uh you know the global health"
+},
+{
+"start": 1638,
+"text": "funding uh uh went to hell over the last"
+},
+{
+"start": 1641,
+"text": "year or so."
+},
+{
+"start": 1643,
+"text": "Um, so I think the bottom line is"
+},
+{
+"start": 1645,
+"text": "despite all of this effort and careful"
+},
+{
+"start": 1647,
+"text": "implementation work, millions of people"
+},
+{
+"start": 1649,
+"text": "still don't have access to a rapid TV"
+},
+{
+"start": 1651,
+"text": "diagnosis. Right? So we've done all this"
+},
+{
+"start": 1653,
+"text": "research, done all this tech"
+},
+{
+"start": 1654,
+"text": "development, uh, um, but you know what"
+},
+{
+"start": 1657,
+"text": "impact is it actually having? And so if"
+},
+{
+"start": 1659,
+"text": "you look at the global TV report, this"
+},
+{
+"start": 1661,
+"text": "was last year's report, but the 2025"
+},
+{
+"start": 1663,
+"text": "report is similar. Less than half of TB"
+},
+{
+"start": 1665,
+"text": "diagnostic sites worldwide had access to"
+},
+{
+"start": 1667,
+"text": "WHO recommended rapid tests in 23 of 30"
+},
+{
+"start": 1670,
+"text": "burden countries. A rapid diagnostic was"
+},
+{
+"start": 1672,
+"text": "used as the initial test in in in less"
+},
+{
+"start": 1674,
+"text": "than half of patients. Um only uh 62% of"
+},
+{
+"start": 1678,
+"text": "pulmonary TB cases were bacterologically"
+},
+{
+"start": 1680,
+"text": "confirmed and about 80% were actually"
+},
+{
+"start": 1682,
+"text": "tested for rafappen resistance. Right?"
+},
+{
+"start": 1684,
+"text": "So clearly um you know I think we know"
+},
+{
+"start": 1687,
+"text": "now that you know decentralized rapid"
+},
+{
+"start": 1689,
+"text": "molecular testing uh you know could have"
+},
+{
+"start": 1692,
+"text": "a big impact but what we need is more"
+},
+{
+"start": 1694,
+"text": "accessible simpler and affordable TV"
+},
+{
+"start": 1696,
+"text": "diagnostics. So I'm going to switch"
+},
+{
+"start": 1698,
+"text": "gears to um another sort of part"
+},
+{
+"start": 1700,
+"text": "portfolio of work that we're involved in"
+},
+{
+"start": 1703,
+"text": "which is really reimagining rapid"
+},
+{
+"start": 1705,
+"text": "diagnostic tests for TB. Um so the first"
+},
+{
+"start": 1708,
+"text": "part of that is we need better"
+},
+{
+"start": 1709,
+"text": "technology platforms right um you know"
+},
+{
+"start": 1711,
+"text": "we've moved from microscopy to sort of"
+},
+{
+"start": 1713,
+"text": "molecular systems but we need you know"
+},
+{
+"start": 1716,
+"text": "molecular systems that are more near"
+},
+{
+"start": 1718,
+"text": "patient or even point of care um as we"
+},
+{
+"start": 1720,
+"text": "have for COVID and HIV and other viral"
+},
+{
+"start": 1722,
+"text": "diseases in particular. We need to move"
+},
+{
+"start": 1725,
+"text": "from the antigen tests like urine lamb"
+},
+{
+"start": 1727,
+"text": "that we currently have that are that are"
+},
+{
+"start": 1729,
+"text": "not very sensitive to next generation"
+},
+{
+"start": 1731,
+"text": "antigen tests that have are able to"
+},
+{
+"start": 1733,
+"text": "achieve much lower analytical limits of"
+},
+{
+"start": 1735,
+"text": "detection."
+},
+{
+"start": 1739,
+"text": "But beyond sort of technology platforms"
+},
+{
+"start": 1741,
+"text": "I think we also need to think about sort"
+},
+{
+"start": 1742,
+"text": "of um you know uh moving beyond sputum"
+},
+{
+"start": 1745,
+"text": "right as the as the only way or the main"
+},
+{
+"start": 1747,
+"text": "way of diagnosing TB. Um this is work"
+},
+{
+"start": 1750,
+"text": "done by uh uh colleagues of ours in in H"
+},
+{
+"start": 1753,
+"text": "Highleberg. But um this is a systematic"
+},
+{
+"start": 1755,
+"text": "review that looked at uh different uh"
+},
+{
+"start": 1757,
+"text": "groups those with adults with"
+},
+{
+"start": 1759,
+"text": "presumptive TB children um uh in the"
+},
+{
+"start": 1762,
+"text": "context of active case finding and"
+},
+{
+"start": 1764,
+"text": "household contacts. And what we find is"
+},
+{
+"start": 1766,
+"text": "that sputum scarcity is a real problem"
+},
+{
+"start": 1768,
+"text": "right so even among adults who are"
+},
+{
+"start": 1770,
+"text": "coming in symptomatic about a quarter"
+},
+{
+"start": 1772,
+"text": "are are unable to produce sputum. If you"
+},
+{
+"start": 1775,
+"text": "look at children less than five, that's"
+},
+{
+"start": 1777,
+"text": "97%, right? We're just not diagnosing"
+},
+{
+"start": 1779,
+"text": "children, right, microbiologically right"
+},
+{
+"start": 1781,
+"text": "now, young kids especially. And if you"
+},
+{
+"start": 1783,
+"text": "look at other groups again, it's about,"
+},
+{
+"start": 1784,
+"text": "you know, around 30%, right? Are are are"
+},
+{
+"start": 1787,
+"text": "not sort of able to produce sputum. Um,"
+},
+{
+"start": 1790,
+"text": "and so I think, you know, we need to"
+},
+{
+"start": 1791,
+"text": "move beyond sputum, right, and things"
+},
+{
+"start": 1793,
+"text": "like and stool, which for children is"
+},
+{
+"start": 1794,
+"text": "essentially just, you know, swallowed"
+},
+{
+"start": 1796,
+"text": "sputum to other sample types that are"
+},
+{
+"start": 1798,
+"text": "much easier to collect and analyze."
+},
+{
+"start": 1805,
+"text": "So we've been again fortunate to get"
+},
+{
+"start": 1807,
+"text": "funding uh to uh uh support the"
+},
+{
+"start": 1810,
+"text": "advancement of novel sort of non-sputum"
+},
+{
+"start": 1812,
+"text": "based uh tests. Uh and you know we uh"
+},
+{
+"start": 1816,
+"text": "call this network the rapid research and"
+},
+{
+"start": 1818,
+"text": "diagnostic development for TV network. I"
+},
+{
+"start": 1820,
+"text": "have to give uh credit to Pam's son who"
+},
+{
+"start": 1823,
+"text": "named it the RGD22DTB network which is"
+},
+{
+"start": 1825,
+"text": "turned out to be uh highly fortunate uh"
+},
+{
+"start": 1828,
+"text": "evolution if we don't get sued of course"
+},
+{
+"start": 1830,
+"text": "for any uh any violations. I think this"
+},
+{
+"start": 1833,
+"text": "is the best logo that we've ever come up"
+},
+{
+"start": 1834,
+"text": "with. It's definitely and I've also"
+},
+{
+"start": 1836,
+"text": "realized the importance of having a good"
+},
+{
+"start": 1838,
+"text": "title and logo in terms of how your"
+},
+{
+"start": 1840,
+"text": "study is seen and viewed worldwide,"
+},
+{
+"start": 1842,
+"text": "right?"
+},
+{
+"start": 1843,
+"text": "Everyone just remembers this right this"
+},
+{
+"start": 1845,
+"text": "name and this logo that's really helped"
+},
+{
+"start": 1847,
+"text": "us to develop a worldwide brand in sort"
+},
+{
+"start": 1849,
+"text": "of TB diagnostics not just with public"
+},
+{
+"start": 1851,
+"text": "health folks but with companies right"
+},
+{
+"start": 1853,
+"text": "which I'll tell you is really important"
+},
+{
+"start": 1854,
+"text": "uh for this work. So the aims of this"
+},
+{
+"start": 1857,
+"text": "grant uh were to uh solicit and"
+},
+{
+"start": 1860,
+"text": "prioritize novel TB diagnostics for"
+},
+{
+"start": 1861,
+"text": "evaluation. So we have a whole team"
+},
+{
+"start": 1863,
+"text": "that's based in H Highidleberg uh with"
+},
+{
+"start": 1865,
+"text": "Claudia Denkinger who was the previous"
+},
+{
+"start": 1866,
+"text": "head of of find uh in Geneva and uh"
+},
+{
+"start": 1869,
+"text": "their team uh works to uh through you"
+},
+{
+"start": 1873,
+"text": "know database reviews attending"
+},
+{
+"start": 1874,
+"text": "conferences they developed a database of"
+},
+{
+"start": 1876,
+"text": "over 600 companies with technologies"
+},
+{
+"start": 1878,
+"text": "that could potentially be applied to TB"
+},
+{
+"start": 1881,
+"text": "and many of them have now are working"
+},
+{
+"start": 1882,
+"text": "with them to sort of conduct either"
+},
+{
+"start": 1884,
+"text": "early studies and some of them later"
+},
+{
+"start": 1886,
+"text": "studies of of of novel tests that"
+},
+{
+"start": 1888,
+"text": "they've developed and so what we do once"
+},
+{
+"start": 1890,
+"text": "we identify products is that we conduct"
+},
+{
+"start": 1892,
+"text": "iterative studies of of early stage"
+},
+{
+"start": 1894,
+"text": "tests to provide feedback to developers"
+},
+{
+"start": 1896,
+"text": "on how they whether their current"
+},
+{
+"start": 1898,
+"text": "version is meeting targets, what might"
+},
+{
+"start": 1899,
+"text": "need to be improved. Um, as they get"
+},
+{
+"start": 1901,
+"text": "advanced um to sort of design lock"
+},
+{
+"start": 1903,
+"text": "tests, we conduct multic-enter"
+},
+{
+"start": 1904,
+"text": "assessments to facilitate who policy"
+},
+{
+"start": 1907,
+"text": "review. Um, and then we have a a group"
+},
+{
+"start": 1910,
+"text": "of folks who are focused on looking at"
+},
+{
+"start": 1912,
+"text": "costs of novel TV diagnostics but also"
+},
+{
+"start": 1914,
+"text": "algorithms uh including sort of novel"
+},
+{
+"start": 1916,
+"text": "tests."
+},
+{
+"start": 1918,
+"text": "Um I think what's unique about this"
+},
+{
+"start": 1920,
+"text": "study, it's sort of an adaptive"
+},
+{
+"start": 1922,
+"text": "diagnostic accuracy sort of approach um"
+},
+{
+"start": 1924,
+"text": "using platform designs and basian"
+},
+{
+"start": 1926,
+"text": "decision-making um which was really sort"
+},
+{
+"start": 1929,
+"text": "of the the the brainchild of of Patrick"
+},
+{
+"start": 1931,
+"text": "Phillips who's also here today. Um and"
+},
+{
+"start": 1934,
+"text": "what we do is we have a specific group"
+},
+{
+"start": 1936,
+"text": "of patients like adults or adults with"
+},
+{
+"start": 1938,
+"text": "adults with TB or children with TB or"
+},
+{
+"start": 1940,
+"text": "people with drug resistance depending on"
+},
+{
+"start": 1942,
+"text": "the type of test we want. Um we have"
+},
+{
+"start": 1944,
+"text": "comparator tests right that we always do"
+},
+{
+"start": 1946,
+"text": "and that's the current tests expert"
+},
+{
+"start": 1948,
+"text": "ultra and spear microscopy and then we"
+},
+{
+"start": 1951,
+"text": "conduct multiple test novel test"
+},
+{
+"start": 1952,
+"text": "evaluations simultaneously right so"
+},
+{
+"start": 1954,
+"text": "we're able to add and drop novel index"
+},
+{
+"start": 1957,
+"text": "test uh continuously throughout the"
+},
+{
+"start": 1959,
+"text": "protocol and that allows us to cycle"
+},
+{
+"start": 1961,
+"text": "through uh as many tests as feasibly the"
+},
+{
+"start": 1964,
+"text": "the labs in the countries we work with"
+},
+{
+"start": 1965,
+"text": "can handle. um over the last you know"
+},
+{
+"start": 1968,
+"text": "five years I think we've looked at more"
+},
+{
+"start": 1970,
+"text": "than 50 tests um across about seven"
+},
+{
+"start": 1972,
+"text": "countries and so I think really I mean"
+},
+{
+"start": 1974,
+"text": "it's a major sort of advance in sort of"
+},
+{
+"start": 1976,
+"text": "from going from many test many studies"
+},
+{
+"start": 1978,
+"text": "before which were just designed to"
+},
+{
+"start": 1979,
+"text": "solely look at sort of one test and"
+},
+{
+"start": 1981,
+"text": "would take three or four years to just"
+},
+{
+"start": 1983,
+"text": "complete the evaluation of that one"
+},
+{
+"start": 1985,
+"text": "assessment"
+},
+{
+"start": 1987,
+"text": "we're fortunate to work with uh uh uh"
+},
+{
+"start": 1989,
+"text": "partners uh who uh really operate"
+},
+{
+"start": 1992,
+"text": "worldclass TB trial sites in in multiple"
+},
+{
+"start": 1994,
+"text": "highen countries our sites are"
+},
+{
+"start": 1996,
+"text": "distributed across Africa, West Africa,"
+},
+{
+"start": 1999,
+"text": "Nigeria, South Africa, Zambia um uh uh"
+},
+{
+"start": 2004,
+"text": "uh and Mozambique for kids and then"
+},
+{
+"start": 2006,
+"text": "Uganda in sort of East Africa in Asia."
+},
+{
+"start": 2008,
+"text": "We have India, Vietnam and the"
+},
+{
+"start": 2010,
+"text": "Philippines and then uh Georgia is a"
+},
+{
+"start": 2012,
+"text": "site in Eastern Europe that has"
+},
+{
+"start": 2013,
+"text": "incredibly high levels of sort of drug"
+},
+{
+"start": 2015,
+"text": "resistance."
+},
+{
+"start": 2019,
+"text": "One aspect of our work and that's"
+},
+{
+"start": 2020,
+"text": "related to advancing oral swabs as a a"
+},
+{
+"start": 2024,
+"text": "novel sample type for TB diagnosis. Um,"
+},
+{
+"start": 2026,
+"text": "and so, uh, I'm going to focus on oral"
+},
+{
+"start": 2028,
+"text": "swabs. One, because I think that's the"
+},
+{
+"start": 2030,
+"text": "work that's advanced the most, but, you"
+},
+{
+"start": 2032,
+"text": "know, it's also, I think, rep"
+},
+{
+"start": 2033,
+"text": "representative of sort of what we're"
+},
+{
+"start": 2034,
+"text": "trying to achieve with nonspeedom based"
+},
+{
+"start": 2036,
+"text": "testing. Um, a key advantage of oral"
+},
+{
+"start": 2038,
+"text": "swabs is that they're easy to collect"
+},
+{
+"start": 2040,
+"text": "from people of all ages, right? Um, and"
+},
+{
+"start": 2042,
+"text": "we we somewhat know this from COVID. Um,"
+},
+{
+"start": 2045,
+"text": "but now we've looked at this in the"
+},
+{
+"start": 2047,
+"text": "context of TB as well. Um so we've we've"
+},
+{
+"start": 2049,
+"text": "shown in uh in preference assessments"
+},
+{
+"start": 2052,
+"text": "led by sort of Andrew Kirkoff and Norah"
+},
+{
+"start": 2054,
+"text": "West um that these are easy to collect"
+},
+{
+"start": 2056,
+"text": "from people of all ages. Um and so"
+},
+{
+"start": 2058,
+"text": "they're preferred over speedum"
+},
+{
+"start": 2059,
+"text": "collection. Um so about uh you know"
+},
+{
+"start": 2061,
+"text": "nearly 60% preferred tongue swap"
+},
+{
+"start": 2063,
+"text": "collection compared to 20% for speedum"
+},
+{
+"start": 2066,
+"text": "and and 17% with no preference. Uh"
+},
+{
+"start": 2068,
+"text": "people also report that they're easier"
+},
+{
+"start": 2070,
+"text": "sample to provide right overwhelmingly"
+},
+{
+"start": 2072,
+"text": "about 74% and they're much less likely"
+},
+{
+"start": 2075,
+"text": "to lead to discomfort than speed"
+},
+{
+"start": 2077,
+"text": "production only 10% versus 51 for"
+},
+{
+"start": 2079,
+"text": "speedum. That said, I mean, I think"
+},
+{
+"start": 2081,
+"text": "there are still I think the qualitative"
+},
+{
+"start": 2082,
+"text": "insights are are interesting, right? Um,"
+},
+{
+"start": 2084,
+"text": "so I think people recognize that it's"
+},
+{
+"start": 2086,
+"text": "easier to collect, it's more accessible,"
+},
+{
+"start": 2088,
+"text": "it's it'll be more available. Um, but at"
+},
+{
+"start": 2091,
+"text": "the same time, there's a, you know, in"
+},
+{
+"start": 2092,
+"text": "terms of challenges for implementation."
+},
+{
+"start": 2094,
+"text": "What we learned is that, you know,"
+},
+{
+"start": 2095,
+"text": "there's an inherent trust in sputum both"
+},
+{
+"start": 2097,
+"text": "from health workers and patients, right?"
+},
+{
+"start": 2099,
+"text": "It's from health workers, it's what"
+},
+{
+"start": 2100,
+"text": "they've been trained on. It's what they"
+},
+{
+"start": 2101,
+"text": "they they think that they've been doing"
+},
+{
+"start": 2103,
+"text": "for patients. They feel like it's more"
+},
+{
+"start": 2105,
+"text": "direct directly related to kind of a"
+},
+{
+"start": 2106,
+"text": "disease in their lungs. So we have to"
+},
+{
+"start": 2108,
+"text": "kind of overcome some of those hurdles"
+},
+{
+"start": 2110,
+"text": "um in terms of educating both health"
+},
+{
+"start": 2111,
+"text": "workers and patients in order for"
+},
+{
+"start": 2113,
+"text": "swabbed testing to have sort of high"
+},
+{
+"start": 2115,
+"text": "uptake."
+},
+{
+"start": 2117,
+"text": "In addition to kind of uh that work and"
+},
+{
+"start": 2119,
+"text": "we've done we and others um have worked"
+},
+{
+"start": 2121,
+"text": "together to do a lot of work to learn uh"
+},
+{
+"start": 2124,
+"text": "quite a bit about how to develop a"
+},
+{
+"start": 2126,
+"text": "swab-based molecular test for TB. For"
+},
+{
+"start": 2129,
+"text": "those of you in other areas, you know,"
+},
+{
+"start": 2130,
+"text": "whether it's, you know, HIV or or or"
+},
+{
+"start": 2132,
+"text": "COVID or other viruses, um TB is"
+},
+{
+"start": 2135,
+"text": "different, right? With a viral disease,"
+},
+{
+"start": 2137,
+"text": "you have millions of copies of virus,"
+},
+{
+"start": 2138,
+"text": "right? Lots of DNA, so much easier to"
+},
+{
+"start": 2141,
+"text": "detect. With TB, there's many less"
+},
+{
+"start": 2143,
+"text": "bacteria. The bacteria are encased in a"
+},
+{
+"start": 2146,
+"text": "a very dense uh cell wall that's hard to"
+},
+{
+"start": 2148,
+"text": "penetrate. Um, so there's a number of of"
+},
+{
+"start": 2150,
+"text": "things that are different about testing"
+},
+{
+"start": 2152,
+"text": "for TB than different than than testing"
+},
+{
+"start": 2154,
+"text": "for viruses. So, what we learned is that"
+},
+{
+"start": 2156,
+"text": "the swab type matters, right? Um, for"
+},
+{
+"start": 2158,
+"text": "TB, you need to use a swab that collects"
+},
+{
+"start": 2160,
+"text": "as much biomass as possible, right? And"
+},
+{
+"start": 2162,
+"text": "so different types of swabs um you know"
+},
+{
+"start": 2164,
+"text": "uh uh uh collect different type amounts"
+},
+{
+"start": 2167,
+"text": "of biomass right? So that's one area of"
+},
+{
+"start": 2170,
+"text": "standardization in the field that was"
+},
+{
+"start": 2171,
+"text": "needed to move to sort of the most"
+},
+{
+"start": 2172,
+"text": "effective swab types. Second we learned"
+},
+{
+"start": 2175,
+"text": "that you know swabs are stable and dry"
+},
+{
+"start": 2176,
+"text": "or in buffer even at elevated"
+},
+{
+"start": 2178,
+"text": "temperatures. So that's really important"
+},
+{
+"start": 2179,
+"text": "for something for example like for"
+},
+{
+"start": 2181,
+"text": "community based screening right you can"
+},
+{
+"start": 2182,
+"text": "collect a dry swab and you don't even"
+},
+{
+"start": 2184,
+"text": "have to put it in a fridge right it can"
+},
+{
+"start": 2185,
+"text": "stay stable at room temperature. Um we"
+},
+{
+"start": 2188,
+"text": "learned over time that tongue swabs"
+},
+{
+"start": 2190,
+"text": "especially the dorsom of the tongue"
+},
+{
+"start": 2191,
+"text": "tongue has higher yield than other nasal"
+},
+{
+"start": 2193,
+"text": "or oral swabs. And again we postulate"
+},
+{
+"start": 2195,
+"text": "the mechanisms that when when when"
+},
+{
+"start": 2197,
+"text": "people cough TV bacteria are deposited"
+},
+{
+"start": 2199,
+"text": "on the back people if you have TV"
+},
+{
+"start": 2201,
+"text": "they're deposited on the back of your"
+},
+{
+"start": 2202,
+"text": "tongue. So that's the area now that that"
+},
+{
+"start": 2204,
+"text": "we focused on for sample collection."
+},
+{
+"start": 2207,
+"text": "We've also learned that heat um uh and"
+},
+{
+"start": 2209,
+"text": "mechanical license are required to"
+},
+{
+"start": 2211,
+"text": "achieve high clinical sensitivity. So"
+},
+{
+"start": 2213,
+"text": "these are again when we work with"
+},
+{
+"start": 2214,
+"text": "developers we talk to them about"
+},
+{
+"start": 2215,
+"text": "incorporating these into their testing"
+},
+{
+"start": 2217,
+"text": "workflows. Um on the other hand um"
+},
+{
+"start": 2220,
+"text": "nucleic acid extraction and purification"
+},
+{
+"start": 2222,
+"text": "which is always necessary for sputum"
+},
+{
+"start": 2223,
+"text": "based testing is not needed right um for"
+},
+{
+"start": 2226,
+"text": "for swabbased testing and that's good"
+},
+{
+"start": 2228,
+"text": "because you know these steps add cost"
+},
+{
+"start": 2230,
+"text": "and complexity. Um and then last um you"
+},
+{
+"start": 2233,
+"text": "know one of our uh you know staff in"
+},
+{
+"start": 2235,
+"text": "Uganda interestingly just tried taking a"
+},
+{
+"start": 2238,
+"text": "swab and swirling it in sputum and"
+},
+{
+"start": 2240,
+"text": "realized that you know that works with"
+},
+{
+"start": 2242,
+"text": "the same sort of platforms that were"
+},
+{
+"start": 2243,
+"text": "originally designed for tongue swaps"
+},
+{
+"start": 2245,
+"text": "right this is not even something that"
+},
+{
+"start": 2246,
+"text": "the developers were picked up on and"
+},
+{
+"start": 2248,
+"text": "what's nice about that is that okay well"
+},
+{
+"start": 2250,
+"text": "I mean now you can have one platform"
+},
+{
+"start": 2252,
+"text": "that can test a speed sample if someone"
+},
+{
+"start": 2254,
+"text": "can produce it but now can also test a"
+},
+{
+"start": 2256,
+"text": "tongue swab if someone can't produce it."
+},
+{
+"start": 2258,
+"text": "So that was a a really a great"
+},
+{
+"start": 2259,
+"text": "observation made by a team member in"
+},
+{
+"start": 2262,
+"text": "Uganda."
+},
+{
+"start": 2264,
+"text": "Um so all of these lessons um are being"
+},
+{
+"start": 2266,
+"text": "put together by various companies that"
+},
+{
+"start": 2269,
+"text": "we're working with. Um the most advanced"
+},
+{
+"start": 2270,
+"text": "and the one I'll talk about today is"
+},
+{
+"start": 2272,
+"text": "this test by uh Plus Life which is a a"
+},
+{
+"start": 2275,
+"text": "company from China. Um they've developed"
+},
+{
+"start": 2277,
+"text": "a"
+},
+{
+"start": 2279,
+"text": "a very small device that was originally"
+},
+{
+"start": 2281,
+"text": "developed for COVID. You see on top it's"
+},
+{
+"start": 2283,
+"text": "you know kind of almost the size of my"
+},
+{
+"start": 2285,
+"text": "cell phone. It fits in the palm of my"
+},
+{
+"start": 2286,
+"text": "hand. It's battery operated integrated"
+},
+{
+"start": 2288,
+"text": "with a battery on the bottom. Um and"
+},
+{
+"start": 2291,
+"text": "then they have a simple they developed a"
+},
+{
+"start": 2293,
+"text": "simple sort of license machine um which"
+},
+{
+"start": 2295,
+"text": "again uh is uh can be operated by"
+},
+{
+"start": 2297,
+"text": "battery and together right uh these"
+},
+{
+"start": 2299,
+"text": "forms are the the mini do MTV testing"
+},
+{
+"start": 2302,
+"text": "system. It's also a very simple"
+},
+{
+"start": 2304,
+"text": "workflow. You collect the sample either"
+},
+{
+"start": 2306,
+"text": "a sputum uh swab dipped in sputum or or"
+},
+{
+"start": 2310,
+"text": "a tongue swab right? that you insert"
+},
+{
+"start": 2312,
+"text": "into the tube and as we do with CO,"
+},
+{
+"start": 2314,
+"text": "we're used to squeezing the tube and"
+},
+{
+"start": 2315,
+"text": "turning it. Uh, and then you just insert"
+},
+{
+"start": 2317,
+"text": "it into the the license machine and then"
+},
+{
+"start": 2319,
+"text": "the tube has a dropper at the end of it."
+},
+{
+"start": 2321,
+"text": "You drop a certain amount onto the test"
+},
+{
+"start": 2323,
+"text": "cartridge, insert into the device, and"
+},
+{
+"start": 2325,
+"text": "you have a result in less than 35"
+},
+{
+"start": 2326,
+"text": "minutes with less than two minutes of"
+},
+{
+"start": 2328,
+"text": "hands-on time. And the cost, this is, I"
+},
+{
+"start": 2330,
+"text": "think, the most remarkable thing, right?"
+},
+{
+"start": 2332,
+"text": "The um, uh, the per test cost is less"
+},
+{
+"start": 2335,
+"text": "than $3 compared to 12 to$15 for a gene"
+},
+{
+"start": 2338,
+"text": "expert test, right? And the cost of the"
+},
+{
+"start": 2340,
+"text": "the instruments, the two together, is"
+},
+{
+"start": 2342,
+"text": "$300 compared to $12,000 for a gene"
+},
+{
+"start": 2345,
+"text": "expert instrument. Right? So finally,"
+},
+{
+"start": 2347,
+"text": "we're at a test that is, you know, in"
+},
+{
+"start": 2349,
+"text": "some ways actually cheaper than a than a"
+},
+{
+"start": 2351,
+"text": "LED light microscope used for for speed"
+},
+{
+"start": 2354,
+"text": "microscopy. So this is a huge"
+},
+{
+"start": 2355,
+"text": "development and, you know, can actually"
+},
+{
+"start": 2357,
+"text": "we're hopeful can lead to an actual"
+},
+{
+"start": 2360,
+"text": "gamecher where we can make molecular"
+},
+{
+"start": 2362,
+"text": "testing more accessible. But of course,"
+},
+{
+"start": 2364,
+"text": "first we need to show that this works."
+},
+{
+"start": 2366,
+"text": "Um and so that's what many in this room"
+},
+{
+"start": 2368,
+"text": "have been involved in sort of doing over"
+},
+{
+"start": 2370,
+"text": "the last year. Um this these are results"
+},
+{
+"start": 2372,
+"text": "from um a multi-country diagnostic"
+},
+{
+"start": 2375,
+"text": "accuracy study of this platform. Uh we"
+},
+{
+"start": 2377,
+"text": "included about uh uh 1380 or nearly 1400"
+},
+{
+"start": 2381,
+"text": "patients. You can see there um the"
+},
+{
+"start": 2384,
+"text": "eligibility flowchart. So of these"
+},
+{
+"start": 2386,
+"text": "patients nearly half were women. Um you"
+},
+{
+"start": 2389,
+"text": "know most of them were symptomatic. Uh"
+},
+{
+"start": 2391,
+"text": "about 20% were living with HIV. Um and"
+},
+{
+"start": 2394,
+"text": "you know they had a variable sort of"
+},
+{
+"start": 2396,
+"text": "distribution of of of of TV burden right"
+},
+{
+"start": 2400,
+"text": "based on speed of expert ultra results"
+},
+{
+"start": 2401,
+"text": "right those who had a very high burden"
+},
+{
+"start": 2403,
+"text": "um but then you know quite a number that"
+},
+{
+"start": 2405,
+"text": "had low or very low burden of disease at"
+},
+{
+"start": 2407,
+"text": "least based on um a semiquantitative"
+},
+{
+"start": 2409,
+"text": "speed expert ultra results."
+},
+{
+"start": 2412,
+"text": "So these are uh the key results. Um I"
+},
+{
+"start": 2416,
+"text": "think uh there's a lot on this slide but"
+},
+{
+"start": 2418,
+"text": "if you um the first row compares um the"
+},
+{
+"start": 2421,
+"text": "sensitivity of a sputum swab with a new"
+},
+{
+"start": 2423,
+"text": "test against culture and you see that uh"
+},
+{
+"start": 2426,
+"text": "the sensitivity is 86.7% and specificity"
+},
+{
+"start": 2430,
+"text": "is very high at about 98%. Um for speed"
+},
+{
+"start": 2433,
+"text": "expert ultra those numbers were similar."
+},
+{
+"start": 2435,
+"text": "So in fact there was actually no uh uh"
+},
+{
+"start": 2437,
+"text": "significant difference in sensitivity"
+},
+{
+"start": 2439,
+"text": "between speed expert ultra testing and"
+},
+{
+"start": 2442,
+"text": "testing of the speedum swab using the"
+},
+{
+"start": 2443,
+"text": "mini dot platform. Um and the speedum"
+},
+{
+"start": 2446,
+"text": "swab was much more sensitive than speed"
+},
+{
+"start": 2449,
+"text": "microscopy. Right? So again now you have"
+},
+{
+"start": 2451,
+"text": "a lowcost molecular test which can be"
+},
+{
+"start": 2453,
+"text": "done you know uh in in any health center"
+},
+{
+"start": 2455,
+"text": "that's much more sensitive than"
+},
+{
+"start": 2456,
+"text": "microscopy. For tongue swabs um they're"
+},
+{
+"start": 2459,
+"text": "a little bit less sensitive than speed"
+},
+{
+"start": 2460,
+"text": "swabs at 80% again with high"
+},
+{
+"start": 2463,
+"text": "specificity. Um, you know, as expected,"
+},
+{
+"start": 2465,
+"text": "they're less sensitive than Sputum"
+},
+{
+"start": 2467,
+"text": "Expert ultra, but they're much more"
+},
+{
+"start": 2468,
+"text": "sensitive than Sputum microscopy. The"
+},
+{
+"start": 2471,
+"text": "takeaway is that, you know, um, both the"
+},
+{
+"start": 2474,
+"text": "Sputum swab and tongue swab, they exceed"
+},
+{
+"start": 2476,
+"text": "minimum WHO target product profile"
+},
+{
+"start": 2479,
+"text": "accuracy targets for, uh, for TB tests."
+},
+{
+"start": 2483,
+"text": "And in terms of cost effectiveness, I"
+},
+{
+"start": 2485,
+"text": "mean I think what's really interesting"
+},
+{
+"start": 2487,
+"text": "is that you know when we uh again this"
+},
+{
+"start": 2489,
+"text": "is work done by colleagues in H"
+},
+{
+"start": 2490,
+"text": "Highleberg, but what we show is that"
+},
+{
+"start": 2493,
+"text": "when you um do uh um in comparison doing"
+},
+{
+"start": 2497,
+"text": "tongue swab mini do only it's minimal"
+},
+{
+"start": 2500,
+"text": "additional cost to do a combined"
+},
+{
+"start": 2501,
+"text": "strategy where you test people first"
+},
+{
+"start": 2503,
+"text": "with a sputum if they can't produce it"
+},
+{
+"start": 2505,
+"text": "and then a tongue swab and then the"
+},
+{
+"start": 2507,
+"text": "speedome expert ultra is just dominated"
+},
+{
+"start": 2509,
+"text": "right. So it's not even um you know uh"
+},
+{
+"start": 2512,
+"text": "in in in no scenario does it sort of"
+},
+{
+"start": 2514,
+"text": "perform better if you look at the figure"
+},
+{
+"start": 2515,
+"text": "on the right. So again we have a test"
+},
+{
+"start": 2517,
+"text": "that you know is is pretty much as"
+},
+{
+"start": 2519,
+"text": "effective and much lower cost and"
+},
+{
+"start": 2521,
+"text": "because it can lead to many more people"
+},
+{
+"start": 2523,
+"text": "being tested it you know it really"
+},
+{
+"start": 2525,
+"text": "dominates the current paradigm for TB"
+},
+{
+"start": 2527,
+"text": "testing."
+},
+{
+"start": 2529,
+"text": "So I think this is just hot off the"
+},
+{
+"start": 2531,
+"text": "press. So just last week uh the WHO"
+},
+{
+"start": 2533,
+"text": "finally uh announced their guidance. Um"
+},
+{
+"start": 2536,
+"text": "and so uh they used to issue rapid"
+},
+{
+"start": 2539,
+"text": "communications but I guess now it's just"
+},
+{
+"start": 2541,
+"text": "website updates is how is how they're"
+},
+{
+"start": 2543,
+"text": "communicating. Um which you know I don't"
+},
+{
+"start": 2545,
+"text": "know pretends maybe other budget cuts"
+},
+{
+"start": 2547,
+"text": "that are happening there. But I think"
+},
+{
+"start": 2549,
+"text": "for us this is very exciting. Um this is"
+},
+{
+"start": 2551,
+"text": "uh the recommendation is written. for a"
+},
+{
+"start": 2554,
+"text": "new class of TB tests which they call"
+},
+{
+"start": 2556,
+"text": "near point of care or NPOC nucleic acid"
+},
+{
+"start": 2559,
+"text": "amplification tests and they're"
+},
+{
+"start": 2560,
+"text": "recommended to be used as the initial"
+},
+{
+"start": 2562,
+"text": "diagnostic for test for TB rather than"
+},
+{
+"start": 2564,
+"text": "sputum smear microscopy and they"
+},
+{
+"start": 2567,
+"text": "recommend that if you can't obtain"
+},
+{
+"start": 2568,
+"text": "sputum you can do these tests using"
+},
+{
+"start": 2570,
+"text": "tongue swaps right this is exactly what"
+},
+{
+"start": 2573,
+"text": "we were hoping for um and the full"
+},
+{
+"start": 2575,
+"text": "guidance is sort of sort of and uh is"
+},
+{
+"start": 2577,
+"text": "pending but now sort of countries are"
+},
+{
+"start": 2578,
+"text": "ready to uh uh to sort of start"
+},
+{
+"start": 2581,
+"text": "implementing if they choose"
+},
+{
+"start": 2583,
+"text": "So I think what's you know uh been"
+},
+{
+"start": 2584,
+"text": "fascinating about this work is that you"
+},
+{
+"start": 2586,
+"text": "know uh there's so much excitement in"
+},
+{
+"start": 2588,
+"text": "the TB community about these tests right"
+},
+{
+"start": 2590,
+"text": "and so normally you go from you know uh"
+},
+{
+"start": 2593,
+"text": "a review process to a guideline being"
+},
+{
+"start": 2596,
+"text": "issued six months later and then maybe"
+},
+{
+"start": 2598,
+"text": "countries will take another year or two"
+},
+{
+"start": 2599,
+"text": "to figure out you know what they want to"
+},
+{
+"start": 2601,
+"text": "do locally and then maybe it'll it'll"
+},
+{
+"start": 2603,
+"text": "reach the global fund and eventually"
+},
+{
+"start": 2605,
+"text": "four or five years later you'll start"
+},
+{
+"start": 2607,
+"text": "seeing some roll out here what we what"
+},
+{
+"start": 2609,
+"text": "we're saying even before the guidelines"
+},
+{
+"start": 2611,
+"text": "came out the global fund committed a"
+},
+{
+"start": 2613,
+"text": "large amount of money to support 15"
+},
+{
+"start": 2615,
+"text": "countries to uh do a massive roll out of"
+},
+{
+"start": 2617,
+"text": "these technologies uh of this technology"
+},
+{
+"start": 2619,
+"text": "at their low-level health centers. Um"
+},
+{
+"start": 2622,
+"text": "and I think that's remarkable right so"
+},
+{
+"start": 2624,
+"text": "this is supposed to start now in in Q3"
+},
+{
+"start": 2626,
+"text": "of this year so for the last nine months"
+},
+{
+"start": 2628,
+"text": "even before the guideline came out the"
+},
+{
+"start": 2631,
+"text": "countries in the global fund have been"
+},
+{
+"start": 2632,
+"text": "planning together to develop"
+},
+{
+"start": 2633,
+"text": "implementation plans um and to sort of"
+},
+{
+"start": 2635,
+"text": "you know uh verify procurement chains"
+},
+{
+"start": 2637,
+"text": "all of those things um and I think"
+},
+{
+"start": 2639,
+"text": "what's exciting for us and is that you"
+},
+{
+"start": 2641,
+"text": "know we are in the final stages of"
+},
+{
+"start": 2642,
+"text": "discussion with the Gates Foundation to"
+},
+{
+"start": 2644,
+"text": "lead an impact evaluation of this global"
+},
+{
+"start": 2646,
+"text": "rollout and that's where I'm saying it's"
+},
+{
+"start": 2648,
+"text": "coming back to implementation science"
+},
+{
+"start": 2649,
+"text": "because yes now we have the technology"
+},
+{
+"start": 2651,
+"text": "But we really need to understand like"
+},
+{
+"start": 2653,
+"text": "what is how can this actually be"
+},
+{
+"start": 2654,
+"text": "implemented successfully at scale right"
+},
+{
+"start": 2657,
+"text": "in settings where TB testing has never"
+},
+{
+"start": 2658,
+"text": "been done before. But again another sort"
+},
+{
+"start": 2661,
+"text": "of exciting uh but that's an exciting"
+},
+{
+"start": 2662,
+"text": "problem one that I'm excited about now"
+},
+{
+"start": 2664,
+"text": "that we have this uh have this"
+},
+{
+"start": 2666,
+"text": "technology. Um what's also exciting uh"
+},
+{
+"start": 2669,
+"text": "is that you know through this R2-D2 TB"
+},
+{
+"start": 2671,
+"text": "network and other efforts there's now a"
+},
+{
+"start": 2673,
+"text": "large pipeline of molecular diagnostics."
+},
+{
+"start": 2675,
+"text": "So, not just this plus- life test, but"
+},
+{
+"start": 2677,
+"text": "uh uh many other sort of near point of"
+},
+{
+"start": 2680,
+"text": "care tests that we expect will become"
+},
+{
+"start": 2681,
+"text": "available in the next year or two. And"
+},
+{
+"start": 2683,
+"text": "there are even a couple truly point of"
+},
+{
+"start": 2685,
+"text": "care tests that are instrument free that"
+},
+{
+"start": 2687,
+"text": "are in early stages of development. So,"
+},
+{
+"start": 2689,
+"text": "I'm hopeful that in the next five years,"
+},
+{
+"start": 2691,
+"text": "we'll get closer to this idea of e"
+},
+{
+"start": 2693,
+"text": "either kind of a home test or a self"
+},
+{
+"start": 2695,
+"text": "test for TB. Um but, you know, I mean,"
+},
+{
+"start": 2697,
+"text": "we're still a ways away from that."
+},
+{
+"start": 2700,
+"text": "So, I think that's my last slide. Yeah."
+},
+{
+"start": 2702,
+"text": "Um so just to conclude um TB is still"
+},
+{
+"start": 2705,
+"text": "thriving as a global public health"
+},
+{
+"start": 2707,
+"text": "threat uh driven by social injustices"
+},
+{
+"start": 2709,
+"text": "and and service access barriers. Better"
+},
+{
+"start": 2712,
+"text": "implementation of current tools in a"
+},
+{
+"start": 2713,
+"text": "manner that reduces access barriers and"
+},
+{
+"start": 2715,
+"text": "improves quality of care can have"
+},
+{
+"start": 2717,
+"text": "substantial impact. And then I think you"
+},
+{
+"start": 2719,
+"text": "know what's really exciting is that um"
+},
+{
+"start": 2721,
+"text": "you know these lowcost widespread"
+},
+{
+"start": 2723,
+"text": "molecular testing is finally close to"
+},
+{
+"start": 2725,
+"text": "becoming a reality with slot-based"
+},
+{
+"start": 2728,
+"text": "platforms and we're hopeful that they'll"
+},
+{
+"start": 2729,
+"text": "accelerate progress towards NTB targets."
+},
+{
+"start": 2732,
+"text": "Um there's too many people to thank to"
+},
+{
+"start": 2735,
+"text": "list them on a slide and so I'll just"
+},
+{
+"start": 2738,
+"text": "say you know really grateful to the"
+},
+{
+"start": 2740,
+"text": "study team that were involved in this"
+},
+{
+"start": 2741,
+"text": "work. Um and not everyone is shown in"
+},
+{
+"start": 2743,
+"text": "these pictures. Um but this really a"
+},
+{
+"start": 2746,
+"text": "large number of people uh across you"
+},
+{
+"start": 2748,
+"text": "know uh many countries that contributed"
+},
+{
+"start": 2750,
+"text": "to this uh uh to this work and of course"
+},
+{
+"start": 2753,
+"text": "you know uh funding from the NIH um USAD"
+},
+{
+"start": 2757,
+"text": "gates foundation and global health labs."
+},
+{
+"start": 2759,
+"text": "I'll stop there questions."
+},
+{
+"start": 2772,
+"text": "Don't be shy."
+},
+{
+"start": 2777,
+"text": ">> Fine."
+},
+{
+"start": 2779,
+"text": "It's a very nice description of a"
+},
+{
+"start": 2783,
+"text": "journey that I think you're all you're"
+},
+{
+"start": 2786,
+"text": "very pleased about the success that came"
+},
+{
+"start": 2788,
+"text": "out of it for for the near point of care"
+},
+{
+"start": 2790,
+"text": "test. Could you describe a little bit on"
+},
+{
+"start": 2793,
+"text": "the um pipeline of possible new you know"
+},
+{
+"start": 2798,
+"text": "emerging diagnostics? What are the key"
+},
+{
+"start": 2800,
+"text": "motivating drivers for companies to even"
+},
+{
+"start": 2803,
+"text": "consider working in TV?"
+},
+{
+"start": 2806,
+"text": ">> Yeah, I mean I think it's a great"
+},
+{
+"start": 2807,
+"text": "question, right? So one is that um you"
+},
+{
+"start": 2809,
+"text": "know I think what we've realized is that"
+},
+{
+"start": 2810,
+"text": "you know a significant amount of money"
+},
+{
+"start": 2812,
+"text": "was invested uh during the covid"
+},
+{
+"start": 2813,
+"text": "pandemic right billions of dollars in"
+},
+{
+"start": 2815,
+"text": "developing new tests um uh molecular"
+},
+{
+"start": 2818,
+"text": "tests in particular but also sort of"
+},
+{
+"start": 2819,
+"text": "antigen based tests and these uh and"
+},
+{
+"start": 2822,
+"text": "many small companies you know were"
+},
+{
+"start": 2823,
+"text": "awarded sort of uh uh money and they"
+},
+{
+"start": 2825,
+"text": "developed you know products um and but"
+},
+{
+"start": 2828,
+"text": "now you know co testing has just"
+},
+{
+"start": 2830,
+"text": "plummeted right um hardly anyone is"
+},
+{
+"start": 2832,
+"text": "testing for CO anymore so now you have"
+},
+{
+"start": 2835,
+"text": "all of these developers and platforms"
+},
+{
+"start": 2837,
+"text": "that are looking for other tests to do,"
+},
+{
+"start": 2839,
+"text": "right? Um and so we've been able to"
+},
+{
+"start": 2841,
+"text": "attract many of them to TV as one, you"
+},
+{
+"start": 2844,
+"text": "know, possible sort of way. I mean, um"
+},
+{
+"start": 2846,
+"text": "and you know, the reality is that, you"
+},
+{
+"start": 2848,
+"text": "know, the TB testing market is is"
+},
+{
+"start": 2850,
+"text": "substantial, right? I mean, hundreds of"
+},
+{
+"start": 2852,
+"text": "millions of TB tests are done worldwide"
+},
+{
+"start": 2854,
+"text": "sort of every year. And so I think"
+},
+{
+"start": 2855,
+"text": "companies are realizing now through a"
+},
+{
+"start": 2857,
+"text": "lot of education, again done by our our"
+},
+{
+"start": 2859,
+"text": "team in Herleberg, that this is actually"
+},
+{
+"start": 2860,
+"text": "sort of a viable market to to get into."
+},
+{
+"start": 2863,
+"text": "Um and I think what we're going to see"
+},
+{
+"start": 2864,
+"text": "is kind of regional diversity, right?"
+},
+{
+"start": 2866,
+"text": "Where you have your manufacturers and"
+},
+{
+"start": 2869,
+"text": "companies in Asia who are maybe"
+},
+{
+"start": 2870,
+"text": "supplying a lot of the Asian sites. Um"
+},
+{
+"start": 2872,
+"text": "you know, some also going to Africa, but"
+},
+{
+"start": 2874,
+"text": "we're also seeing now sort of a lot of"
+},
+{
+"start": 2875,
+"text": "manufacturing happening in South Africa"
+},
+{
+"start": 2877,
+"text": "and other places. So I think you know"
+},
+{
+"start": 2880,
+"text": "what's been challenging over the last 10"
+},
+{
+"start": 2882,
+"text": "years is reliance on a sing a single"
+},
+{
+"start": 2884,
+"text": "manufacturer, right? Gene expert based"
+},
+{
+"start": 2886,
+"text": "in Sunnyville, right? And so any uh"
+},
+{
+"start": 2889,
+"text": "issues with production, any changes in"
+},
+{
+"start": 2891,
+"text": "politics, like for example, Sephiid was"
+},
+{
+"start": 2893,
+"text": "bought by Danahare, a large holding"
+},
+{
+"start": 2895,
+"text": "company, which for a while decided it"
+},
+{
+"start": 2898,
+"text": "was going to move away from TB. So it"
+},
+{
+"start": 2900,
+"text": "actually stopped production of the Gene"
+},
+{
+"start": 2901,
+"text": "Expert Edge platform that I that I"
+},
+{
+"start": 2903,
+"text": "mentioned um for example. So you know,"
+},
+{
+"start": 2906,
+"text": "these kinds of things you're liable to,"
+},
+{
+"start": 2907,
+"text": "right? When you're you're relying on one"
+},
+{
+"start": 2909,
+"text": "developer. And I think what I'm hopeful"
+},
+{
+"start": 2911,
+"text": "for over the next five years is that"
+},
+{
+"start": 2912,
+"text": "we're not going to be in that situation"
+},
+{
+"start": 2914,
+"text": "anymore where we have a number of of"
+},
+{
+"start": 2916,
+"text": "developers who are actually competing"
+},
+{
+"start": 2917,
+"text": "right both based on price and quality"
+},
+{
+"start": 2920,
+"text": "and and sometimes based on politics of"
+},
+{
+"start": 2922,
+"text": "you know India wants a manufacturer from"
+},
+{
+"start": 2924,
+"text": "India etc. Right."
+},
+{
+"start": 2927,
+"text": ">> Good to see you."
+},
+{
+"start": 2928,
+"text": ">> Thank you again."
+},
+{
+"start": 2929,
+"text": ">> Good to see you. Um so I have a question"
+},
+{
+"start": 2932,
+"text": "and I'm not a TV researcher as you know"
+},
+{
+"start": 2934,
+"text": "uh but I have worked a lot with HIV. I"
+},
+{
+"start": 2937,
+"text": "was really, you know, struck by what's"
+},
+{
+"start": 2940,
+"text": "happened around incidents and the number"
+},
+{
+"start": 2942,
+"text": "backend prevalence of TB. Basically,"
+},
+{
+"start": 2944,
+"text": "it's not going well. Um, and perhaps"
+},
+{
+"start": 2946,
+"text": "these new tools will help. I'm just"
+},
+{
+"start": 2948,
+"text": "wondering though, you also mentioned"
+},
+{
+"start": 2950,
+"text": "that certain populations like urban"
+},
+{
+"start": 2952,
+"text": "populations and crowded conditions are"
+},
+{
+"start": 2954,
+"text": "higher risk. You know, about the search"
+},
+{
+"start": 2956,
+"text": "trials obviously run by Moses Kami and"
+},
+{
+"start": 2959,
+"text": "Dian Havler and others. Um are there"
+},
+{
+"start": 2962,
+"text": "have you worked with modelers to look at"
+},
+{
+"start": 2963,
+"text": "other approaches like community based"
+},
+{
+"start": 2965,
+"text": "approaches picking up latent TB uh"
+},
+{
+"start": 2968,
+"text": "infectious TB how and also I have a"
+},
+{
+"start": 2971,
+"text": "question how would these tests have like"
+},
+{
+"start": 2974,
+"text": "what would the sensitivity be in a"
+},
+{
+"start": 2975,
+"text": "latent case a not active case I'm"
+},
+{
+"start": 2978,
+"text": "assuming it's going to be lower but"
+},
+{
+"start": 2980,
+"text": "could you foresee a a world where really"
+},
+{
+"start": 2982,
+"text": "incidence is able to go down where"
+},
+{
+"start": 2984,
+"text": "you're able to go to the high-risisk"
+},
+{
+"start": 2985,
+"text": "populations and really bring the"
+},
+{
+"start": 2987,
+"text": "incidence down of TB which and with uh"
+},
+{
+"start": 2991,
+"text": "worldwide have a huge impact because"
+},
+{
+"start": 2993,
+"text": "this what we're doing so far is not"
+},
+{
+"start": 2995,
+"text": "working."
+},
+{
+"start": 2995,
+"text": ">> Yeah. No, 100%. Right. I mean there are"
+},
+{
+"start": 2998,
+"text": "um there are studies going all the way"
+},
+{
+"start": 3000,
+"text": "back to the 60s and like you know George"
+},
+{
+"start": 3003,
+"text": "Comtock and others right people who are"
+},
+{
+"start": 3004,
+"text": "founders in Melody who showed like in"
+},
+{
+"start": 3006,
+"text": "Alaska right if you can combine"
+},
+{
+"start": 3008,
+"text": "effective mass community based screening"
+},
+{
+"start": 3010,
+"text": "with X-ray with linkage to TB treatment"
+},
+{
+"start": 3014,
+"text": "and then linkage to uh uh treatment for"
+},
+{
+"start": 3016,
+"text": "TB infection. Right? the INH back in the"
+},
+{
+"start": 3019,
+"text": "day. Uh you can massively reduce TB"
+},
+{
+"start": 3022,
+"text": "incidents, right? Uh and that's now been"
+},
+{
+"start": 3024,
+"text": "repeated. It was shown in Vietnam by um"
+},
+{
+"start": 3027,
+"text": "Guy Marks and uh and Greg Fox uh where"
+},
+{
+"start": 3029,
+"text": "they did a a similar study in the modern"
+},
+{
+"start": 3032,
+"text": "era in communities in Vietnam. Again,"
+},
+{
+"start": 3034,
+"text": "massive reduction in incidents by"
+},
+{
+"start": 3036,
+"text": "combining those interventions, right?"
+},
+{
+"start": 3038,
+"text": "Active case finding with chest X-ray, uh"
+},
+{
+"start": 3041,
+"text": "you know, gene expert testing to"
+},
+{
+"start": 3042,
+"text": "identify active cases and preventive"
+},
+{
+"start": 3044,
+"text": "therapy, right? So we know what to do"
+},
+{
+"start": 3047,
+"text": "right but the question is like you know"
+},
+{
+"start": 3049,
+"text": "is it feasible to do with the current"
+},
+{
+"start": 3050,
+"text": "tools we have at scale right and I think"
+},
+{
+"start": 3053,
+"text": "many many programs are concluding that"
+},
+{
+"start": 3055,
+"text": "it's not right it's it's not easy to"
+},
+{
+"start": 3057,
+"text": "implement mass test X-ray screening"
+},
+{
+"start": 3060,
+"text": "programs right it takes uh uh the the"
+},
+{
+"start": 3063,
+"text": "infrastructure to do that um including"
+},
+{
+"start": 3065,
+"text": "the X-ray machinery um is not quite"
+},
+{
+"start": 3068,
+"text": "there it's getting better now we have"
+},
+{
+"start": 3069,
+"text": "CAD algorithms like all these things I"
+},
+{
+"start": 3071,
+"text": "starting to get there right um for"
+},
+{
+"start": 3073,
+"text": "preventive therapy right it's still very"
+},
+{
+"start": 3074,
+"text": "difficult to get people to take uh"
+},
+{
+"start": 3077,
+"text": "treatment for you know uh even 12 weeks"
+},
+{
+"start": 3080,
+"text": "or longer right if you're feeling"
+},
+{
+"start": 3082,
+"text": "healthy right we can't even get that to"
+},
+{
+"start": 3083,
+"text": "happen for immigrants in the US who are"
+},
+{
+"start": 3085,
+"text": "eligible for preventive therapy so I"
+},
+{
+"start": 3087,
+"text": "think we still need shorter regimens"
+},
+{
+"start": 3089,
+"text": "which you know folks you know are"
+},
+{
+"start": 3090,
+"text": "working on but we're we're getting"
+},
+{
+"start": 3092,
+"text": "closer to all of those things and the"
+},
+{
+"start": 3093,
+"text": "last piece of it is a diagnostics right"
+},
+{
+"start": 3096,
+"text": "um so I think we need test you know you"
+},
+{
+"start": 3099,
+"text": "can go and test people in the community"
+},
+{
+"start": 3100,
+"text": "if you're collecting their sputum and"
+},
+{
+"start": 3102,
+"text": "you're transporting it back you need"
+},
+{
+"start": 3103,
+"text": "find you need a way take get the result"
+},
+{
+"start": 3105,
+"text": "back to them, right? And actually have"
+},
+{
+"start": 3107,
+"text": "them linked to care. But now again with"
+},
+{
+"start": 3109,
+"text": "with at least that part of it, I'm"
+},
+{
+"start": 3111,
+"text": "hopeful with these types of tests, we"
+},
+{
+"start": 3113,
+"text": "can actually do the testing at on on"
+},
+{
+"start": 3115,
+"text": "site within 30 minutes, right? Where"
+},
+{
+"start": 3117,
+"text": "people can wait for their result um and"
+},
+{
+"start": 3118,
+"text": "and not have to sort of and then be"
+},
+{
+"start": 3120,
+"text": "linked to care, right? for the screening"
+},
+{
+"start": 3123,
+"text": "part of it. There's actually I didn't"
+},
+{
+"start": 3125,
+"text": "talk about this part of our work, but"
+},
+{
+"start": 3126,
+"text": "we're we're doing a lot of work with"
+},
+{
+"start": 3128,
+"text": "looking at using AI both based"
+},
+{
+"start": 3131,
+"text": "approaches to listening to lung sounds"
+},
+{
+"start": 3133,
+"text": "and cough sounds is a much simpler way"
+},
+{
+"start": 3135,
+"text": "to screen for TB than chest X-ray."
+},
+{
+"start": 3137,
+"text": "Right? So, I guess what I'm saying is we"
+},
+{
+"start": 3138,
+"text": "know what to do, but the tools to do it"
+},
+{
+"start": 3140,
+"text": "at scale I don't think are quite there"
+},
+{
+"start": 3142,
+"text": "yet. But I'm curious what you know what"
+},
+{
+"start": 3144,
+"text": "others in the room think."
+},
+{
+"start": 3146,
+"text": ">> I have a question from Judy Han. Um I"
+},
+{
+"start": 3149,
+"text": "just unmuted her. Judy."
+},
+{
+"start": 3152,
+"text": ">> Hi. Thanks. Thanks, Adithia. Great great"
+},
+{
+"start": 3154,
+"text": "work. Um, just because you're so well"
+},
+{
+"start": 3156,
+"text": "connected, I wanted to ask what you"
+},
+{
+"start": 3158,
+"text": "think um, our US government is thinking"
+},
+{
+"start": 3162,
+"text": "about TB these days. Are they"
+},
+{
+"start": 3164,
+"text": "interested? I'm u very perplexed by, you"
+},
+{
+"start": 3168,
+"text": "know, the push to do implementation"
+},
+{
+"start": 3170,
+"text": "science, but that's context specific and"
+},
+{
+"start": 3172,
+"text": "where TV is is not for the most part"
+},
+{
+"start": 3175,
+"text": "necessarily the US. So, how do those"
+},
+{
+"start": 3177,
+"text": "work together? Do you think that there"
+},
+{
+"start": 3179,
+"text": "is a future of you know US based"
+},
+{
+"start": 3182,
+"text": "collaborations or collaborations with uh"
+},
+{
+"start": 3186,
+"text": "you know where uh places where TV is"
+},
+{
+"start": 3188,
+"text": "funded by our government. Thanks."
+},
+{
+"start": 3191,
+"text": ">> Yeah, thanks Judy and and thanks for"
+},
+{
+"start": 3193,
+"text": "joining as well. Um it's a great"
+},
+{
+"start": 3195,
+"text": "question. Um you know I was pessimistic"
+},
+{
+"start": 3198,
+"text": "for about this for a while but then you"
+},
+{
+"start": 3200,
+"text": "know on the other hand I mean you know"
+},
+{
+"start": 3202,
+"text": "um I I do think there is you know at"
+},
+{
+"start": 3206,
+"text": "least within"
+},
+{
+"start": 3208,
+"text": "parts of you know the government that"
+},
+{
+"start": 3211,
+"text": "people do care about TB right and"
+},
+{
+"start": 3212,
+"text": "they're still releasing TB specific RFAS"
+},
+{
+"start": 3215,
+"text": "right the TBRU one is a is a good"
+},
+{
+"start": 3217,
+"text": "example uh and there's others and so I"
+},
+{
+"start": 3220,
+"text": "think people still recognize that uh TB"
+},
+{
+"start": 3223,
+"text": "is an important issue I think things"
+},
+{
+"start": 3225,
+"text": "that going on in the news including"
+},
+{
+"start": 3226,
+"text": "what's happening in San Francisco. I"
+},
+{
+"start": 3228,
+"text": "think there's another outbreak happening"
+},
+{
+"start": 3229,
+"text": "in Philadelphia in schools. All of these"
+},
+{
+"start": 3231,
+"text": "things are um you know uh uh keeping it"
+},
+{
+"start": 3234,
+"text": "sort of in the news. But um I do think"
+},
+{
+"start": 3237,
+"text": "from a research standpoint there is an"
+},
+{
+"start": 3238,
+"text": "emphasis on you know wanting to to show"
+},
+{
+"start": 3242,
+"text": "as you know for all foreign research"
+},
+{
+"start": 3243,
+"text": "like what the benefit is to us uh uh"
+},
+{
+"start": 3246,
+"text": "communities. Um, and I think we're"
+},
+{
+"start": 3249,
+"text": "fortunate here in California to have uh"
+},
+{
+"start": 3252,
+"text": "uh many years of close collaboration"
+},
+{
+"start": 3254,
+"text": "with the California Department of Public"
+},
+{
+"start": 3256,
+"text": "Health as well as local health"
+},
+{
+"start": 3257,
+"text": "departments um whether that's in San"
+},
+{
+"start": 3259,
+"text": "Francisco or in other areas and I think"
+},
+{
+"start": 3262,
+"text": "more and more there are folks you know"
+},
+{
+"start": 3263,
+"text": "thinking about um you know how can we"
+},
+{
+"start": 3266,
+"text": "leverage those networks to uh study some"
+},
+{
+"start": 3268,
+"text": "of the things that we're interested in."
+},
+{
+"start": 3270,
+"text": "Um I know uh you know a colleague at"
+},
+{
+"start": 3272,
+"text": "Emory uh Serita Shaw she's actually"
+},
+{
+"start": 3275,
+"text": "working with you know several"
+},
+{
+"start": 3276,
+"text": "jurisdictions in California and she"
+},
+{
+"start": 3278,
+"text": "moved her RO1 which was originally in"
+},
+{
+"start": 3280,
+"text": "South Africa which obviously you guys"
+},
+{
+"start": 3282,
+"text": "know can't happen. So that that was"
+},
+{
+"start": 3284,
+"text": "moved to be working with CDPH here,"
+},
+{
+"start": 3287,
+"text": "right? So I think there is an"
+},
+{
+"start": 3288,
+"text": "opportunity um but not just an"
+},
+{
+"start": 3290,
+"text": "opportunity, a need, right? An"
+},
+{
+"start": 3291,
+"text": "interesting paradox is that we're"
+},
+{
+"start": 3293,
+"text": "developing all of these new tests for"
+},
+{
+"start": 3295,
+"text": "TB, right? That are going to be"
+},
+{
+"start": 3296,
+"text": "available worldwide. But now we're"
+},
+{
+"start": 3298,
+"text": "behind in the US, right? Because many of"
+},
+{
+"start": 3300,
+"text": "these companies are not interested in"
+},
+{
+"start": 3302,
+"text": "going through FDA approval or they don't"
+},
+{
+"start": 3304,
+"text": "have the they're not going to dedicate"
+},
+{
+"start": 3305,
+"text": "money to that, right, to do the studies"
+},
+{
+"start": 3307,
+"text": "in the US. And so we're still stuck with"
+},
+{
+"start": 3309,
+"text": "the old version of the gene expert. we"
+},
+{
+"start": 3311,
+"text": "don't even have the new version of gene"
+},
+{
+"start": 3312,
+"text": "expert as a test in the US. So I think"
+},
+{
+"start": 3315,
+"text": "there's a need uh for us to figure out"
+},
+{
+"start": 3317,
+"text": "how we can advance some of these tools"
+},
+{
+"start": 3320,
+"text": "um uh in the US and to work you know"
+},
+{
+"start": 3323,
+"text": "with the the the jurisdictions that we"
+},
+{
+"start": 3325,
+"text": "have the health systems that we have to"
+},
+{
+"start": 3327,
+"text": "uh you know try to sort of advance some"
+},
+{
+"start": 3329,
+"text": "of these tools in the US as well. I"
+},
+{
+"start": 3330,
+"text": "don't know if that totally answers your"
+},
+{
+"start": 3332,
+"text": "question but um you know I think you"
+},
+{
+"start": 3334,
+"text": "know time you can also speak to the US"
+},
+{
+"start": 3336,
+"text": "government's interest in TV. You've been"
+},
+{
+"start": 3338,
+"text": "to the hill more recently than I have."
+},
+{
+"start": 3341,
+"text": "No, I think you summarized it well. Um,"
+},
+{
+"start": 3343,
+"text": "considering that the cuts that the NIH"
+},
+{
+"start": 3346,
+"text": "and CDC have faced, uh, tuberculosis for"
+},
+{
+"start": 3349,
+"text": "the time being seems to have had a"
+},
+{
+"start": 3352,
+"text": "little more bit more protection. Uh, but"
+},
+{
+"start": 3354,
+"text": "it is all very precarious as it pertains"
+},
+{
+"start": 3356,
+"text": "to public health research and"
+},
+{
+"start": 3358,
+"text": "development. I think one attractant is"
+},
+{
+"start": 3361,
+"text": "American companies are behind some of"
+},
+{
+"start": 3364,
+"text": "these R&D, you know, new tools, new"
+},
+{
+"start": 3366,
+"text": "drugs, new vaccines, and that that that"
+},
+{
+"start": 3369,
+"text": "has some appeal to decision makers um in"
+},
+{
+"start": 3372,
+"text": "the administration."
+},
+{
+"start": 3378,
+"text": ">> Okay,"
+},
+{
+"start": 3381,
+"text": ">> I I promised one more. There's there's"
+},
+{
+"start": 3383,
+"text": "several, but I know that we're at time,"
+},
+{
+"start": 3386,
+"text": "but one from Basam Dolli. By expanding"
+},
+{
+"start": 3389,
+"text": "point of care and molecular tests, are"
+},
+{
+"start": 3392,
+"text": "we losing capacity for culture and"
+},
+{
+"start": 3394,
+"text": "resistance data? Does this even matter?"
+},
+{
+"start": 3398,
+"text": ">> Um, so that's again another great"
+},
+{
+"start": 3400,
+"text": "question. So one limitation of uh this"
+},
+{
+"start": 3403,
+"text": "test that I mentioned is that it's a"
+},
+{
+"start": 3404,
+"text": "it's a qualitative test. So it doesn't"
+},
+{
+"start": 3406,
+"text": "one provide a semi-quantitative value,"
+},
+{
+"start": 3408,
+"text": "but two it doesn't test for um refampant"
+},
+{
+"start": 3410,
+"text": "resistance at the same time. that's"
+},
+{
+"start": 3412,
+"text": "partially being addressed. The company's"
+},
+{
+"start": 3414,
+"text": "actually working on a uh rafampen"
+},
+{
+"start": 3416,
+"text": "resistance reflex test uh that can just"
+},
+{
+"start": 3418,
+"text": "use the leftover swab residual. Um so"
+},
+{
+"start": 3421,
+"text": "hopefully that'll be addressed soon. Um"
+},
+{
+"start": 3423,
+"text": "but you know I think uh regardless you"
+},
+{
+"start": 3426,
+"text": "know there's mult I don't think any one"
+},
+{
+"start": 3428,
+"text": "test is going to solve every need right"
+},
+{
+"start": 3430,
+"text": "for TB diagnostics and we we need to"
+},
+{
+"start": 3432,
+"text": "stop waiting for that magic bullet right"
+},
+{
+"start": 3434,
+"text": "testing for drug resistance and TB is"
+},
+{
+"start": 3436,
+"text": "complex right it requires at this point"
+},
+{
+"start": 3438,
+"text": "like you know whole genome or targeted"
+},
+{
+"start": 3441,
+"text": "sequencing to look at a large number of"
+},
+{
+"start": 3443,
+"text": "potential resistance lossi you know"
+},
+{
+"start": 3445,
+"text": "across you know many parts of the genome"
+},
+{
+"start": 3447,
+"text": "so I think that's still best done at"
+},
+{
+"start": 3448,
+"text": "reference centers right um and that and"
+},
+{
+"start": 3451,
+"text": "that's where sort of culturebased DST"
+},
+{
+"start": 3453,
+"text": "and you know targeted sequencing"
+},
+{
+"start": 3454,
+"text": "happened. Most people with drug"
+},
+{
+"start": 3456,
+"text": "resistant TB although the treatment is"
+},
+{
+"start": 3458,
+"text": "complex. So the treatment is still"
+},
+{
+"start": 3460,
+"text": "largely outside of at sort of"
+},
+{
+"start": 3462,
+"text": "specialized centers that have access to"
+},
+{
+"start": 3464,
+"text": "these tests. So no these tests are not a"
+},
+{
+"start": 3466,
+"text": "replacement for for those um they're"
+},
+{
+"start": 3469,
+"text": "going to help to diagnose more TB. We do"
+},
+{
+"start": 3471,
+"text": "need to sort of make sure that reflex"
+},
+{
+"start": 3473,
+"text": "res refamp resistance testing is still"
+},
+{
+"start": 3475,
+"text": "happening for those who are identified"
+},
+{
+"start": 3477,
+"text": "as positive by this new test. Um and"
+},
+{
+"start": 3479,
+"text": "then you know for those who have ri"
+},
+{
+"start": 3480,
+"text": "resistance continue to refer them to the"
+},
+{
+"start": 3483,
+"text": "more central sort of facilities that"
+},
+{
+"start": 3485,
+"text": "specialize in care for uh drugresistant"
+},
+{
+"start": 3487,
+"text": "disease."
+},
+{
+"start": 3489,
+"text": ">> I have three more questions but you can"
+},
+{
+"start": 3492,
+"text": "also"
+},
+{
+"start": 3492,
+"text": ">> I mean I'm I"
+},
+{
+"start": 3494,
+"text": ">> I don't want to keep people here but I'm"
+},
+{
+"start": 3496,
+"text": "happy to say"
+},
+{
+"start": 3497,
+"text": ">> okay."
+},
+{
+"start": 3499,
+"text": "Um thanks be a great talk. It's nice to"
+},
+{
+"start": 3502,
+"text": "see the full art. Pa alluded to this at"
+},
+{
+"start": 3505,
+"text": "the beginning, but also just conscious"
+},
+{
+"start": 3506,
+"text": "of the audience that you have. Do you"
+},
+{
+"start": 3509,
+"text": "have any suggestions for two things?"
+},
+{
+"start": 3512,
+"text": "One, um, if you are an early"
+},
+{
+"start": 3514,
+"text": "investigator, a student with interests"
+},
+{
+"start": 3517,
+"text": "or undifferentiated interests, what to"
+},
+{
+"start": 3520,
+"text": "do, how to get involved, good first"
+},
+{
+"start": 3522,
+"text": "steps to kind of get involved in TV"
+},
+{
+"start": 3525,
+"text": "research. And the second is if you are"
+},
+{
+"start": 3528,
+"text": "faculty or you're involved in TV"
+},
+{
+"start": 3530,
+"text": "research or in other fields. I think one"
+},
+{
+"start": 3533,
+"text": "thing that I've benefited from is your"
+},
+{
+"start": 3535,
+"text": "mentorship and and developing a"
+},
+{
+"start": 3537,
+"text": "mentorship portfolio that's kind of on"
+},
+{
+"start": 3539,
+"text": "par with your research portfolio. Do you"
+},
+{
+"start": 3541,
+"text": "have suggestions for how to do that?"
+},
+{
+"start": 3543,
+"text": "Well, for from the mentors"
+},
+{
+"start": 3547,
+"text": ">> 30 seconds"
+},
+{
+"start": 3547,
+"text": ">> 30 seconds. No, the classroom."
+},
+{
+"start": 3551,
+"text": ">> Um, yeah, I we I the second part of me"
+},
+{
+"start": 3554,
+"text": "we can talk offline, but the the first"
+},
+{
+"start": 3556,
+"text": "part I just I wanted to highlight to"
+},
+{
+"start": 3557,
+"text": "students, right? I this is still a huge"
+},
+{
+"start": 3559,
+"text": "public health problem. So, yes, we need"
+},
+{
+"start": 3561,
+"text": "more students, more young people"
+},
+{
+"start": 3562,
+"text": "involved in this space and you know the"
+},
+{
+"start": 3565,
+"text": "current trends and the current"
+},
+{
+"start": 3566,
+"text": "administration, they're not going to be"
+},
+{
+"start": 3567,
+"text": "there forever, right? So, uh that will"
+},
+{
+"start": 3569,
+"text": "change uh and things will sort of keep"
+},
+{
+"start": 3571,
+"text": "changing, right? So, I would say if this"
+},
+{
+"start": 3573,
+"text": "is an area you're passionate about,"
+},
+{
+"start": 3575,
+"text": "particularly public health and global"
+},
+{
+"start": 3576,
+"text": "health, TV is a great thing to be."
+}
+]
+}

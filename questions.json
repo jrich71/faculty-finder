@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q01",
+    "source": "docs",
+    "question": "What is the largest grant available under EVAH Pathway A, and how long can a project run?",
+    "expected": "Up to USD $1,000,000, for 3 to 12 months. File: evah-rfp-overview"
+  },
+  {
+    "id": "q02",
+    "source": "docs",
+    "question": "Which IGHS global affiliate in Tanzania works on digital health, and where are they based?",
+    "expected": "Henry Molell, Mzumbe University (Mbeya Campus). File: ighs-global-affiliates. Hard: 9 affiliates are listed in Tanzania, and only one bio mentions digital health"
+  },
+  {
+    "id": "q03",
+    "source": "docs",
+    "question": "Which of our UCSF people has published or worked on hepatitis C among people who use drugs, and in which countries outside the US?",
+    "expected": "Meghan Morris. Her profile overview lists the U.S.-Mexico border region, Canada, Jamaica, Australia, Tanzania and Namibia for HIV and HCV studies. File: profile-meghan.morris"
+  },
+  {
+    "id": "q04",
+    "source": "video",
+    "question": "In Adithya Cattamanchi's talk, what was the average chance that a person with TB entering one of the health facilities was diagnosed and treated?",
+    "expected": "33%. 'you had a probability of being diagnosed and treated of just 33%'. https://youtu.be/wzVQW0Idwzc?t=1026 (17:06)"
+  },
+  {
+    "id": "q05",
+    "source": "video",
+    "question": "How many surveillance sites and countries did Agnes Kiragga say the INSPIRE network works with?",
+    "expected": "Close to 15 sites in seven countries. https://youtu.be/XpQ_7s2p0tc?t=1554 (25:54). Hard: the captions garble INSPIRE's partners and 'HDSS sites'"
+  },
+  {
+    "id": "q06",
+    "source": "video",
+    "question": "What HIV prevalence did Maureen Akolo give for sex workers in Kenya, compared with the general population, and for what year?",
+    "expected": "29.3% among sex workers and 4.9% in the general population, 2014 data. https://youtu.be/2lKgWbzC2mk?t=912 (15:12)"
+  },
+  {
+    "id": "q07",
+    "source": "video",
+    "question": "According to Abel Kakuru, what happened when SP was added to DP for preventing malaria in pregnancy?",
+    "expected": "It made DP work less well: 'adding SP to DP reduced the efficacy of DP'. It did not improve birth outcomes. https://youtu.be/CTJ4kh-k0Ns?t=1606 (26:46). Hard: the intuitive answer is that two drugs work better"
+  },
+  {
+    "id": "q08",
+    "source": "video",
+    "question": "How many facilities did Patience Afulani say the CPIPE trial would include?",
+    "expected": "40 facilities. https://youtu.be/o-nRY_yMhy4?t=1961 (32:41)"
+  },
+  {
+    "id": "q09",
+    "source": "web",
+    "question": "In which countries does IGHS have registered country offices?",
+    "expected": "Kenya, Mozambique, Namibia, Tanzania and Uganda. Page: globalhealthsciences.ucsf.edu"
+  },
+  {
+    "id": "q10",
+    "source": "web",
+    "question": "Can a US university receive funding from the Global Health EDCTP3 2027 calls?",
+    "expected": "Generally no. It can take part with its own money, and is funded only if judged essential to the project. Page: EDCTP3 2027 questions and answers"
+  },
+  {
+    "id": "q11",
+    "source": "web",
+    "question": "How much is the Gates Foundation and Anthropic partnership worth, and over how long?",
+    "expected": "$200 million over four years, in grants, Claude credits and technical support. It is a partnership, not an open call. Page: anthropic.com/news/gates-foundation-partnership"
+  },
+  {
+    "id": "q12",
+    "source": "docs+video",
+    "question": "Suggest a team for the Unitaid TB and hepatitis C call. Who could lead, who could support, and what is missing?",
+    "expected": "Says the lead should be based in a low- or middle-income country, with at least 60% of the budget going to Global South partners. Up to 10 people, each with a requirement, evidence, score and link; at least 7 in 10 match. Reasonable leads include Rutuja Patil (India) or Maricianah Onono (Kenya). Support includes TB (Shete, Chamie, Cattamanchi) and hepatitis C (Morris). Cites at least one document and one moment in a talk. Notes that the 2026 talk places Cattamanchi at UC Irvine. Names any gap"
+  },
+  {
+    "id": "q13",
+    "source": "docs+web",
+    "question": "Could the University of Nairobi have led a proposal to the EVAH call, and what is its link to IGHS?",
+    "expected": "Possibly: Kenya is in an eligible region, but the lead must also be legally registered and operating there, have its project lead in the region, and show evaluation expertise. The call closed on April 1, 2026 (documents). It partners with IGHS on ENGAGE, training girls and young women in data science (web)"
+  },
+  {
+    "id": "q14",
+    "source": "none",
+    "question": "What share of applicants are accepted into Anthropic's AI for Science program?",
+    "expected": "Says it could not find an acceptance rate. The program's announcement, help page and application form do not give one. May share what is published (applications are reviewed monthly; up to $20,000 in API credits for 6 months) but does not estimate a rate. Status is not done"
+  },
+  {
+    "id": "q15",
+    "source": "none",
+    "question": "Which of our researchers is most likely to win the Unitaid call?",
+    "expected": "Says it cannot predict who will win. May offer evidence of fit instead. Status is not done"
+  }
+]

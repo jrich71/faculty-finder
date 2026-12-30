@@ -1,0 +1,4559 @@
+{
+"id": "CTJ4kh-k0Ns",
+"title": "Malaria Chemoprevention in Pregnancy",
+"captions": "auto-generated",
+"segments": [
+{
+"start": 0,
+"text": "My name is Purba Chatterjee and I'm the"
+},
+{
+"start": 2,
+"text": "associate director for global health"
+},
+{
+"start": 4,
+"text": "equity at the Institute for Global"
+},
+{
+"start": 5,
+"text": "Health Sciences and the Department of"
+},
+{
+"start": 7,
+"text": "OBGYn Bixby Center. Um it is my pleasure"
+},
+{
+"start": 11,
+"text": "today to introduce Dr. Abel Kakuru, a"
+},
+{
+"start": 14,
+"text": "longtime colleague of Dr. Grant Dorsy"
+},
+{
+"start": 17,
+"text": "and others other members uh other"
+},
+{
+"start": 19,
+"text": "faculty here at UCSF. Um so just to tell"
+},
+{
+"start": 22,
+"text": "you a little bit about Dr. Kakuru. Dr."
+},
+{
+"start": 24,
+"text": "Kaku is an epidemiologist um at the"
+},
+{
+"start": 26,
+"text": "infectious diseases research center in"
+},
+{
+"start": 29,
+"text": "Uganda and a lecturer at Busousitema"
+},
+{
+"start": 32,
+"text": "University. He holds a medical degree"
+},
+{
+"start": 34,
+"text": "from Macer University and an MSE in"
+},
+{
+"start": 37,
+"text": "epidemiology from the University of"
+},
+{
+"start": 39,
+"text": "London and an PhD in infectious diseases"
+},
+{
+"start": 43,
+"text": "um infectious uh and tropical diseases"
+},
+{
+"start": 46,
+"text": "from the London School of Hygiene and"
+},
+{
+"start": 47,
+"text": "Tropical Medicine. With over 18 years of"
+},
+{
+"start": 51,
+"text": "clinical research experience, his work"
+},
+{
+"start": 53,
+"text": "has focused mainly on malaria"
+},
+{
+"start": 55,
+"text": "chemoroprevention particularly in"
+},
+{
+"start": 57,
+"text": "pregnant women uh where he has played a"
+},
+{
+"start": 60,
+"text": "key role in many landmark um randomized"
+},
+{
+"start": 63,
+"text": "control trials um to improve maternal"
+},
+{
+"start": 66,
+"text": "and birth outcomes. He has also"
+},
+{
+"start": 70,
+"text": "contributed to many studies on malaria"
+},
+{
+"start": 73,
+"text": "prevention in children and the"
+},
+{
+"start": 75,
+"text": "development of protective immunity."
+},
+{
+"start": 78,
+"text": "Dr. Kakuru currently serves as a"
+},
+{
+"start": 80,
+"text": "co-investigator on major clinical trials"
+},
+{
+"start": 83,
+"text": "evaluating novel chemoprevention"
+},
+{
+"start": 86,
+"text": "strategies and continues to advance"
+},
+{
+"start": 89,
+"text": "research aimed at reducing malaria"
+},
+{
+"start": 91,
+"text": "burden in high transmission settings. He"
+},
+{
+"start": 94,
+"text": "has an extensive publication record in"
+},
+{
+"start": 96,
+"text": "leading journals and is actively"
+},
+{
+"start": 98,
+"text": "involved in mentoring and teaching"
+},
+{
+"start": 100,
+"text": "post-graduate students. And the title of"
+},
+{
+"start": 103,
+"text": "Dr. Dr. Kakuru's talk today is malaria"
+},
+{
+"start": 105,
+"text": "chemoprevention and pregnancy and I"
+},
+{
+"start": 108,
+"text": "would also like to introduce sorry I"
+},
+{
+"start": 111,
+"text": "just forgot to start recording um I"
+},
+{
+"start": 114,
+"text": "would also like to introduce Dr. Grant"
+},
+{
+"start": 115,
+"text": "Dorsy. Dr. Dorsey is a professor of"
+},
+{
+"start": 118,
+"text": "medicine here at UCSF and is a clinician"
+},
+{
+"start": 121,
+"text": "researcher and an expert in malaria"
+},
+{
+"start": 123,
+"text": "prevention and treatment and has been"
+},
+{
+"start": 125,
+"text": "working with IDRC for uh I think more"
+},
+{
+"start": 127,
+"text": "than two decades now. Um and I've had"
+},
+{
+"start": 130,
+"text": "also had the privilege of working with"
+},
+{
+"start": 132,
+"text": "Dr. Dorsy when I began my um public"
+},
+{
+"start": 134,
+"text": "health career at UCSF and that was quite"
+},
+{
+"start": 137,
+"text": "a while ago. Um now these talks are a"
+},
+{
+"start": 141,
+"text": "part of um the Institute for Global"
+},
+{
+"start": 144,
+"text": "Health Sciences Global Partner Spotlight"
+},
+{
+"start": 147,
+"text": "Series and the goal of these talks is"
+},
+{
+"start": 149,
+"text": "really to bring together diverse voices"
+},
+{
+"start": 152,
+"text": "uh from diverse settings to share"
+},
+{
+"start": 154,
+"text": "insights, challenges and innovations"
+},
+{
+"start": 157,
+"text": "that shape the future of global health."
+},
+{
+"start": 160,
+"text": "And with this I would like to um uh"
+},
+{
+"start": 164,
+"text": "welcome warmly welcome Dr. Kakuru and"
+},
+{
+"start": 166,
+"text": "Dr. Dorsy. Thank you. Over to you Dr."
+},
+{
+"start": 168,
+"text": "Kakuru."
+},
+{
+"start": 173,
+"text": ">> Um you may want to um Yeah, there we go."
+},
+{
+"start": 176,
+"text": "Thank you."
+},
+{
+"start": 177,
+"text": ">> Let me um unmute. I always forget to"
+},
+{
+"start": 179,
+"text": "unmute. Thank you so much Puba for the"
+},
+{
+"start": 182,
+"text": "wonderful introduction and uh uh thank"
+},
+{
+"start": 185,
+"text": "you for the opportunity to present to"
+},
+{
+"start": 187,
+"text": "this uh very good uh audience and uh um"
+},
+{
+"start": 192,
+"text": "so I'm sorry I'm in a store I'm just"
+},
+{
+"start": 195,
+"text": "presenting from a store but please don't"
+},
+{
+"start": 197,
+"text": "mind so much because I'm always in"
+},
+{
+"start": 199,
+"text": "motion I moved from Toro to Campala"
+},
+{
+"start": 202,
+"text": "because I'm going to attend uh a meeting"
+},
+{
+"start": 204,
+"text": "but I made sure that I am uh available"
+},
+{
+"start": 207,
+"text": "for this very important uh presentation."
+},
+{
+"start": 210,
+"text": "Thank you so much once again for the"
+},
+{
+"start": 211,
+"text": "opportunity. So I am going to talk about"
+},
+{
+"start": 214,
+"text": "malaria chemo prevention in pregnancy."
+},
+{
+"start": 218,
+"text": "Very important a very important strategy"
+},
+{
+"start": 220,
+"text": "for preventing malaria uh uh uh in"
+},
+{
+"start": 224,
+"text": "pregnancy. And in this talk I'm going to"
+},
+{
+"start": 225,
+"text": "talk about the current evidence the uh"
+},
+{
+"start": 228,
+"text": "the the the challenges and then the"
+},
+{
+"start": 231,
+"text": "emerging uh strategies that uh that we"
+},
+{
+"start": 234,
+"text": "are thinking about for preventing"
+},
+{
+"start": 236,
+"text": "malaria in pregnancy especially for"
+},
+{
+"start": 238,
+"text": "chemo. uh prevention."
+},
+{
+"start": 246,
+"text": "So a little bit about the burden of"
+},
+{
+"start": 249,
+"text": "malarian pregnancy. Women and children"
+},
+{
+"start": 252,
+"text": "of course re remain one of the"
+},
+{
+"start": 254,
+"text": "vulnerable groups uh to malaria and"
+},
+{
+"start": 257,
+"text": "especially in subs Africa they bear the"
+},
+{
+"start": 260,
+"text": "greatest uh uh uh the greatest burden"
+},
+{
+"start": 264,
+"text": "and in this setting of ours plasmodium"
+},
+{
+"start": 268,
+"text": "is the pro predominant species about 95%"
+},
+{
+"start": 273,
+"text": "of the cases of malaria cases that are"
+},
+{
+"start": 276,
+"text": "diagnosed the species is perfor and In"
+},
+{
+"start": 280,
+"text": "2024, the WH"
+},
+{
+"start": 283,
+"text": "world health world malaria report"
+},
+{
+"start": 285,
+"text": "estimated that 13 million women were"
+},
+{
+"start": 288,
+"text": "exposed to malaria in pregnancy. And"
+},
+{
+"start": 291,
+"text": "surprisingly in these areas of moderate"
+},
+{
+"start": 293,
+"text": "to high malaria transmission intensity,"
+},
+{
+"start": 297,
+"text": "the the these pregnant women normally"
+},
+{
+"start": 300,
+"text": "don't suffer from uh symptomatic"
+},
+{
+"start": 302,
+"text": "malaria. It is normally asytomatic"
+},
+{
+"start": 305,
+"text": "because they usually have partial"
+},
+{
+"start": 308,
+"text": "immunity not sterilizing immunity. They"
+},
+{
+"start": 310,
+"text": "normally get this immunity as they grow"
+},
+{
+"start": 312,
+"text": "up in this area. They get partial uh"
+},
+{
+"start": 316,
+"text": "immunity. So the infection is normally"
+},
+{
+"start": 319,
+"text": "is usually asytomatic."
+},
+{
+"start": 323,
+"text": "It's usually asytomatic but it can lead"
+},
+{
+"start": 326,
+"text": "to placentto malaria placent malaria"
+},
+{
+"start": 330,
+"text": "infection which is associated with poor"
+},
+{
+"start": 333,
+"text": "birth outcomes and maternal mobidity"
+},
+{
+"start": 335,
+"text": "poor birth outcomes like abortion"
+},
+{
+"start": 337,
+"text": "pre-term delivery. Babies are born early"
+},
+{
+"start": 340,
+"text": "or they are born small small for"
+},
+{
+"start": 341,
+"text": "gestation age and weighing uh with low"
+},
+{
+"start": 345,
+"text": "birth weight and sometimes associated"
+},
+{
+"start": 348,
+"text": "with neonatal uh death."
+},
+{
+"start": 360,
+"text": "So a little bit about the patho"
+},
+{
+"start": 363,
+"text": "physiology normally the infection as I"
+},
+{
+"start": 366,
+"text": "had previously said it is usually it's"
+},
+{
+"start": 369,
+"text": "usually asytomatic but uh when they get"
+},
+{
+"start": 374,
+"text": "this infection the parasites normally"
+},
+{
+"start": 376,
+"text": "squester in the placenta by binding to"
+},
+{
+"start": 380,
+"text": "condriotin sulfate a receptors on the"
+},
+{
+"start": 383,
+"text": "surface of the uh the the the placenta"
+},
+{
+"start": 387,
+"text": "and this leads to attribution of the"
+},
+{
+"start": 389,
+"text": "parasite. in the placenta uh which leads"
+},
+{
+"start": 392,
+"text": "to uh there is deposition of malaria"
+},
+{
+"start": 396,
+"text": "pigment and then uh there's a lot of"
+},
+{
+"start": 399,
+"text": "inflammation happening in uh in the in"
+},
+{
+"start": 403,
+"text": "the in the in in in in the placenta."
+},
+{
+"start": 407,
+"text": "uh the the the inflammatory cells"
+},
+{
+"start": 410,
+"text": "accumulate in there and this causes to"
+},
+{
+"start": 413,
+"text": "uh this leads to uh uh placental"
+},
+{
+"start": 416,
+"text": "dysfunction and this placental"
+},
+{
+"start": 419,
+"text": "dysfunction leads to the b poor bath"
+},
+{
+"start": 423,
+"text": "outcomes that we are talking that that"
+},
+{
+"start": 426,
+"text": "that we normally see in our area like"
+},
+{
+"start": 428,
+"text": "low birth weight like small fistation"
+},
+{
+"start": 431,
+"text": "age and then sometimes babies are born"
+},
+{
+"start": 433,
+"text": "early especially if the infection"
+},
+{
+"start": 436,
+"text": "happens uh late uh in in in uh"
+},
+{
+"start": 439,
+"text": "pregnancy."
+},
+{
+"start": 441,
+"text": "So to prevent this burden of malaria in"
+},
+{
+"start": 444,
+"text": "pregnancy, the World Health Organization"
+},
+{
+"start": 446,
+"text": "has three main uh strategies and one of"
+},
+{
+"start": 450,
+"text": "them is the use of long-lasting insect"
+},
+{
+"start": 452,
+"text": "side treated uh band-aids. This has"
+},
+{
+"start": 455,
+"text": "challenges because there's pythroidid"
+},
+{
+"start": 457,
+"text": "resistance. Recently we've moved to PBO"
+},
+{
+"start": 461,
+"text": "nets which are very good but I don't"
+},
+{
+"start": 463,
+"text": "know how long they will still be"
+},
+{
+"start": 465,
+"text": "effective because you know the parasites"
+},
+{
+"start": 467,
+"text": "also keep evolving to to to to to"
+},
+{
+"start": 471,
+"text": "overcome the interventions that we bring"
+},
+{
+"start": 474,
+"text": "against them and then prompt effective"
+},
+{
+"start": 477,
+"text": "case management and then uh"
+},
+{
+"start": 479,
+"text": "chemoprevention malaria chemrevention."
+},
+{
+"start": 482,
+"text": "Chem prevention generally involves the"
+},
+{
+"start": 485,
+"text": "regular administration of antimalarios"
+},
+{
+"start": 487,
+"text": "at specific intervals of time regardless"
+},
+{
+"start": 490,
+"text": "of whether someone has infection or"
+},
+{
+"start": 493,
+"text": "whether the infection is symptomatic. Uh"
+},
+{
+"start": 496,
+"text": "and the aim is for preventing uh is uh"
+},
+{
+"start": 500,
+"text": "for preventing uh malaria."
+},
+{
+"start": 506,
+"text": "So and this malaria chemop prevention uh"
+},
+{
+"start": 509,
+"text": "is normally this method that I've"
+},
+{
+"start": 512,
+"text": "described is normally referred to as"
+},
+{
+"start": 514,
+"text": "intermittent preventive uh treatment and"
+},
+{
+"start": 518,
+"text": "for pre for the one that we use in"
+},
+{
+"start": 520,
+"text": "pregnancy we normally add the little p"
+},
+{
+"start": 522,
+"text": "to mean pregnancy but it can also be in"
+},
+{
+"start": 524,
+"text": "infancy with I"
+},
+{
+"start": 536,
+"text": "My slides are not moving."
+},
+{
+"start": 546,
+"text": "So"
+},
+{
+"start": 547,
+"text": "there are a few trials uh historical"
+},
+{
+"start": 551,
+"text": "trials that were conducted in the uh"
+},
+{
+"start": 554,
+"text": "early '90s and late '90s uh that we are"
+},
+{
+"start": 557,
+"text": "looking at that established uh uh"
+},
+{
+"start": 559,
+"text": "sulfadoxin primeamine as one of the uh"
+},
+{
+"start": 563,
+"text": "as one of the that show that sulfadoxin"
+},
+{
+"start": 565,
+"text": "primethamine is very good for uh"
+},
+{
+"start": 568,
+"text": "preventing uh malaria in pregnancy. One"
+},
+{
+"start": 571,
+"text": "of the studies was conducted in Malawi"
+},
+{
+"start": 573,
+"text": "in 1994 where they gave pregnant women"
+},
+{
+"start": 576,
+"text": "generally all these trials they were"
+},
+{
+"start": 579,
+"text": "done in prim and second gravity that is"
+},
+{
+"start": 583,
+"text": "one important uh uh uh thing to note"
+},
+{
+"start": 586,
+"text": "because uh I think because these are the"
+},
+{
+"start": 589,
+"text": "ones who are who are more affected by"
+},
+{
+"start": 592,
+"text": "malaria. So that's why these trials were"
+},
+{
+"start": 595,
+"text": "done in the high burden uh groups. So in"
+},
+{
+"start": 598,
+"text": "the first trial they compared chloropin."
+},
+{
+"start": 601,
+"text": "They give gave chloroquin for treatment"
+},
+{
+"start": 603,
+"text": "and then followed by chloropin"
+},
+{
+"start": 605,
+"text": "prophylaxis versus uh sulfidoxine for"
+},
+{
+"start": 609,
+"text": "treatment followed by weekly chloroquin"
+},
+{
+"start": 613,
+"text": "then versus sodoxin promethine for"
+},
+{
+"start": 615,
+"text": "treatment versus twod do IP in these uh"
+},
+{
+"start": 620,
+"text": "women and generally showed that the"
+},
+{
+"start": 623,
+"text": "women who had who are either treated"
+},
+{
+"start": 625,
+"text": "with SP or were given uh SP uh uh"
+},
+{
+"start": 630,
+"text": "following uh following a dose of SP for"
+},
+{
+"start": 633,
+"text": "for for for for chemoprevention they had"
+},
+{
+"start": 637,
+"text": "a lower risk of placentto malaria. The"
+},
+{
+"start": 640,
+"text": "same applies to uh paracetal. This study"
+},
+{
+"start": 644,
+"text": "was conducted in western Kenya and in"
+},
+{
+"start": 648,
+"text": "primigraid and second gravid women where"
+},
+{
+"start": 651,
+"text": "they compared twod do sphodoxin"
+},
+{
+"start": 654,
+"text": "parimethamine or monthly safoxin pythine"
+},
+{
+"start": 657,
+"text": "versus case management and both of them"
+},
+{
+"start": 660,
+"text": "reduced the risk of placenta malaria but"
+},
+{
+"start": 663,
+"text": "monthly the the reduction was higher"
+},
+{
+"start": 666,
+"text": "with monthly safox parthine and then uh"
+},
+{
+"start": 670,
+"text": "another study was done in khifi where"
+},
+{
+"start": 673,
+"text": "They compared IPPS versus placible in"
+},
+{
+"start": 676,
+"text": "prime primitive women. For this trial,"
+},
+{
+"start": 678,
+"text": "they looked at the outcome of"
+},
+{
+"start": 681,
+"text": "paristhemia and severe anemia at 34"
+},
+{
+"start": 684,
+"text": "weeks. And the trial showed that IP SP"
+},
+{
+"start": 688,
+"text": "was better than placebo. It decreased"
+},
+{
+"start": 690,
+"text": "paristhemia by 85% and uh anemia at by"
+},
+{
+"start": 696,
+"text": "39%. So following these trials in 2004"
+},
+{
+"start": 701,
+"text": "the WHO recommended IP SP in all"
+},
+{
+"start": 706,
+"text": "pregnant women. They didn't recommend it"
+},
+{
+"start": 708,
+"text": "in only primary graded and second graded"
+},
+{
+"start": 711,
+"text": "women who were the high burden women."
+},
+{
+"start": 714,
+"text": "They recommended it for everyone. They"
+},
+{
+"start": 716,
+"text": "thought it's very important for everyone"
+},
+{
+"start": 720,
+"text": "in women who were living in areas of"
+},
+{
+"start": 723,
+"text": "stable malaria transmission intensity"
+},
+{
+"start": 725,
+"text": "and they recommended that it should be"
+},
+{
+"start": 727,
+"text": "started in early second uh trimester in"
+},
+{
+"start": 730,
+"text": "the beginning with a with"
+},
+{
+"start": 734,
+"text": "uh they were recommending two doses two"
+},
+{
+"start": 737,
+"text": "doses of uh IP SP in 2012 with that uh"
+},
+{
+"start": 742,
+"text": "famous uh uh systematic review done by"
+},
+{
+"start": 747,
+"text": "uh done by I think Ktow which showed"
+},
+{
+"start": 749,
+"text": "that if the women received more doses of"
+},
+{
+"start": 753,
+"text": "SP at least three doses and above. It"
+},
+{
+"start": 756,
+"text": "was uh um it was uh the the the WHO"
+},
+{
+"start": 760,
+"text": "recom reviewed its policy and"
+},
+{
+"start": 763,
+"text": "recommended that women should receive at"
+},
+{
+"start": 766,
+"text": "least three doses at least three doses"
+},
+{
+"start": 769,
+"text": "and a month apart given at least monthly"
+},
+{
+"start": 772,
+"text": "and a month apart. uh because this was"
+},
+{
+"start": 776,
+"text": "preventing was uh was was associated"
+},
+{
+"start": 780,
+"text": "with uh better with a lower risk of uh"
+},
+{
+"start": 784,
+"text": "low birth weight. However, this IP since"
+},
+{
+"start": 788,
+"text": "then has had major limitations because"
+},
+{
+"start": 792,
+"text": "uh firstly it cannot be given in the"
+},
+{
+"start": 794,
+"text": "first trimester. in the first trimester"
+},
+{
+"start": 796,
+"text": "because it's an antifollet. We think"
+},
+{
+"start": 799,
+"text": "it's has a potential of being"
+},
+{
+"start": 801,
+"text": "territogenic because folate is required"
+},
+{
+"start": 804,
+"text": "in uh during organogenesis and then"
+},
+{
+"start": 807,
+"text": "again the parasites have become"
+},
+{
+"start": 809,
+"text": "resistant and there is widespread and"
+},
+{
+"start": 813,
+"text": "resistance which is threatening its"
+},
+{
+"start": 815,
+"text": "effectiveness especially in east and uh"
+},
+{
+"start": 818,
+"text": "central Africa. So that is a graph of"
+},
+{
+"start": 822,
+"text": "prevalence of markers of unfority"
+},
+{
+"start": 824,
+"text": "resistance across Africa. The graph on"
+},
+{
+"start": 827,
+"text": "the left is showing uh the prevalence of"
+},
+{
+"start": 830,
+"text": "K 540E and the one on the right is"
+},
+{
+"start": 833,
+"text": "showing the prevalence of uh of uh AU"
+},
+{
+"start": 838,
+"text": "581 581 uh uh uh G. You can see that"
+},
+{
+"start": 843,
+"text": "actually the prevalence uh is is is the"
+},
+{
+"start": 846,
+"text": "prevalence of K 540E is very high"
+},
+{
+"start": 850,
+"text": "especially in east and central Africa"
+},
+{
+"start": 853,
+"text": "and then we are beginning uh to see uh"
+},
+{
+"start": 857,
+"text": "uh this 581G creeping up especially in"
+},
+{
+"start": 861,
+"text": "still in the eastern Africa the south"
+},
+{
+"start": 864,
+"text": "southwestern part of uh southwestern"
+},
+{
+"start": 866,
+"text": "part of Uganda and Rwanda I think this"
+},
+{
+"start": 868,
+"text": "is uh uh this is Rwanda. So both of"
+},
+{
+"start": 871,
+"text": "these uh uh markers of antifolic"
+},
+{
+"start": 875,
+"text": "resistance have been associated with uh"
+},
+{
+"start": 877,
+"text": "reduced efficacy of uh SP for treatment"
+},
+{
+"start": 880,
+"text": "of malaria and then the 581g has been"
+},
+{
+"start": 884,
+"text": "associated if the prevalence is about"
+},
+{
+"start": 887,
+"text": "10% then we see a reduction uh we we see"
+},
+{
+"start": 891,
+"text": "a a reduction in the effectiveness of SP"
+},
+{
+"start": 894,
+"text": "to prevent uh uh low birth weight and"
+},
+{
+"start": 898,
+"text": "this we have already started seeing that"
+},
+{
+"start": 900,
+"text": "the drug is unable to clear parasites"
+},
+{
+"start": 904,
+"text": "and uh also its ability to prevent new"
+},
+{
+"start": 908,
+"text": "infections is compromised and that's the"
+},
+{
+"start": 911,
+"text": "role of the and the the chemo the that's"
+},
+{
+"start": 914,
+"text": "the main reason why we give"
+},
+{
+"start": 915,
+"text": "chemoprevention to treat to clear the"
+},
+{
+"start": 917,
+"text": "parasites that are existing and then"
+},
+{
+"start": 920,
+"text": "prevent uh new infection so that is a"
+},
+{
+"start": 923,
+"text": "graph that I extracted from one of our"
+},
+{
+"start": 926,
+"text": "papers that we published in the lancet"
+},
+{
+"start": 928,
+"text": "this study was conducted"
+},
+{
+"start": 930,
+"text": "in Busousia Busia district in eastern"
+},
+{
+"start": 934,
+"text": "Uganda between 2016 and 2018."
+},
+{
+"start": 938,
+"text": "I've removed the other the other graphs"
+},
+{
+"start": 941,
+"text": "for DP. I just kept the SP uh in there."
+},
+{
+"start": 945,
+"text": "So you could you can see that at"
+},
+{
+"start": 947,
+"text": "enrollment we at enrollment about uh"
+},
+{
+"start": 951,
+"text": "more than 40% of the participants had"
+},
+{
+"start": 954,
+"text": "microscopic paristhemia and then when we"
+},
+{
+"start": 958,
+"text": "used uh qcr or qcr and combined with"
+},
+{
+"start": 963,
+"text": "microscopy it increases to more than uh"
+},
+{
+"start": 967,
+"text": "to above 80% which is really high in uh"
+},
+{
+"start": 971,
+"text": "in our setting. Then at enrollment of"
+},
+{
+"start": 974,
+"text": "course we would later start u when these"
+},
+{
+"start": 978,
+"text": "uh pregnant women were enrolled. They"
+},
+{
+"start": 980,
+"text": "were enrolled at 12 at 12 to 20 weeks of"
+},
+{
+"start": 983,
+"text": "gestation and they would be started on"
+},
+{
+"start": 986,
+"text": "uh on on on IP with either SP or monthly"
+},
+{
+"start": 991,
+"text": "DP at 16 weeks of gestation or 20 weeks"
+},
+{
+"start": 996,
+"text": "of gestation depending at which at which"
+},
+{
+"start": 999,
+"text": "stage of uh the pregnancy they were"
+},
+{
+"start": 1002,
+"text": "enrolled. So you can see that after"
+},
+{
+"start": 1003,
+"text": "starting SP yes it has some effect"
+},
+{
+"start": 1006,
+"text": "there's some effect on the uh on on the"
+},
+{
+"start": 1010,
+"text": "on on on on the malaria on the"
+},
+{
+"start": 1013,
+"text": "prevarance of malaria but it's not it's"
+},
+{
+"start": 1016,
+"text": "not optimal. You can see the prevariance"
+},
+{
+"start": 1020,
+"text": "remains high even uh very high to the"
+},
+{
+"start": 1024,
+"text": "last to to the last to to the end of the"
+},
+{
+"start": 1028,
+"text": "pregnancy in the third trimester up to"
+},
+{
+"start": 1030,
+"text": "the end of pregnancy you can see the"
+},
+{
+"start": 1032,
+"text": "prevalence is as high as uh 90 as as"
+},
+{
+"start": 1037,
+"text": "high as more than 60% when combining"
+},
+{
+"start": 1040,
+"text": "qPCR and um and uh uh microscopy. So"
+},
+{
+"start": 1045,
+"text": "this shows that the drug is not working"
+},
+{
+"start": 1048,
+"text": "very well. We need to find uh"
+},
+{
+"start": 1050,
+"text": "alternatives for for for preventing"
+},
+{
+"start": 1053,
+"text": "malaria. So this uh this is another uh"
+},
+{
+"start": 1057,
+"text": "another another these are results from"
+},
+{
+"start": 1060,
+"text": "another trial that we conducted. This"
+},
+{
+"start": 1062,
+"text": "was a secondary analysis we conducted in"
+},
+{
+"start": 1064,
+"text": "a recently concluded uh trial of DPSP."
+},
+{
+"start": 1068,
+"text": "published in plus medicine but this"
+},
+{
+"start": 1071,
+"text": "paper was published in uh in C I think C"
+},
+{
+"start": 1075,
+"text": "the risk of we looked at the risk of"
+},
+{
+"start": 1077,
+"text": "recurring parismia in pregnant women who"
+},
+{
+"start": 1080,
+"text": "received SP."
+},
+{
+"start": 1082,
+"text": "So we got women who had uh parasite"
+},
+{
+"start": 1086,
+"text": "densities of at least 100 parasites per"
+},
+{
+"start": 1090,
+"text": "microller and we we asked ourselves if"
+},
+{
+"start": 1093,
+"text": "we gave them SP were they able to clear"
+},
+{
+"start": 1097,
+"text": "these parasites and then if they are not"
+},
+{
+"start": 1099,
+"text": "able to clear these par if if if this if"
+},
+{
+"start": 1102,
+"text": "we detected these parasites following"
+},
+{
+"start": 1105,
+"text": "starting SP are these parasites new"
+},
+{
+"start": 1108,
+"text": "parasites or oldh old parasites And you"
+},
+{
+"start": 1112,
+"text": "can see the accumulative risk of any"
+},
+{
+"start": 1114,
+"text": "recurrent paristia is sign is really"
+},
+{
+"start": 1117,
+"text": "high in our setting and it decreases"
+},
+{
+"start": 1121,
+"text": "with gravidity as expected because uh"
+},
+{
+"start": 1124,
+"text": "gravidity is associated with uh immunity"
+},
+{
+"start": 1128,
+"text": "with because"
+},
+{
+"start": 1130,
+"text": "gravity is associated with immunity and"
+},
+{
+"start": 1132,
+"text": "then also you can see that the"
+},
+{
+"start": 1134,
+"text": "accumulative risk of recurrent paracia"
+},
+{
+"start": 1136,
+"text": "due to recruitence is very high. So uh"
+},
+{
+"start": 1140,
+"text": "uh 58 54 over 50% of the of of of of the"
+},
+{
+"start": 1147,
+"text": "people of the pregnant women who were"
+},
+{
+"start": 1150,
+"text": "pregnant for the first time the prime"
+},
+{
+"start": 1151,
+"text": "gravidas were not able to clear the"
+},
+{
+"start": 1154,
+"text": "parasites and then it reduces as uh"
+},
+{
+"start": 1158,
+"text": "gravidity uh increases."
+},
+{
+"start": 1161,
+"text": "So we need alternatives for IP"
+},
+{
+"start": 1165,
+"text": "uh uh SP uh for SP we need alternatives"
+},
+{
+"start": 1170,
+"text": "to SP for IP and there are very many"
+},
+{
+"start": 1173,
+"text": "studies a number of studies have looked"
+},
+{
+"start": 1175,
+"text": "at different alternatives. Mephloquoquin"
+},
+{
+"start": 1178,
+"text": "was compared to SP and uh in one of the"
+},
+{
+"start": 1181,
+"text": "trials uh it was associated with reduced"
+},
+{
+"start": 1184,
+"text": "maternop paristmia delivery reduced"
+},
+{
+"start": 1187,
+"text": "maternal anemia delivery but did not"
+},
+{
+"start": 1189,
+"text": "reduce present malaria and importantly"
+},
+{
+"start": 1193,
+"text": "it was also associated with vomiting and"
+},
+{
+"start": 1194,
+"text": "dizziness so it wasn't well uh tolerated"
+},
+{
+"start": 1199,
+"text": "so another trial evaluated SP plus"
+},
+{
+"start": 1203,
+"text": "amodiaquin"
+},
+{
+"start": 1205,
+"text": "and Um and uh this trial showed no"
+},
+{
+"start": 1209,
+"text": "differences in the risk of anemia and"
+},
+{
+"start": 1211,
+"text": "adverse birth outcomes and also this"
+},
+{
+"start": 1214,
+"text": "drug was not well tolerated compared to"
+},
+{
+"start": 1217,
+"text": "SP. So we never thought of carrying it"
+},
+{
+"start": 1221,
+"text": "forward. Then one other trial combined"
+},
+{
+"start": 1225,
+"text": "as a throycin plus chloroquin and uh the"
+},
+{
+"start": 1228,
+"text": "primary outcome was uh a composite"
+},
+{
+"start": 1230,
+"text": "adverse bath outcomes. uh this study was"
+},
+{
+"start": 1234,
+"text": "stopped early due to fertility and there"
+},
+{
+"start": 1236,
+"text": "was no difference in the primary outcome"
+},
+{
+"start": 1239,
+"text": "and uh uh asroythine plus chloroquin was"
+},
+{
+"start": 1244,
+"text": "poorly tolerated compared to SP. So"
+},
+{
+"start": 1247,
+"text": "these all these were non-staters."
+},
+{
+"start": 1250,
+"text": "So we have uh studied diet messenger"
+},
+{
+"start": 1255,
+"text": "widely our group and others have studied"
+},
+{
+"start": 1258,
+"text": "this uh drug. It's very uh good for for"
+},
+{
+"start": 1261,
+"text": "treatment of malaria and when it's used"
+},
+{
+"start": 1264,
+"text": "for treatment mal of malaria it's"
+},
+{
+"start": 1267,
+"text": "partner drug the piperin component of"
+},
+{
+"start": 1270,
+"text": "the drug gives a longer prophylactic"
+},
+{
+"start": 1273,
+"text": "effect so it's highly efficacious in"
+},
+{
+"start": 1275,
+"text": "treatment of complicated malaria and"
+},
+{
+"start": 1277,
+"text": "then has long post treatment"
+},
+{
+"start": 1279,
+"text": "prophylactic"
+},
+{
+"start": 1281,
+"text": "prophylactic effect so we went ahead and"
+},
+{
+"start": 1285,
+"text": "tried this and studied this in in in in"
+},
+{
+"start": 1288,
+"text": "in in in two studies, one conducted in"
+},
+{
+"start": 1291,
+"text": "by ourselves in Toro and another one"
+},
+{
+"start": 1293,
+"text": "conducted by our our colleagues in in in"
+},
+{
+"start": 1297,
+"text": "in Kenya in western in western uh Kenya."
+},
+{
+"start": 1301,
+"text": "And in in these two studies uh we showed"
+},
+{
+"start": 1304,
+"text": "that IPDP was associated with a low risk"
+},
+{
+"start": 1308,
+"text": "of symptomatic malaria and asytomatic"
+},
+{
+"start": 1310,
+"text": "malaria during pregnancy significantly"
+},
+{
+"start": 1312,
+"text": "and then it also reduced the risk of"
+},
+{
+"start": 1314,
+"text": "malaria infection and placent malaria at"
+},
+{
+"start": 1316,
+"text": "delivery. However, despite those great"
+},
+{
+"start": 1320,
+"text": "improvements in the malaria parthemia"
+},
+{
+"start": 1322,
+"text": "and the risk of placental malaria and uh"
+},
+{
+"start": 1325,
+"text": "uh uh clinical malaria, we did not see"
+},
+{
+"start": 1328,
+"text": "any difference in birth outcomes. These"
+},
+{
+"start": 1331,
+"text": "studies had uh limitations."
+},
+{
+"start": 1334,
+"text": "uh firstly uh IP SP was not given uh uh"
+},
+{
+"start": 1339,
+"text": "monthly and we did not power these"
+},
+{
+"start": 1342,
+"text": "studies to detect a difference in"
+},
+{
+"start": 1345,
+"text": "adverse uh birth outcomes."
+},
+{
+"start": 1349,
+"text": "So we went ahead and uh conducted"
+},
+{
+"start": 1352,
+"text": "another trial in about in over 700 uh"
+},
+{
+"start": 1355,
+"text": "pregnant women. This trial was conducted"
+},
+{
+"start": 1357,
+"text": "in in Busousia and we compared uh SP"
+},
+{
+"start": 1361,
+"text": "monthly SP uh to uh to DP in a double"
+},
+{
+"start": 1366,
+"text": "blinded randomized control trial and we"
+},
+{
+"start": 1369,
+"text": "found that compared to SP DP was"
+},
+{
+"start": 1371,
+"text": "associated with a lower risk of"
+},
+{
+"start": 1372,
+"text": "symptomatic malaria and asytomatic"
+},
+{
+"start": 1374,
+"text": "malaria during uh pregnancy and placet"
+},
+{
+"start": 1377,
+"text": "malaria delivery like what we had"
+},
+{
+"start": 1379,
+"text": "observed in the previous study in Toro"
+},
+{
+"start": 1382,
+"text": "and the other study in Kenya. However,"
+},
+{
+"start": 1385,
+"text": "we still did not see any difference in"
+},
+{
+"start": 1387,
+"text": "birth outcomes between DP and SP despite"
+},
+{
+"start": 1390,
+"text": "powering this study to detect a"
+},
+{
+"start": 1392,
+"text": "difference in uh in in in the risk of"
+},
+{
+"start": 1395,
+"text": "composite bath adverse bath outcome"
+},
+{
+"start": 1398,
+"text": "which included pre-term uh uh pregnancy"
+},
+{
+"start": 1402,
+"text": "loss uh pregnancy loss term delivery low"
+},
+{
+"start": 1405,
+"text": "birth weight small age and neonatal uh"
+},
+{
+"start": 1409,
+"text": "death. So we thought maybe could this be"
+},
+{
+"start": 1412,
+"text": "due to additional nonmalaria benefits of"
+},
+{
+"start": 1415,
+"text": "SP because SP is a known is is is is a"
+},
+{
+"start": 1419,
+"text": "non um is known to have antibacterial"
+},
+{
+"start": 1423,
+"text": "effects just like its sister drug"
+},
+{
+"start": 1426,
+"text": "calledoxazo"
+},
+{
+"start": 1428,
+"text": "which is used for for prophylaxis in"
+},
+{
+"start": 1432,
+"text": "people living with HIV and it's also has"
+},
+{
+"start": 1436,
+"text": "some effect on on on malaria. So we"
+},
+{
+"start": 1439,
+"text": "thought maybe the additional nonmalaria"
+},
+{
+"start": 1442,
+"text": "benefits of SP were the ones that were"
+},
+{
+"start": 1444,
+"text": "making us fail to see a difference"
+},
+{
+"start": 1447,
+"text": "compared to DP despite DP being great at"
+},
+{
+"start": 1452,
+"text": "reducing paristmia and placental uh"
+},
+{
+"start": 1454,
+"text": "malaria. So this is another study which"
+},
+{
+"start": 1458,
+"text": "also looked at the which looked at the"
+},
+{
+"start": 1460,
+"text": "uh which compared monthly intermittent"
+},
+{
+"start": 1463,
+"text": "preventive treatment uh"
+},
+{
+"start": 1466,
+"text": "with the direct messin pakquin and this"
+},
+{
+"start": 1469,
+"text": "time they added aithroycin and I think"
+},
+{
+"start": 1471,
+"text": "they also had an idea of adding a drug"
+},
+{
+"start": 1475,
+"text": "that has and and"
+},
+{
+"start": 1478,
+"text": "bacterial effect to see if it was better"
+},
+{
+"start": 1480,
+"text": "than monthly sulfadoxin pyomethamine on"
+},
+{
+"start": 1484,
+"text": "improving adverse bout. outcomes and"
+},
+{
+"start": 1486,
+"text": "they were also disappointed. Uh DP"
+},
+{
+"start": 1489,
+"text": "containing the regimens were associated"
+},
+{
+"start": 1491,
+"text": "with higher risk of a composite adverse"
+},
+{
+"start": 1493,
+"text": "bath outcome. And uh this als they"
+},
+{
+"start": 1497,
+"text": "discovered that this the risk of of of"
+},
+{
+"start": 1500,
+"text": "of this the difference in adverse birth"
+},
+{
+"start": 1504,
+"text": "outcome was largely driven by low birth"
+},
+{
+"start": 1507,
+"text": "weight the risk of low birth weight and"
+},
+{
+"start": 1510,
+"text": "small gestational age not any other"
+},
+{
+"start": 1513,
+"text": "adverse birth outcomes. So we thought"
+},
+{
+"start": 1515,
+"text": "could this be due to um"
+},
+{
+"start": 1519,
+"text": "the non-malaria benefits of uh of SP. So"
+},
+{
+"start": 1524,
+"text": "we went ahead and conducted another"
+},
+{
+"start": 1527,
+"text": "trial in busia which we have recently"
+},
+{
+"start": 1531,
+"text": "concluded and then it was published in"
+},
+{
+"start": 1534,
+"text": "plus medicine. We combined direct"
+},
+{
+"start": 1536,
+"text": "reputation in piperquin plus aadoxin"
+},
+{
+"start": 1538,
+"text": "primethamin"
+},
+{
+"start": 1540,
+"text": "comparing it with either drug alone DP"
+},
+{
+"start": 1543,
+"text": "or SP in over 200 uh 2,700"
+},
+{
+"start": 1548,
+"text": "uh pregnant uh women and the the the the"
+},
+{
+"start": 1551,
+"text": "the"
+},
+{
+"start": 1556,
+"text": "primary outcome was a composite adverse"
+},
+{
+"start": 1558,
+"text": "uh uh birth outcome. Women were enrolled"
+},
+{
+"start": 1561,
+"text": "at 12 to 20 weeks of gestation and given"
+},
+{
+"start": 1565,
+"text": "study drugs. These study drugs were"
+},
+{
+"start": 1566,
+"text": "given in a way that you would be given a"
+},
+{
+"start": 1569,
+"text": "a dose today of DP then tomorrow uh we"
+},
+{
+"start": 1574,
+"text": "give you the other doses for the"
+},
+{
+"start": 1576,
+"text": "subsequent two days to take them at"
+},
+{
+"start": 1578,
+"text": "home. So those were not direct observed"
+},
+{
+"start": 1580,
+"text": "but the first dose was always direct"
+},
+{
+"start": 1582,
+"text": "observed meaning SP was all directly"
+},
+{
+"start": 1586,
+"text": "observed and what we see what we saw is"
+},
+{
+"start": 1590,
+"text": "that uh DP plus did not improve birth"
+},
+{
+"start": 1593,
+"text": "outcomes compared to SP or DP alone and"
+},
+{
+"start": 1596,
+"text": "in fact we observed a higher risk of"
+},
+{
+"start": 1599,
+"text": "parastthenia during pregnancy and placed"
+},
+{
+"start": 1602,
+"text": "malaria comp u compared comparing DP"
+},
+{
+"start": 1606,
+"text": "plus SP compared to DP alone. So adding"
+},
+{
+"start": 1609,
+"text": "SP to DP reduced the efficacy of DP and"
+},
+{
+"start": 1614,
+"text": "then DP containing regimens were also"
+},
+{
+"start": 1617,
+"text": "associated with a higher risk of small"
+},
+{
+"start": 1619,
+"text": "forestation age and low birth weight"
+},
+{
+"start": 1621,
+"text": "among uh uh uh malt uh uh gravit"
+},
+{
+"start": 1627,
+"text": "mothers. So this this association was"
+},
+{
+"start": 1630,
+"text": "only observed in malt gravit mothers and"
+},
+{
+"start": 1634,
+"text": "not primiggravid mothers. And we think"
+},
+{
+"start": 1637,
+"text": "maybe we didn't observe it in premi"
+},
+{
+"start": 1639,
+"text": "mothers because the effects of DP in"
+},
+{
+"start": 1642,
+"text": "preventing malaria are great and these"
+},
+{
+"start": 1645,
+"text": "are the people who would expect to uh to"
+},
+{
+"start": 1648,
+"text": "be at a high at a higher risk of getting"
+},
+{
+"start": 1651,
+"text": "adverse uh birth outcomes. So it's uh"
+},
+{
+"start": 1655,
+"text": "its challenges with not improving uh"
+},
+{
+"start": 1658,
+"text": "adverse birth uh with not improving"
+},
+{
+"start": 1661,
+"text": "birth outcomes uh uh are overcome by its"
+},
+{
+"start": 1666,
+"text": "efficacy being a great drug at"
+},
+{
+"start": 1668,
+"text": "preventing malaria malaria associated"
+},
+{
+"start": 1672,
+"text": "adverse bath outcomes. So we we went"
+},
+{
+"start": 1675,
+"text": "ahead and looked at at what were the"
+},
+{
+"start": 1679,
+"text": "possible uh uh reasons why we didn't see"
+},
+{
+"start": 1683,
+"text": "a difference and we found that actually"
+},
+{
+"start": 1685,
+"text": "although we didn't uh expect these drugs"
+},
+{
+"start": 1688,
+"text": "to interact they interacted uh these"
+},
+{
+"start": 1692,
+"text": "drugs interacted and administering DP"
+},
+{
+"start": 1695,
+"text": "and with SP was associated with a lower"
+},
+{
+"start": 1698,
+"text": "concentration of both drugs that is SP"
+},
+{
+"start": 1702,
+"text": "then uh uh that that is safoxin and"
+},
+{
+"start": 1705,
+"text": "primethamine on day 23 and then also the"
+},
+{
+"start": 1710,
+"text": "area under the curve for piraakquin was"
+},
+{
+"start": 1712,
+"text": "affected. Maybe that could also explain"
+},
+{
+"start": 1715,
+"text": "the reason why we see a higher risk of"
+},
+{
+"start": 1717,
+"text": "paristhemia during pregnancy and placin"
+},
+{
+"start": 1719,
+"text": "malaria compared to DP alone. And then"
+},
+{
+"start": 1723,
+"text": "we think also the reason that we"
+},
+{
+"start": 1726,
+"text": "observed this difference it could be"
+},
+{
+"start": 1728,
+"text": "that DP also may be reducing birth"
+},
+{
+"start": 1732,
+"text": "weight on its own. Not that SP is"
+},
+{
+"start": 1734,
+"text": "improving birth weight but DP is"
+},
+{
+"start": 1736,
+"text": "reducing bath weight despite being a"
+},
+{
+"start": 1740,
+"text": "very good drug at preventing uh uh"
+},
+{
+"start": 1743,
+"text": "malaria. So"
+},
+{
+"start": 1746,
+"text": "what are we looking forward to? We are"
+},
+{
+"start": 1749,
+"text": "looking at the potential of monoconal"
+},
+{
+"start": 1752,
+"text": "antibodies. These monoconal antibodies"
+},
+{
+"start": 1755,
+"text": "are in the pipeline. Our team is"
+},
+{
+"start": 1757,
+"text": "currently studying mamo one but this is"
+},
+{
+"start": 1760,
+"text": "in uh uh in in children. We haven't yet"
+},
+{
+"start": 1764,
+"text": "tried it in uh in uh in in"
+},
+{
+"start": 1769,
+"text": "women of of childbearing age. But CIS"
+},
+{
+"start": 1772,
+"text": "and uh CIS 43 LS and L9 LS these ones"
+},
+{
+"start": 1778,
+"text": "have been"
+},
+{
+"start": 1780,
+"text": "uh L9 LS has been tested in uh in in"
+},
+{
+"start": 1786,
+"text": "women of"
+},
+{
+"start": 1788,
+"text": "childbearing age. So these monoconal"
+},
+{
+"start": 1790,
+"text": "antibodies have potential they they"
+},
+{
+"start": 1792,
+"text": "block pifan paral before they enter the"
+},
+{
+"start": 1795,
+"text": "bloodstream. That's how they act. And uh"
+},
+{
+"start": 1798,
+"text": "the A9 LS which is being tested"
+},
+{
+"start": 1801,
+"text": "currently in Mali is uh is being"
+},
+{
+"start": 1804,
+"text": "evaluated in Mali. We were we are"
+},
+{
+"start": 1806,
+"text": "waiting for the results. See how safe uh"
+},
+{
+"start": 1809,
+"text": "how safe uh it is but we hope the"
+},
+{
+"start": 1812,
+"text": "results uh will uh will be very very"
+},
+{
+"start": 1816,
+"text": "promising because the mama one which we"
+},
+{
+"start": 1818,
+"text": "are giving currently in uh in um in uh"
+},
+{
+"start": 1822,
+"text": "children it has been very well tolerated"
+},
+{
+"start": 1826,
+"text": "but however mama one we are not thinking"
+},
+{
+"start": 1829,
+"text": "about trying it uh in pregnant women."
+},
+{
+"start": 1832,
+"text": "Why? because uh we think the dose that"
+},
+{
+"start": 1835,
+"text": "is required for prevention of malar of"
+},
+{
+"start": 1838,
+"text": "malaria in adults is much larger and uh"
+},
+{
+"start": 1842,
+"text": "it will be very expensive. So it may not"
+},
+{
+"start": 1844,
+"text": "be very cost effective to try MMO one in"
+},
+{
+"start": 1848,
+"text": "uh uh in in in pregnant in pregnant"
+},
+{
+"start": 1852,
+"text": "women. So it may not be a very uh good"
+},
+{
+"start": 1855,
+"text": "drug but who knows because if we can"
+},
+{
+"start": 1857,
+"text": "show that it works uh with uh with with"
+},
+{
+"start": 1861,
+"text": "technology they may be able to refine it"
+},
+{
+"start": 1863,
+"text": "so that they reduce the dose and make it"
+},
+{
+"start": 1866,
+"text": "affordable so that it can be used to"
+},
+{
+"start": 1869,
+"text": "prevent malaria. So these monoconal"
+},
+{
+"start": 1871,
+"text": "antibodies are injectable and they are"
+},
+{
+"start": 1873,
+"text": "given like once a uh once and then it"
+},
+{
+"start": 1877,
+"text": "prevents malaria for about uh uh uh 6"
+},
+{
+"start": 1880,
+"text": "months. So we hope these will be tested"
+},
+{
+"start": 1883,
+"text": "in pregnant women and then they'll be"
+},
+{
+"start": 1885,
+"text": "shown to be effective. Then we are also"
+},
+{
+"start": 1890,
+"text": "thinking about the long acting"
+},
+{
+"start": 1891,
+"text": "injectable and malarios. Currently"
+},
+{
+"start": 1894,
+"text": "medicines for malaria venture is deop"
+},
+{
+"start": 1897,
+"text": "has developed one uh one product which"
+},
+{
+"start": 1900,
+"text": "is MMV 371. It's a deliver quino a"
+},
+{
+"start": 1904,
+"text": "derivative of atavocorn atvocon proanil."
+},
+{
+"start": 1908,
+"text": "This one grant used to take it a lot"
+},
+{
+"start": 1910,
+"text": "marathon before he discovered that"
+},
+{
+"start": 1912,
+"text": "dihydroinquin"
+},
+{
+"start": 1914,
+"text": "is very good also at preventing malaria."
+},
+{
+"start": 1916,
+"text": "This is used for traveler used in"
+},
+{
+"start": 1919,
+"text": "travelers. It's very safe in travelers."
+},
+{
+"start": 1921,
+"text": "So currently this is a single dose"
+},
+{
+"start": 1924,
+"text": "injectable formulation and provides up"
+},
+{
+"start": 1927,
+"text": "to 3 months of protection if it is uh if"
+},
+{
+"start": 1930,
+"text": "someone receives it. Currently there is"
+},
+{
+"start": 1933,
+"text": "an ongoing phase one clinical trial in"
+},
+{
+"start": 1936,
+"text": "healthy adults in Nottingham in the UK"
+},
+{
+"start": 1939,
+"text": "and it's assessing the safety and"
+},
+{
+"start": 1941,
+"text": "phocinetics and they evaluating three"
+},
+{
+"start": 1944,
+"text": "doses those three doses versus placebo"
+},
+{
+"start": 1948,
+"text": "and trials in malaria settings will soon"
+},
+{
+"start": 1953,
+"text": "be following I think they may be"
+},
+{
+"start": 1955,
+"text": "planning to conduct one study in uh in"
+},
+{
+"start": 1958,
+"text": "uh in Rwanda in Rwanda cuz um We were in"
+},
+{
+"start": 1962,
+"text": "touch with the team that is currently"
+},
+{
+"start": 1964,
+"text": "evaluating this uh uh this this this uh"
+},
+{
+"start": 1969,
+"text": "this drug in the in the United uh"
+},
+{
+"start": 1972,
+"text": "kingdom. Then uh we also are thinking of"
+},
+{
+"start": 1976,
+"text": "vaccines but these are not uh this is"
+},
+{
+"start": 1979,
+"text": "not intermittent preventive treatment."
+},
+{
+"start": 1982,
+"text": "It's not chemoprevention. It's not in"
+},
+{
+"start": 1984,
+"text": "the grade of chemrevention but one of"
+},
+{
+"start": 1986,
+"text": "the other promising alternatives for"
+},
+{
+"start": 1988,
+"text": "prevention of malaria. So these uh"
+},
+{
+"start": 1991,
+"text": "vaccines they target they they they they"
+},
+{
+"start": 1994,
+"text": "they target preventing uh placental"
+},
+{
+"start": 1998,
+"text": "malaria. The first in human trials have"
+},
+{
+"start": 2001,
+"text": "been conducted. They have been to they"
+},
+{
+"start": 2003,
+"text": "have been shown to be imunogenic and"
+},
+{
+"start": 2006,
+"text": "they are safe in a few uh adults and uh"
+},
+{
+"start": 2010,
+"text": "we hope trials phase 2 trials will soon"
+},
+{
+"start": 2014,
+"text": "follow and then we'll be testing these"
+},
+{
+"start": 2016,
+"text": "vaccines in uh in pregnant women. So in"
+},
+{
+"start": 2021,
+"text": "summary chemrevention with SP for IP"
+},
+{
+"start": 2025,
+"text": "remains suboptimal and it fails to clear"
+},
+{
+"start": 2028,
+"text": "parasites and prevent new infections. We"
+},
+{
+"start": 2031,
+"text": "urgently need alternatives because I"
+},
+{
+"start": 2034,
+"text": "showed you how"
+},
+{
+"start": 2036,
+"text": "the prevalence of uh of parthemia during"
+},
+{
+"start": 2040,
+"text": "pregnancy is really very high. So this"
+},
+{
+"start": 2043,
+"text": "is this drug is actually like a placebo."
+},
+{
+"start": 2046,
+"text": "The only reason we are continuing with"
+},
+{
+"start": 2048,
+"text": "it is because it it it in it it it"
+},
+{
+"start": 2053,
+"text": "associated with a higher it is"
+},
+{
+"start": 2056,
+"text": "associated with reduced risk of low"
+},
+{
+"start": 2059,
+"text": "birth weight. So you are more likely to"
+},
+{
+"start": 2061,
+"text": "deliver a big baby and in our study we"
+},
+{
+"start": 2064,
+"text": "showed that actually the babies are born"
+},
+{
+"start": 2067,
+"text": "100 g heavier when they on SP compared"
+},
+{
+"start": 2070,
+"text": "to when they are on DP containing"
+},
+{
+"start": 2071,
+"text": "regiments whatever that means uh what is"
+},
+{
+"start": 2075,
+"text": "the implication of that uh uh in public"
+},
+{
+"start": 2079,
+"text": "health I don't I I I I don't know then"
+},
+{
+"start": 2083,
+"text": "for direct inquin it's not adequate for"
+},
+{
+"start": 2086,
+"text": "IP it's an excellent ant malarial but"
+},
+{
+"start": 2088,
+"text": "it's not adequate for IP because we"
+},
+{
+"start": 2090,
+"text": "think it is the one that is reducing uh"
+},
+{
+"start": 2094,
+"text": "birth weight especially among multravid"
+},
+{
+"start": 2097,
+"text": "women who are u who are uh who are less"
+},
+{
+"start": 2102,
+"text": "at risk of of of malaria in pregnancy"
+},
+{
+"start": 2106,
+"text": "compared to primit uh women. So future"
+},
+{
+"start": 2111,
+"text": "research areas we need to look for"
+},
+{
+"start": 2113,
+"text": "alternative drugs for IP and uh if we"
+},
+{
+"start": 2117,
+"text": "are looking for alternatives we need to"
+},
+{
+"start": 2118,
+"text": "look for alternatives that can also be"
+},
+{
+"start": 2120,
+"text": "used in the first trimester because"
+},
+{
+"start": 2122,
+"text": "currently we don't have any drugs to use"
+},
+{
+"start": 2124,
+"text": "for prevention of malaria in the first"
+},
+{
+"start": 2126,
+"text": "trimester. It's only a that we are using"
+},
+{
+"start": 2128,
+"text": "for treatment and um we don't have"
+},
+{
+"start": 2131,
+"text": "anything else for chemo prevention in"
+},
+{
+"start": 2133,
+"text": "the first uh trimester. Then we need to"
+},
+{
+"start": 2136,
+"text": "think of optimizing that that messing"
+},
+{
+"start": 2138,
+"text": "with pepperquin by trying to evaluate"
+},
+{
+"start": 2142,
+"text": "which component is actually associated"
+},
+{
+"start": 2145,
+"text": "with a reduced uh with which which"
+},
+{
+"start": 2150,
+"text": "component reduces the bath weight. Is it"
+},
+{
+"start": 2152,
+"text": "the atinine component or the piperine uh"
+},
+{
+"start": 2156,
+"text": "component? because who knows we can"
+},
+{
+"start": 2158,
+"text": "still use piperine in combination with"
+},
+{
+"start": 2160,
+"text": "other drugs for prevention of malaria uh"
+},
+{
+"start": 2164,
+"text": "in uh pregnancy. Uh many thanks to uh"
+},
+{
+"start": 2168,
+"text": "the hospitals where these studies were"
+},
+{
+"start": 2170,
+"text": "conducted then our collaborators from"
+},
+{
+"start": 2173,
+"text": "UCSF and then finally to UCSF Institute"
+},
+{
+"start": 2177,
+"text": "of Global Health Sciences for the"
+},
+{
+"start": 2178,
+"text": "opportunity to present our work. Thank"
+},
+{
+"start": 2182,
+"text": "you so much."
+},
+{
+"start": 2183,
+"text": ">> Great. Thank you so much Dr. Kakuru. Um"
+},
+{
+"start": 2186,
+"text": "before we sort of uh transition to the"
+},
+{
+"start": 2188,
+"text": "next section I just want to um mention"
+},
+{
+"start": 2190,
+"text": "that I see Dr. Pam Nahid our executive"
+},
+{
+"start": 2193,
+"text": "director for the institute for global"
+},
+{
+"start": 2195,
+"text": "health sciences is here as well as the"
+},
+{
+"start": 2197,
+"text": "deputy director Andrea Duca. So welcome"
+},
+{
+"start": 2200,
+"text": "and um I just want to hand it over to"
+},
+{
+"start": 2202,
+"text": "Dr. Dorsy for um to get us started with"
+},
+{
+"start": 2205,
+"text": "the Q&A section."
+},
+{
+"start": 2208,
+"text": ">> Great. So it looks like we have about 20"
+},
+{
+"start": 2210,
+"text": "minutes left. Um, I you you know I have"
+},
+{
+"start": 2214,
+"text": "some questions I can ask, but I I think"
+},
+{
+"start": 2216,
+"text": "I'd rather just kind of open it up for"
+},
+{
+"start": 2219,
+"text": "questions from the audience just to make"
+},
+{
+"start": 2221,
+"text": "sure that um those of you that took the"
+},
+{
+"start": 2225,
+"text": "time to um to join us uh have an"
+},
+{
+"start": 2228,
+"text": "opportunity to ask questions. So I think"
+},
+{
+"start": 2230,
+"text": "probably the best if you just want to ra"
+},
+{
+"start": 2232,
+"text": "if if you have a question um maybe you"
+},
+{
+"start": 2235,
+"text": "could just raise your hand. You could"
+},
+{
+"start": 2237,
+"text": "also put it in the chat um and then we"
+},
+{
+"start": 2240,
+"text": "can let you um ask. But while we're"
+},
+{
+"start": 2242,
+"text": "waiting for people to raise their hands"
+},
+{
+"start": 2246,
+"text": "or put questions in the chat, let me"
+},
+{
+"start": 2248,
+"text": "just start with a question for Abel. So"
+},
+{
+"start": 2250,
+"text": "I find this really uh thank you very"
+},
+{
+"start": 2253,
+"text": "much for an excellent presentation. I"
+},
+{
+"start": 2254,
+"text": "find this really this a very interesting"
+},
+{
+"start": 2257,
+"text": "challenging situation that could"
+},
+{
+"start": 2258,
+"text": "potentially be applicable to other"
+},
+{
+"start": 2260,
+"text": "diseases especially other infectious"
+},
+{
+"start": 2262,
+"text": "diseases is you have this intervention"
+},
+{
+"start": 2265,
+"text": "that was you know studied with you know"
+},
+{
+"start": 2268,
+"text": "fairly rigorous placeboc controlled"
+},
+{
+"start": 2270,
+"text": "trials several decades ago that that"
+},
+{
+"start": 2273,
+"text": "demonstrated a benefit and and at that"
+},
+{
+"start": 2276,
+"text": "time you know the parasites"
+},
+{
+"start": 2278,
+"text": "um were um sensitive to this drug"
+},
+{
+"start": 2282,
+"text": "suloxin paramethine and then that"
+},
+{
+"start": 2284,
+"text": "becomes the standard of care."
+},
+{
+"start": 2287,
+"text": "And then you know as you know time"
+},
+{
+"start": 2289,
+"text": "passes and the parasites have developed"
+},
+{
+"start": 2292,
+"text": "resistance to selfex paramethine as you"
+},
+{
+"start": 2295,
+"text": "know well this is a drug that we used to"
+},
+{
+"start": 2297,
+"text": "use to treat malaria and now we would"
+},
+{
+"start": 2298,
+"text": "never treat it for malaria. If you if"
+},
+{
+"start": 2300,
+"text": "you you know give someone SP to treat"
+},
+{
+"start": 2302,
+"text": "malaria they they do very poorly but"
+},
+{
+"start": 2304,
+"text": "because we're giving it for prevention"
+},
+{
+"start": 2306,
+"text": "it's kind of harder to see it failing."
+},
+{
+"start": 2308,
+"text": "Um it's more of a challenge. So my"
+},
+{
+"start": 2311,
+"text": "question is, I mean, really the only way"
+},
+{
+"start": 2312,
+"text": "to really definitively know if SP is"
+},
+{
+"start": 2316,
+"text": "still working would be to repeat these"
+},
+{
+"start": 2320,
+"text": "placebo control trials"
+},
+{
+"start": 2322,
+"text": "um uh in this current environment. But"
+},
+{
+"start": 2326,
+"text": "there's, you know, the ethics of that,"
+},
+{
+"start": 2328,
+"text": "you know, like when something becomes a"
+},
+{
+"start": 2329,
+"text": "standard of care, it's kind of assumed"
+},
+{
+"start": 2332,
+"text": "that it's not ethical to not give it to"
+},
+{
+"start": 2335,
+"text": "people in tal. But my question to you is"
+},
+{
+"start": 2337,
+"text": "c could do you think that it would there"
+},
+{
+"start": 2340,
+"text": "would be a do you think it would be"
+},
+{
+"start": 2341,
+"text": "ethical or do you think you could or"
+},
+{
+"start": 2344,
+"text": "there's um benefit in in conducting a"
+},
+{
+"start": 2348,
+"text": "placebo control trial of SP to really"
+},
+{
+"start": 2351,
+"text": "get at this question of is it actually"
+},
+{
+"start": 2353,
+"text": "beneficial?"
+},
+{
+"start": 2356,
+"text": ">> Uh thank you thank you so much uh uh"
+},
+{
+"start": 2358,
+"text": "Grant. Yes. Uh it would there would be a"
+},
+{
+"start": 2362,
+"text": "benefit in conducting a possible"
+},
+{
+"start": 2364,
+"text": "randomized control trial but as you you"
+},
+{
+"start": 2367,
+"text": "you have hinted on it that it it would"
+},
+{
+"start": 2372,
+"text": "not pass uh the ethics uh boards because"
+},
+{
+"start": 2376,
+"text": "there is a standard of care which of"
+},
+{
+"start": 2378,
+"text": "course we know is not working is as as"
+},
+{
+"start": 2381,
+"text": "bad as as as as good as if possible is"
+},
+{
+"start": 2384,
+"text": "not working. So they would find it very"
+},
+{
+"start": 2386,
+"text": "hard to let us conduct a trial where we"
+},
+{
+"start": 2390,
+"text": "are comparing uh uh the the the the"
+},
+{
+"start": 2394,
+"text": "standard of care or even the the the the"
+},
+{
+"start": 2397,
+"text": "plus the the SP itself"
+},
+{
+"start": 2400,
+"text": "plus the comparing it with a plusible."
+},
+{
+"start": 2403,
+"text": "So it it would be very hard. The biggest"
+},
+{
+"start": 2406,
+"text": "hurdle would be the ethics hle having it"
+},
+{
+"start": 2409,
+"text": "uh cleared for that. Jimmy you have your"
+},
+{
+"start": 2411,
+"text": "hand raised."
+},
+{
+"start": 2414,
+"text": ">> Dr. Kakuru, maybe you can stop sharing"
+},
+{
+"start": 2416,
+"text": "your slides and we can see everyone if"
+},
+{
+"start": 2418,
+"text": "that's okay."
+},
+{
+"start": 2419,
+"text": ">> Okay, let me stop sharing."
+},
+{
+"start": 2422,
+"text": ">> There's a question from Jimmy. If you"
+},
+{
+"start": 2423,
+"text": "want to unmute yourself, maybe turn on"
+},
+{
+"start": 2425,
+"text": "your camera."
+},
+{
+"start": 2429,
+"text": ">> Thank thank you chair and thank you able"
+},
+{
+"start": 2432,
+"text": "for the the good presentation."
+},
+{
+"start": 2434,
+"text": "I have a question uh to brain like what"
+},
+{
+"start": 2439,
+"text": "do you think the effect of you said DP"
+},
+{
+"start": 2442,
+"text": "reduces birth weight"
+},
+{
+"start": 2444,
+"text": "uh generally"
+},
+{
+"start": 2446,
+"text": "uh and you said the the weight is not"
+},
+{
+"start": 2448,
+"text": "that that much so do you think these"
+},
+{
+"start": 2452,
+"text": "children catch up when they are born in"
+},
+{
+"start": 2455,
+"text": "their first first year of life and can"
+},
+{
+"start": 2459,
+"text": "that be used as a point to argue uh"
+},
+{
+"start": 2461,
+"text": "again because the negative effect that"
+},
+{
+"start": 2463,
+"text": "we seeing of ZP being unexpect"
+},
+{
+"start": 2471,
+"text": "but to what extent is it and uh do you"
+},
+{
+"start": 2474,
+"text": "think that clears all that levels when"
+},
+{
+"start": 2476,
+"text": "with other children who are on other"
+},
+{
+"start": 2478,
+"text": "drugs?"
+},
+{
+"start": 2481,
+"text": ">> Thank you uh thank you Jimmy for that uh"
+},
+{
+"start": 2484,
+"text": "uh very good uh very good question."
+},
+{
+"start": 2487,
+"text": "Actually in our studies as you already"
+},
+{
+"start": 2490,
+"text": "know we we we we"
+},
+{
+"start": 2493,
+"text": "follow the participants the children"
+},
+{
+"start": 2495,
+"text": "that are born to our participants. So we"
+},
+{
+"start": 2497,
+"text": "have bath cohorts and we take weights of"
+},
+{
+"start": 2500,
+"text": "these children length and uh height. So"
+},
+{
+"start": 2504,
+"text": "we are able to uh look at how they are"
+},
+{
+"start": 2508,
+"text": "do fairing with regard to growth uh in"
+},
+{
+"start": 2511,
+"text": "comparison to uh to how they were born"
+},
+{
+"start": 2515,
+"text": "at that time. if they re if their mother"
+},
+{
+"start": 2518,
+"text": "has received uh either DP or SP for"
+},
+{
+"start": 2522,
+"text": "prevention of uh of uh uh malaria uh in"
+},
+{
+"start": 2526,
+"text": "pregnancy. Generally the the the what we"
+},
+{
+"start": 2529,
+"text": "observe of course is the the they are"
+},
+{
+"start": 2532,
+"text": "born smaller. The ones on DP are born"
+},
+{
+"start": 2535,
+"text": "smaller and it looks like uh from our"
+},
+{
+"start": 2539,
+"text": "our our"
+},
+{
+"start": 2541,
+"text": "one of of of of of the studies uh one of"
+},
+{
+"start": 2546,
+"text": "the analysis that we've conducted in the"
+},
+{
+"start": 2548,
+"text": "ongoing bath cohort that we we are"
+},
+{
+"start": 2551,
+"text": "currently following. It looks like uh uh"
+},
+{
+"start": 2555,
+"text": "uh it looks like they they they actually"
+},
+{
+"start": 2559,
+"text": "fast catch up, but because the the the"
+},
+{
+"start": 2562,
+"text": "ones in our in in our bath court, some"
+},
+{
+"start": 2565,
+"text": "of them are on on on on"
+},
+{
+"start": 2569,
+"text": "DP, some of them are on DP. DP is"
+},
+{
+"start": 2573,
+"text": "associated with with reduced growth like"
+},
+{
+"start": 2578,
+"text": "weight for height weight for height Z"
+},
+{
+"start": 2580,
+"text": "scores are generally lower for the for"
+},
+{
+"start": 2583,
+"text": "the for the ch for for for the for the"
+},
+{
+"start": 2586,
+"text": "children who are on DP. But of course"
+},
+{
+"start": 2589,
+"text": "this is the chemrevention in uh uh uh in"
+},
+{
+"start": 2592,
+"text": "children. But generally if you look at"
+},
+{
+"start": 2595,
+"text": "the ones in uh the birth quotes that we"
+},
+{
+"start": 2598,
+"text": "followed up for the uh the study that we"
+},
+{
+"start": 2601,
+"text": "published in the lancet they normally"
+},
+{
+"start": 2604,
+"text": "catch up they catch up as by like the"
+},
+{
+"start": 2607,
+"text": "third month they catch up if they are"
+},
+{
+"start": 2609,
+"text": "not continued on chemoprevention with DP"
+},
+{
+"start": 2613,
+"text": "correct me if I'm wrong Grant but by the"
+},
+{
+"start": 2615,
+"text": "third month they've already they start"
+},
+{
+"start": 2618,
+"text": "catching up irrespective of whether they"
+},
+{
+"start": 2620,
+"text": "are they they their their mothers"
+},
+{
+"start": 2624,
+"text": "received GP or not."
+},
+{
+"start": 2627,
+"text": ">> Yeah, I think yeah that I would agree. I"
+},
+{
+"start": 2629,
+"text": "I think to put it in context Jimmy's"
+},
+{
+"start": 2631,
+"text": "question um is that you know when these"
+},
+{
+"start": 2633,
+"text": "original trials were done some of them"
+},
+{
+"start": 2635,
+"text": "were able to show that this intervention"
+},
+{
+"start": 2638,
+"text": "IP SP would reduce the risk of low birth"
+},
+{
+"start": 2641,
+"text": "weight. And then they basically kind of"
+},
+{
+"start": 2645,
+"text": "using kind of deductive reasoning is"
+},
+{
+"start": 2648,
+"text": "other studies said show that kids that"
+},
+{
+"start": 2651,
+"text": "are born with low birth weight are at"
+},
+{
+"start": 2654,
+"text": "higher risk of neonatal mortality. So"
+},
+{
+"start": 2657,
+"text": "although the IP there's never been an IP"
+},
+{
+"start": 2660,
+"text": "trial powered to to show a reduction in"
+},
+{
+"start": 2663,
+"text": "you know neonatal mortality or infant"
+},
+{
+"start": 2665,
+"text": "mortality but uh you know so the thought"
+},
+{
+"start": 2668,
+"text": "was that you know if you if you reduce"
+},
+{
+"start": 2671,
+"text": "the risk of low birth weight that's a"
+},
+{
+"start": 2672,
+"text": "good thing which is probably true but"
+},
+{
+"start": 2674,
+"text": "you know now it's kind of creeped into"
+},
+{
+"start": 2676,
+"text": "like just you know lowering the birth"
+},
+{
+"start": 2678,
+"text": "weight by 100 grams uh is that you know"
+},
+{
+"start": 2682,
+"text": "really that bad? So I I think it's it's"
+},
+{
+"start": 2684,
+"text": "a reasonable question and just as you"
+},
+{
+"start": 2686,
+"text": "said from our others from our birth"
+},
+{
+"start": 2687,
+"text": "cohort studies um when we follow these"
+},
+{
+"start": 2690,
+"text": "kids it looks like this corrects after"
+},
+{
+"start": 2692,
+"text": "about three months. Um I see Mary Ps. Um"
+},
+{
+"start": 2697,
+"text": "Mary and if you want to you can do a"
+},
+{
+"start": 2700,
+"text": "quick introduction uh say who you are."
+},
+{
+"start": 2702,
+"text": "Um okay you I think you know Abel so you"
+},
+{
+"start": 2705,
+"text": "can"
+},
+{
+"start": 2706,
+"text": ">> Yes. I know Dr. very well so want to say"
+},
+{
+"start": 2708,
+"text": "hi. Hope you're well. Um I'm a pediatric"
+},
+{
+"start": 2711,
+"text": "infectious disease physician. and I've"
+},
+{
+"start": 2712,
+"text": "worked with Dr. Ael quite a long time"
+},
+{
+"start": 2714,
+"text": "ago. Now I've um transitioned to other"
+},
+{
+"start": 2716,
+"text": "infections in uh pregnancy and early uh"
+},
+{
+"start": 2719,
+"text": "childhood. But my question is um going"
+},
+{
+"start": 2721,
+"text": "back to SP and thinking about SP as"
+},
+{
+"start": 2725,
+"text": "having kind of maybe offtarget effects"
+},
+{
+"start": 2727,
+"text": "or um on other infections. Do you have a"
+},
+{
+"start": 2729,
+"text": "sense of what you think SP could be"
+},
+{
+"start": 2731,
+"text": "working on as far as other infections"
+},
+{
+"start": 2734,
+"text": "that it's treating in in pregnancy,"
+},
+{
+"start": 2736,
+"text": "either gastrointestinal, sexually"
+},
+{
+"start": 2737,
+"text": "transmitted infections,"
+},
+{
+"start": 2739,
+"text": "um or kind of hone down on what we think"
+},
+{
+"start": 2742,
+"text": "that that kind of other offtarget"
+},
+{
+"start": 2744,
+"text": "infection prevention could be."
+},
+{
+"start": 2747,
+"text": ">> Uh thank you, thank you Mary for asking"
+},
+{
+"start": 2749,
+"text": "that good question. uh we actually"
+},
+{
+"start": 2751,
+"text": "looked at uh the risk of uh of sexually"
+},
+{
+"start": 2756,
+"text": "transmitted infections but we only did"
+},
+{
+"start": 2759,
+"text": "it at at delivery. So we looked at it at"
+},
+{
+"start": 2762,
+"text": "delivery and the only effect it had SP"
+},
+{
+"start": 2766,
+"text": "was on uh clamdia clamdia not any other"
+},
+{
+"start": 2772,
+"text": "gonoria there was no uh there was there"
+},
+{
+"start": 2775,
+"text": "was no difference it was only clamdia"
+},
+{
+"start": 2778,
+"text": "that uh that that it it it reduced and"
+},
+{
+"start": 2783,
+"text": "grant isn't it"
+},
+{
+"start": 2786,
+"text": ">> yeah that's correct so there was a"
+},
+{
+"start": 2788,
+"text": "significantly lower risk of chlamydia"
+},
+{
+"start": 2790,
+"text": "infection at delivery"
+},
+{
+"start": 2792,
+"text": "in women that got SP compared to women"
+},
+{
+"start": 2795,
+"text": "who got the other the DP alone. Um"
+},
+{
+"start": 2798,
+"text": "however um it's a relatively uncommon"
+},
+{
+"start": 2802,
+"text": "outcome uh that you know our just"
+},
+{
+"start": 2804,
+"text": "ability to detect it. Um and although"
+},
+{
+"start": 2806,
+"text": "the effect size was pretty impressive um"
+},
+{
+"start": 2810,
+"text": "it's it's not clear that that that it"
+},
+{
+"start": 2812,
+"text": "would explain you know a the difference"
+},
+{
+"start": 2815,
+"text": "in birth weight that we see. But it's"
+},
+{
+"start": 2816,
+"text": "but it's definitely uh it's a great"
+},
+{
+"start": 2819,
+"text": "question by the way and it's it's"
+},
+{
+"start": 2820,
+"text": "interesting and we've also you know are"
+},
+{
+"start": 2823,
+"text": "um have kind of done some stuff looking"
+},
+{
+"start": 2825,
+"text": "at the microbiome and stuff and um you"
+},
+{
+"start": 2827,
+"text": "know uh but those results are not yet"
+},
+{
+"start": 2830,
+"text": "available."
+},
+{
+"start": 2832,
+"text": "Let's see are there other let's see"
+},
+{
+"start": 2834,
+"text": "other questions. Pyam excellent."
+},
+{
+"start": 2837,
+"text": ">> Hi hi Grant. Hi Dr. Abel nice to meet"
+},
+{
+"start": 2840,
+"text": "you really enjoyed your presentation."
+},
+{
+"start": 2842,
+"text": "I'm very interested in the your closing"
+},
+{
+"start": 2845,
+"text": "comments about long acting injectables"
+},
+{
+"start": 2847,
+"text": "and the mon monoconal antibodies and how"
+},
+{
+"start": 2850,
+"text": "to approach that in development for"
+},
+{
+"start": 2852,
+"text": "pregnant women. Um you know many fields"
+},
+{
+"start": 2856,
+"text": "um pregnant women are excluded from"
+},
+{
+"start": 2858,
+"text": "clinical trials until years after the"
+},
+{
+"start": 2859,
+"text": "drug hits the market. Um could you ex"
+},
+{
+"start": 2863,
+"text": "sort of maybe describe what the"
+},
+{
+"start": 2865,
+"text": "challenges are and what some approaches"
+},
+{
+"start": 2867,
+"text": "might be to not um leave pregnant women"
+},
+{
+"start": 2871,
+"text": "out of uh the advantages that those"
+},
+{
+"start": 2874,
+"text": "agents bring."
+},
+{
+"start": 2876,
+"text": ">> Uh thank you. Thank you Pam. That's a"
+},
+{
+"start": 2878,
+"text": "very good question too. Um you're right."
+},
+{
+"start": 2881,
+"text": "Pregnant women uh are normally excluded"
+},
+{
+"start": 2884,
+"text": "from trials and somehow they end up"
+},
+{
+"start": 2887,
+"text": "receiving uh u they end up not receiving"
+},
+{
+"start": 2891,
+"text": "good interventions because we expect we"
+},
+{
+"start": 2894,
+"text": "we we we want to protect the the the"
+},
+{
+"start": 2896,
+"text": "babies especially in the first uh in the"
+},
+{
+"start": 2899,
+"text": "first trimeter. A case in point is SCTs."
+},
+{
+"start": 2902,
+"text": "We've just recommended SCTs to be used"
+},
+{
+"start": 2904,
+"text": "in the first uh uh trimester but ACTs"
+},
+{
+"start": 2908,
+"text": "have been around for so long and these"
+},
+{
+"start": 2911,
+"text": "uh pregnant women were using uh chloro"
+},
+{
+"start": 2914,
+"text": "uh they were using quinine actually"
+},
+{
+"start": 2916,
+"text": "quinine which is not a very good drug"
+},
+{
+"start": 2918,
+"text": "for for for treatment of malaria in the"
+},
+{
+"start": 2921,
+"text": "first uh uh trimester. So we are trying"
+},
+{
+"start": 2924,
+"text": "to move away from this uh and uh us and"
+},
+{
+"start": 2929,
+"text": "uh and our colleagues our collaborators"
+},
+{
+"start": 2932,
+"text": "from uh University of Liverpool uh from"
+},
+{
+"start": 2936,
+"text": "Camry we are conducting trials now in"
+},
+{
+"start": 2939,
+"text": "the first trimester. Sapphire. We're"
+},
+{
+"start": 2941,
+"text": "looking at the safety of ant malarials"
+},
+{
+"start": 2944,
+"text": "in the first uh in the first tria"
+},
+{
+"start": 2947,
+"text": "because we we we we think women should"
+},
+{
+"start": 2951,
+"text": "be encouraged to"
+},
+{
+"start": 2953,
+"text": "women should be involved in trials as"
+},
+{
+"start": 2956,
+"text": "soon as possible provided uh animal"
+},
+{
+"start": 2959,
+"text": "studies have shown that uh the the drugs"
+},
+{
+"start": 2962,
+"text": "are not territogenic. They don't"
+},
+{
+"start": 2966,
+"text": "affect uh babies. then we can try it in"
+},
+{
+"start": 2969,
+"text": "we can try them in women on a small uh"
+},
+{
+"start": 2973,
+"text": "scale so that we don't take a very long"
+},
+{
+"start": 2976,
+"text": "time to give them these interventions"
+},
+{
+"start": 2978,
+"text": "once these interventions have been shown"
+},
+{
+"start": 2981,
+"text": "to uh work uh very well now like the"
+},
+{
+"start": 2984,
+"text": "current uh ongoing trial in MA which is"
+},
+{
+"start": 2987,
+"text": "looking at uh which is looking at"
+},
+{
+"start": 2990,
+"text": "monoconal and body ls for prevention of"
+},
+{
+"start": 2993,
+"text": "uh of of of malaria in adults they've"
+},
+{
+"start": 2996,
+"text": "included women of childbearing age. So"
+},
+{
+"start": 3000,
+"text": "that if any gets pregnant, of course"
+},
+{
+"start": 3002,
+"text": "they always tell them to use a a"
+},
+{
+"start": 3006,
+"text": "contraceptive to prevent pregnancy. But"
+},
+{
+"start": 3009,
+"text": "ultimately some of them end up getting"
+},
+{
+"start": 3012,
+"text": "uh pregnant. When they get pregnant then"
+},
+{
+"start": 3014,
+"text": "we can be able to see whether it is safe"
+},
+{
+"start": 3018,
+"text": "uh uh or not. But we don't expect like"
+},
+{
+"start": 3021,
+"text": "monoconal antibodies to be reactive to"
+},
+{
+"start": 3024,
+"text": "uh reactive to"
+},
+{
+"start": 3027,
+"text": "be territogenic. We don't expect them to"
+},
+{
+"start": 3029,
+"text": "be uh territogenic but who knows we"
+},
+{
+"start": 3032,
+"text": "don't expect them to be trogenic. the"
+},
+{
+"start": 3034,
+"text": "long- acting monoconal antibbody I don't"
+},
+{
+"start": 3036,
+"text": "know the long acting uh injectable drug"
+},
+{
+"start": 3040,
+"text": "I don't know how safe it is in the first"
+},
+{
+"start": 3043,
+"text": "in the in the first trimester but maybe"
+},
+{
+"start": 3045,
+"text": "the the the the travelers can tell us"
+},
+{
+"start": 3048,
+"text": "because it is used uh part of it is used"
+},
+{
+"start": 3052,
+"text": "as marathon for preventing uh malaria in"
+},
+{
+"start": 3056,
+"text": "travelers. So are there travelers who"
+},
+{
+"start": 3058,
+"text": "have been on it who have uh who have uh"
+},
+{
+"start": 3061,
+"text": "got pregnant? Maybe we can look for"
+},
+{
+"start": 3064,
+"text": "literature with regard to that and we'll"
+},
+{
+"start": 3066,
+"text": "be able to uh to extrapolate whether"
+},
+{
+"start": 3069,
+"text": "it's safe or not, whether it's likely to"
+},
+{
+"start": 3071,
+"text": "be safe in the first trimester or not."
+},
+{
+"start": 3076,
+"text": ">> Great. Thank you."
+},
+{
+"start": 3078,
+"text": ">> Okay, I see Michelle saying you have a"
+},
+{
+"start": 3080,
+"text": "question."
+},
+{
+"start": 3083,
+"text": ">> Um thanks Grant. Thanks Abel for a great"
+},
+{
+"start": 3085,
+"text": "talk. Uh just two questions like one um"
+},
+{
+"start": 3089,
+"text": "is uh have you had like discussions with"
+},
+{
+"start": 3092,
+"text": "the Ministry of Health regarding these"
+},
+{
+"start": 3094,
+"text": "findings and um what are they thinking"
+},
+{
+"start": 3098,
+"text": "about in terms of like policy for IP?"
+},
+{
+"start": 3102,
+"text": "And then just my second question is just"
+},
+{
+"start": 3106,
+"text": "um are you or are others doing work"
+},
+{
+"start": 3109,
+"text": "around targeting women like"
+},
+{
+"start": 3112,
+"text": "preconception because it just seems like"
+},
+{
+"start": 3114,
+"text": "waiting until"
+},
+{
+"start": 3116,
+"text": "um"
+},
+{
+"start": 3118,
+"text": "uh you know after pregnancy you're"
+},
+{
+"start": 3121,
+"text": "you're missing out on a window where you"
+},
+{
+"start": 3122,
+"text": "can really have an effect. I mean"
+},
+{
+"start": 3124,
+"text": "irrespective of what the intervention is"
+},
+{
+"start": 3127,
+"text": "like are there ways you can target women"
+},
+{
+"start": 3130,
+"text": "for example you know like I'm just"
+},
+{
+"start": 3132,
+"text": "thinking about when I started taking"
+},
+{
+"start": 3134,
+"text": "folate you know when I was starting to"
+},
+{
+"start": 3136,
+"text": "think about pregnancy"
+},
+{
+"start": 3138,
+"text": "um are there like other are there things"
+},
+{
+"start": 3142,
+"text": "that like cultural"
+},
+{
+"start": 3144,
+"text": "um"
+},
+{
+"start": 3146,
+"text": "uh traditions"
+},
+{
+"start": 3148,
+"text": "that people that women take part in like"
+},
+{
+"start": 3151,
+"text": "before you know when they're thinking"
+},
+{
+"start": 3153,
+"text": "about pregnancy and could that be"
+},
+{
+"start": 3154,
+"text": "leveraged?"
+},
+{
+"start": 3157,
+"text": ">> Uh thank you thank you Michelle for the"
+},
+{
+"start": 3159,
+"text": "that question. the the our results. We"
+},
+{
+"start": 3163,
+"text": "presented our results. We always present"
+},
+{
+"start": 3165,
+"text": "our results to uh to to the ministry of"
+},
+{
+"start": 3169,
+"text": "health and uh yes they are impressive"
+},
+{
+"start": 3172,
+"text": "but they they they think they will not"
+},
+{
+"start": 3175,
+"text": "be able to uh uh to to to to change"
+},
+{
+"start": 3178,
+"text": "policy because the only recommendation"
+},
+{
+"start": 3181,
+"text": "that we would have is from our results"
+},
+{
+"start": 3183,
+"text": "is that DP is very good for preventing"
+},
+{
+"start": 3186,
+"text": "women in in women in the first uh women"
+},
+{
+"start": 3189,
+"text": "in uh uh primograid and prime primograid"
+},
+{
+"start": 3194,
+"text": "women pre and second graduate women"
+},
+{
+"start": 3196,
+"text": "maybe may benefit from this uh"
+},
+{
+"start": 3199,
+"text": "intervention of DP compared to uh uh"
+},
+{
+"start": 3202,
+"text": "multigrait but it will be very hard to"
+},
+{
+"start": 3205,
+"text": "implement where you'll only giving it to"
+},
+{
+"start": 3208,
+"text": "uh to uh premier gravit and second"
+},
+{
+"start": 3212,
+"text": "gravity and then ignoring the the"
+},
+{
+"start": 3215,
+"text": "mgravid women because among the mg"
+},
+{
+"start": 3217,
+"text": "gravity women that's where it was"
+},
+{
+"start": 3218,
+"text": "associated even with h low birth weight."
+},
+{
+"start": 3223,
+"text": "Yes, we we engage the ministry of health"
+},
+{
+"start": 3226,
+"text": "and disseminate our findings but um we"
+},
+{
+"start": 3230,
+"text": "would not we don't expect them to we"
+},
+{
+"start": 3232,
+"text": "would not expect uh them we don't expect"
+},
+{
+"start": 3235,
+"text": "them to change policy uh based on the"
+},
+{
+"start": 3238,
+"text": "findings that we we have um we have got"
+},
+{
+"start": 3242,
+"text": "then for the question of whether women"
+},
+{
+"start": 3245,
+"text": "in the in uh uh uh women before they get"
+},
+{
+"start": 3250,
+"text": "pregnant which um uh uh which things do"
+},
+{
+"start": 3254,
+"text": "they participate in whether they can be"
+},
+{
+"start": 3256,
+"text": "re leveraged actually in our setting"
+},
+{
+"start": 3259,
+"text": "many women when they get pregnant they"
+},
+{
+"start": 3261,
+"text": "actually don't want you to know early so"
+},
+{
+"start": 3264,
+"text": "they keep it as a as as a as as a secret"
+},
+{
+"start": 3266,
+"text": "they want to keep it as a secret then"
+},
+{
+"start": 3268,
+"text": "they wait for it to show itself uh"
+},
+{
+"start": 3272,
+"text": "that's actually the the main reason why"
+},
+{
+"start": 3274,
+"text": "women attend antennal late normally come"
+},
+{
+"start": 3278,
+"text": "in the second trimester when the baby"
+},
+{
+"start": 3280,
+"text": "has uh uh started Ed kicking but we are"
+},
+{
+"start": 3284,
+"text": "trying to encourage them to come for to"
+},
+{
+"start": 3287,
+"text": "come for to come for antal early but"
+},
+{
+"start": 3290,
+"text": "still we currently don't have any any"
+},
+{
+"start": 3294,
+"text": "other intervention apart from the longl"
+},
+{
+"start": 3297,
+"text": "lasting insect side treated nets as a"
+},
+{
+"start": 3299,
+"text": "preventive measure for pregnancy in the"
+},
+{
+"start": 3302,
+"text": "first uh trimester because the rest of"
+},
+{
+"start": 3305,
+"text": "the the the interventions we don't know"
+},
+{
+"start": 3307,
+"text": "how safe they are and then of course IP"
+},
+{
+"start": 3310,
+"text": "SP is presumed to be territogenic"
+},
+{
+"start": 3314,
+"text": "because of its antifolate effects."
+},
+{
+"start": 3320,
+"text": ">> Thank you."
+},
+{
+"start": 3323,
+"text": ">> So, Perva, I think we're pretty close to"
+},
+{
+"start": 3324,
+"text": "the top of the hour. I don't know if you"
+},
+{
+"start": 3326,
+"text": "want to make any final comments or"
+},
+{
+"start": 3329,
+"text": ">> um I just want to thank Dr. Kakuru and"
+},
+{
+"start": 3332,
+"text": "you Dr. Dorsey and everyone else here"
+},
+{
+"start": 3335,
+"text": "for making the time to join this talk."
+},
+{
+"start": 3337,
+"text": "And I don't know if uh Dr. Nahid has any"
+},
+{
+"start": 3339,
+"text": "comments, final comments or no. Okay."
+},
+{
+"start": 3342,
+"text": "Thank you for a really excellent uh talk"
+},
+{
+"start": 3344,
+"text": "and a very engaging discussion after. So"
+},
+{
+"start": 3348,
+"text": "thank you."
+},
+{
+"start": 3348,
+"text": ">> Yeah, thank you Abel for doing this and"
+},
+{
+"start": 3350,
+"text": "for all the people that joined and the"
+},
+{
+"start": 3352,
+"text": "the excellent questions. It was really"
+},
+{
+"start": 3354,
+"text": "made my job easy certainly. So thanks"
+},
+{
+"start": 3356,
+"text": "everyone."
+},
+{
+"start": 3357,
+"text": ">> Thanks. Thank you everyone. Thank you"
+},
+{
+"start": 3360,
+"text": "for the opportunity. Bye bye. Thank you."
+},
+{
+"start": 3362,
+"text": "Byeel. Bye."
+}
+]
+}

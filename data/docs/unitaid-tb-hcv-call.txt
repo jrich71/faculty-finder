@@ -1,0 +1,280 @@
+Source: https://unitaid.org/call-for-proposal/?sf_id=119Vj000003n2JuIAI
+Saved: 2026-12-29
+
+Back to calls for proposals
+Delivering Greater Health Equity and Impact through People-Centered, Integrated TB and Hepatitis C Care in High-Transmission and Vulnerable Settings
+Date posted
+Monday, 16 November 2026
+Call status
+Open
+Deadline
+Monday, 01 March 2027 at 12:00 CET
+Webinar on this call for proposals:
+Overview
+Area for Intervention: Demonstrating people-centered, cost-effective care for Tuberculosis and Hepatitis C in Key and Vulnerable Populations in high-transmission settings (UNITAID/EB50/2026/12)
+Unitaid is pleased to announce its new Call for Proposals to deliver greater health equity and impact through people-centered, integrated TB and hepatitis C care in high-transmission and vulnerable settings.
+The total funding for all project(s) selected from this Call for Proposals will depend on the proposals received and the scope of work undertaken. It is currently expected to be approximately USD 25 million total for 2 projects over an expected project duration of approximately four years.
+Context
+Many of the people most often missed by the health system live, work or are detained in congregate and other high-transmission settings. In these settings, exposure to airborne and blood-borne infections are concentrated due to overcrowding, poor ventilation, frequent movement of people and shared injecting equipment. This is exacerbated by weak links to health services which allow these infections to go undetected and spread onward to surrounding communities. Those most affected include people living in prisons and other closed settings, migrants, refugees and internally displaced people, miners, ex-miners and mining communities, people who inject drugs, and other populations in situations of vulnerability, who experience disproportionately high exposure to infectious diseases while facing persistent barriers to prevention, diagnosis, treatment and continuity of care.[1],[2] An estimated 117 million people are forcibly displaced worldwide, 71 percent of them hosted in low- and middle-income countries, and miners and other mobile or informal workers face a 2.8 to 39 times greater risk of TB. Each year, around 30 million people are detained in prisons [3]. Within these settings, children and adolescents and pregnant and lactating women face compounded barriers and are too often overlooked. These settings also offer an opportunity to develop integrated models of care that can efficiently address multiple health needs through common delivery platforms. This Call uses tuberculosis (TB) and hepatitis C (HCV) as anchor diseases for demonstrating such approaches.
+Although both are curable, TB and HCV continue to impose a disproportionate burden on people in vulnerable situations and in congregate and other high-transmission settings, where exposure risk is high and access to timely, quality services is often weakest. An estimated 3.2 million people with TB go undiagnosed or untreated every year, and WHO estimates that only about 53 percent of TB cases in prisons and other closed settings are detected,[4],[5] even though TB incidence and prevalence in these settings can be 10 to 25 times higher than in the general population.[6] For HCV, an estimated 47 million people live with chronic infection globally, with almost 1 million new infections each year; by the end of 2024 only 36 percent of people with chronic HCV had been diagnosed and only 20 percent had received treatment.[7] In prisons and other closed settings, around one in four detainees is HCV-positive, and one in three persons who inject drugs are HCV-positive (vs. 0.6% prevalence in the general population).
+These patterns reflect more than disease burden alone: they reflect social determinants of health and structural exclusion, which compound barriers to prevention, screening, diagnosis, and continuous care. In many of the most affected settings, the main constraint is no longer the absence of tools, but the absence of innovative service delivery models that are sufficiently people-centered, decentralized, affordable and scalable, and adapted to the realities of stigma, mobility, criminalization, overcrowding and weak referral systems,[8],[9] and of an enabling environment – including policy, financing and procurement systems – that allows effective approaches to be adopted and sustained at scale. In other words, the barriers to access in these settings lie less in the price or availability of the tools than in delivery, demand and policy: screening is often episodic or absent; diagnostic and treatment pathways remain centralized, vertical and fragmented; demand is constrained by stigma, criminalization and mistrust; continuity of care breaks down at transfer, release and migration; and prison and occupational health are often poorly integrated into national planning, financing, procurement and reporting systems.
+Climate change acts as a risk multiplier for many of these populations. An estimated 3.6 billion people [10] live in contexts highly vulnerable to climate change, and in 2025 WHO published a framework recognizing climate change as a driver of TB through undernutrition, overcrowding, displacement and disrupted services[11]. Climate change is accelerating displacement, as up to 216 million people could become internal climate migrants by 2050, 86 million of them in sub-Saharan Africa[12]. Settings where displaced and migrant communities already face higher risk of infectious disease, and refugees are less likely to start and stay in care. As floods, heatwaves and drought intensify, people already likely to be missed by health services face an even greater risk of losing access to care.
+Unitaid’s work on TB and HCV in key and vulnerable populations builds on a substantial portfolio of investments that has expanded access to effective tools, demonstrated new delivery approaches, and strengthened the evidence and policy environment for more integrated, people-centered care. Working with implementing partners, governments, communities and technical agencies, Unitaid has:
+·
+Advanced access and delivery across TB and HCV:
+In TB, Unitaid has advanced shorter treatment regimens and preventive therapy, next-generation and decentralized diagnostics, and community-led approaches to improve access to drug-resistant TB services. In HCV, Unitaid has advanced simplified testing and linkage to curative treatment, differentiated and decentralized delivery, and innovative prevention approaches for populations with persistent access gaps. Together, these investments provide a practical foundation for integrating prevention, diagnosis, treatment initiation and follow-up around people’s needs.
+·
+Demonstrated approaches for reaching people in high transmission settings, including key and vulnerable populations:
+Through its HCV investments, Unitaid and its partners have built experience delivering prevention, testing and treatment services with people who inject drugs and, on a more limited basis, people in prisons and other closed settings. This work has demonstrated the importance of trusted community and harm-reduction platforms, sustained engagement with communities, and delivery models adapted to stigma, criminalization and structural exclusion.
+·
+Advanced decentralized and community-based delivery:
+Across its portfolios, Unitaid has generated practical experience in bringing prevention, testing and care closer to people through tools and platforms aimed at community and primary care levels. This experience provides transferable lessons on demand generation, differentiated delivery, referral and linkage that can inform integrated TB and HCV models.
+·
+Strengthened the policy and evidence base for integration:
+Unitaid’s investments have contributed to and enabled WHO normative work on TB among populations at high risk and in vulnerable situations,[13] and on simplified HCV service delivery and diagnostics.[14] Unitaid’s landscape analysis of care pathways for populations at higher risk of TB also identifies where access breaks down and where adapted delivery models could generate the greatest value.[15]
+Note: Applicants are encouraged to review the independent evaluations of these investments – on TB preventive treatment in high-risk populations,[16] drug-resistant TB[17] and hepatitis C[18] – and to reflect relevant lessons in their proposal design.
+This work is particularly timely. New and simplified tools increasingly make decentralized care feasible for both diseases: shorter TB regimens, preventive therapy, digital chest X-ray with computer-aided detection, molecular diagnostics closer to the point of care, and simplified HCV testing pathways and curative treatment. As decentralization moves these tools into settings where disruptions, such as climate shocks, are increasingly common, products that stay safe and effective in these conditions become essential to reliable care. However, the global health financing environment is under growing strain, increasing pressure on countries and partners to deliver better outcomes with fewer resources. Practical, people-centered, cost-effective, and affordable approaches can help sustain progress on both diseases at a time when the broader architecture for global health delivery is under pressure, and can generate a stronger, evidence-based case for sustainable national financing of integrated services, including dedicated budget lines where none currently exist.
+Needs in this area were informed by consultations with national stakeholders, including ministries of health, national TB and hepatitis programs, prison and other relevant authorities, affected communities, WHO and partners working at global and country level. These discussions focused on what is already working, where gaps remain and what is needed to reach these populations at scale. With this funding opportunity, Unitaid seeks to enable practical, affordable, scalable and high-impact integrated care models that strengthen equity and health impact for key populations and people in vulnerable situations.
+The objectives of this Call for Proposals are to:
+·
+Demonstrate integrated, people-centered care models anchored in TB and HCV
+, testing how bundled, decentralized delivery across prisons, community and occupational settings can reach populations missed by conventional services, while remaining open to complementary integration with HIV and other relevant services where this strengthens the model.
+·
+Generate implementation, cost-effectiveness, and budget impact evidence that builds the operational and economic case needed to inform government adoption,
+sustainable financing, and wider scale-up beyond the demonstration sites.
+·
+Advance equity through community leadership and engagement,
+ensuring that people with lived experience and affected communities shape the design, delivery, governance and monitoring of services, rather than simply being consulted on decisions that affect them.
+·
+Strengthen sustainable, nationally owned delivery systems
+by embedding integrated TB and HCV service models within national health, justice and community systems, with credible pathways to domestic financing and routine integration beyond the life of the grant.
+Unitaid.
+People at the Center: A Landscape Analysis of Care Pathways for Populations at Higher Risk of Tuberculosis.
+(Publication planned for April 2026)
+World Health Organization.
+WHO policy brief on tuberculosis among populations at high risk and people in vulnerable situations.
+Geneva: WHO; 2025.
+World Health Organization.
+People in prisons and other closed settings.
+Geneva: WHO.
+Cords O, Martinez L, Warren JL, et al.
+Incidence and prevalence of tuberculosis in incarcerated populations: a systematic review and meta analysis.
+Lancet Public Health. 2021;6(5):e300–e308.
+World Health Organization.
+Global tuberculosis report 2024.
+Geneva: WHO; 2024.
+World Health Organization.
+WHO policy brief on tuberculosis among populations at high risk and people in vulnerable situations.
+Geneva: WHO; 2025.
+World Health Organization.
+Global hepatitis report 2026.
+Geneva: WHO; 2026.
+Unitaid.
+People at the Center: A Landscape Analysis of Care Pathways for Populations at Higher Risk of Tuberculosis.
+(Publication planned for April 2026)
+World Health Organization.
+WHO policy brief on tuberculosis among populations at high risk and people in vulnerable situations.
+Geneva: WHO; 2025.
+https://www.who.int/news-room/fact-sheets/detail/climate-change-and-health
+https://iris.who.int/server/api/core/bitstreams/18799489-d54e-4b68-bf11-5fd76faf0b2b/content
+https://openknowledge.worldbank.org/entities/publication/2c9150df-52c3-58ed-9075-d78ea56c3267
+World Health Organization.
+WHO policy brief on tuberculosis among populations at high risk and people in vulnerable situations.
+Geneva: WHO; 2025.
+World Health Organization.
+Updated recommendations on treatment of adolescents and children with chronic HCV infection, and HCV simplified service delivery and diagnostics.
+Geneva: WHO; 2022.
+Unitaid.
+People at the Center: A Landscape Analysis of Care Pathways for Populations at Higher Risk of Tuberculosis.
+(Publication planned for April 2026)
+Unitaid.
+End of Project Evaluation for Unitaid’s Investment in Enabling TB Preventive Treatment in High-Risk Populations.
+Geneva: Unitaid; 2026.
+Unitaid.
+Evaluation of Unitaid’s investments in drug-resistant TB: final report.
+Geneva: Unitaid.
+Unitaid.
+Unitaid investments in hepatitis C – portfolio evaluation and end-of-grant evaluations of the FIND HEAD-Start and Coalition PLUS grants.
+Geneva: Unitaid.
+Call scope
+This Call is grounded in a broader objective: to demonstrate how integrated, people-centered and cost-effective care can advance equity and health impact for populations in high-transmission and vulnerable settings who are persistently missed by conventional services.
+TB and HCV serve as the anchor diseases and required entry point for every proposal under this Call
+— both are curable, both carry a disproportionate and well-documented burden in the settings this Call targets, and together they offer a practical, evidence-generating test case for integrated delivery. Proposals must include both TB and HCV as the core focus of the proposed model of care.
+This does not preclude the inclusion of related or complementary areas where relevant and where they strengthen the integrated model
+— for example HIV, where present in the target population, or relevant elements of maternal and child health.
+Proposals that address only one of the two diseases, or that use TB/HCV as a minor add-on to a different primary focus, will not be considered responsive to this Call.
+Integration under this Call means sharing products and services across programs, putting the right tool in the right setting, and designing care around where and how people actually seek services — not creating a parallel, TB/HCV-only channel. Integration should follow epidemiology, people's needs and existing workflows: not every person needs every test at every encounter, and bundled services should reduce the number of visits and points of contact required, rather than defaulting to universal, multi-disease testing regardless of relevance or capacity. This reflects a broader shift from fixed “key population” labels toward a more flexible understanding of situations of vulnerability shaped by structural, social, demographic and health-related circumstances — encompassing, among others, migrants, refugees and internally displaced people, people deprived of liberty, people who inject drugs, and miners, ex-miners and mining communities. Within these settings and groups, the specific needs of children and adolescents and of pregnant and lactating women should not be overlooked. In the context of integration, nutrition and diabetes as determining factors for infection, disease progression and treatment success need to be considered in any program.
+Proposals should use country-specific evidence to identify underserved settings and the extent to which they are affected by TB and HCV, understand their barriers to care and prioritize interventions with a credible pathway to sustainable impact. Applicants should also consider countries and settings where relevant Unitaid investments, partnerships and implementation experience provide a foundation for the proposed work. Proposals should describe how monitoring and implementation data will be used throughout the project to assess whether models are achieving key intermediate results, identify implementation bottlenecks and support timely adaptation. Evidence generation should be designed to inform implementation and scale-up decisions during, rather than only at the end of, the grant.
+Proposals should also describe how learning will be shared within implementing countries to support national scale-up, and across countries to inform adoption elsewhere, including which findings are expected to be transferable to other settings.
+Unitaid aims to support a focused portfolio addressing three priority approaches, although the final portfolio will depend on the quality and scope of proposals received. Proposals may address one or more of the following approaches.
+Applicants are not expected to address all priority approaches or settings, and proposals covering a greater number of settings will not receive preferential consideration.
+Applicants should focus on the setting(s) where they can demonstrate the strongest need, implementation capability, comparative advantage and pathway to impact and scale. The three priority settings are:
+Prisons and other closed settings (i.e., detention centers):
+This is one of the clearest opportunities that combines high TB incidence, high HCV prevalence, concentrated structural vulnerability, and entry points for screening, diagnosis, treatment initiation and follow-up that can be more systematically organized than in many other contexts, but realizing it requires addressing fragmented governance between prison and health authorities, weak referral systems, limited integration of prison health within national planning, financing and reporting, and treatment interruption at transfer and release. Experience from comparable programs shows that testing alone cannot deliver elimination: proposals should cover the full pathway from testing through confirmatory diagnosis, clinical assessment, treatment initiation, adherence support and continuity after transfer or release. Peer-led models, engaging people with lived experience of incarceration, drug use, homelessness or these diseases themselves, have proven effective at building trust and increasing uptake, and proposals should budget realistic time to strengthen and secure the relationships and system access required with prison leadership and health commissioners.
+Integrated pathways for people in vulnerable situations and in high-transmission settings:
+This includes
+bundled TB and HCV service delivery in congregated settings where transmission is high including but not limited to refugee camps, IDP settlements, informal settlements, slums, or Shantytowns. This can be through selected primary health care platforms, community-based services, harm reduction sites, faith-based organizations and migrant-accessible services, reflecting how people actually seek care rather than expecting them to navigate separate, poorly connected systems. Illustrative entry points include pharmacies, informal providers and workplaces, in addition to primary care; approaches that combine facility- and community-based screening with expedited referral, intercultural mediation for migrant and refugee populations (including people displaced by climate-related hazards), and family-centered pathways — for example extending TB contact investigation and preventive therapy to household members — are encouraged. Mobile clinics may also be included where they are already part of existing service delivery and would not create costs that cannot be sustained after the grant. Proposals are also encouraged to consider how cost-effective nutritional assessment and support, an important determinant of TB risk and treatment outcomes, can be integrated through the same platforms. Within these settings, proposals should consider how to reach children and adolescents and pregnant and lactating women, and adapt interventions to their specific needs.
+Selective occupational and mobility-linked models:
+targeted approaches in mining corridors, migrant pathways (including seasonal and climate-driven labor migration, where relevant) and other labor-related settings where TB and/or HCV risk is amplified, continuity of care is weak, and service delivery often falls between occupational, public and community systems — including integrated TB screening and referral approaches, mobile or near-point-of-care testing, digital systems for continuity of care, and structured referral between providers.
+As an indicative guide, Unitaid expects approximately 50-60% of the budget to support design, demonstration and optimization of the integrated models of care, including timely evidence generation, ~15-20% to strengthen community, government and system conditions to enable equitable delivery, ~15-20% to support expansion and transition of successful models toward sustainable in-country expansion and scale, and ~10% to support structured and continuous learning and knowledge exchange in-country and beyond to facilitate wider adoption and scale-up.
+Efficiency is a central pillar of this Call.
+Proposals should prioritize cost-optimized solutions that maximize impact in resource-constrained settings, including shorter TB treatment regimens and preventive therapy, digital chest X-ray with computer-aided detection, molecular diagnostics closer to the point of care, simplified HCV testing (including point-of-care viral load testing, reflex testing and self-testing), peer workforce and community-led monitoring models, and digital tools for referral coordination and continuity of care.
+Where target populations face climate risks, from extreme weather events to rising temperatures and drought, proposals should favor products and delivery models that stay safe, effective, and functional under these conditions. They should also show how product integrity and continuity of services will be maintained when disruptions to the health system occur.
+Proposals are encouraged to explore how shared, multi-disease diagnostic platforms, specimen transport networks and decentralized delivery channels can be used to reduce costs, expand access and increase system resilience, while guarding against two common implementation risks: first, integration can overload community and peer health workers when programs continually add new tasks without corresponding investment in staffing, training, fair wages and incentives; second, broad population categories can conceal subgroups with distinct cultural, religious, gender, occupational or social barriers, so proposals should identify relevant subgroups, address barriers to access ahead of diagnosis, and design outreach that does not create employment, livelihood, safety or privacy risks for the people it intends to reach.
+While this Call is anchored in TB and HCV, related work to strengthen diagnostics, decentralized care and key population programming is also being advanced through other Unitaid-supported initiatives, including in Integrated diagnostics, HIV, and current TB and HCV projects. As part of portfolio-wide efforts to ensure coherence, avoid duplication and optimize overall impact, the scope, sequencing and level of effort for any complementary elements proposed under this Call may be adjusted to align with these parallel investments.
+Country scope
+Through this Call, Unitaid aims to generate scalable, equitable models and evidence that demonstrate how TB and HCV, as anchor diseases, can advance integrated, people-centered care and inform national and global progress on both.
+Unitaid sees particular potential for partnership under this Call in
+Nigeria, South Africa, Kenya, Ethiopia, Brazil, Bangladesh, Pakistan and India
+, where existing Unitaid investments, partnerships and implementation experience provide a foundation to leverage. This was assessed using a framework that considered TB and HCV burden among key and vulnerable populations, the size of relevant populations, the capacity to demonstrate replicable models and existing Unitaid implementation geographies, while ensuring a diversity of country contexts, and validated through consultations as previously indicated. The list is indicative rather than a pre-selection, and the final country focus will depend on the proposals received.
+Unitaid does not expect to fund work in all of these countries. Proposals that go deeper in one or two of the countries listed, or in a small set of countries as part of a regional approach, are preferred over broad coverage of many countries.
+Applicants may propose other countries where they provide a strong rationale demonstrating:
+a substantial number or proportion of relevant key and vulnerable populations, including people in prisons and other closed settings, displaced people and refugees, and mining or other occupational groups;
+preferably a high burden of TB and HCV, with consideration of HIV epidemiology;
+opportunities to build on relevant Unitaid investments, partners or other established platforms;
+a supportive enabling environment, including relevant policies and programmes, political commitment, and prospects for domestic investment or co-financing;
+potential to generate evidence, learning and approaches that can inform implementation in other countries in the region; and
+a credible pathway to scale within the countries in which implementation takes place.
+Proposals should set out the envisaged access pathways, partnerships and government engagement in each country, building on existing structures and relationships where possible. Multi-country or regional approaches should be justified by the intended scale and impact, for example where populations move across borders or regional platforms already exist. Proposals focusing on one or two countries should demonstrate a compelling opportunity for significant scale and impact, together with a strong agenda for in-country and cross-country learning. The final portfolio will prioritize depth of implementation and the potential for sustainable impact and scale.
+Impact we are seeking
+Unitaid seeks to improve health outcomes and reduce inequities for key populations and people in vulnerable situations who are persistently missed by conventional services. Taking these populations’ needs as the entry point, projects will demonstrate integrated, people-centered care models with TB and HCV as the core disease focus, delivering better outcomes, greater efficiency and sustainable access.
+Proposals should articulate a clear theory of change, distinguishing results achievable within the project period from the longer-term impact expected through wider adoption and scale-up. Projects are expected to contribute to the following outcomes:
+Expected outcomes are:
+More equitable access to effective care for key populations in high transmission settings.
+Increased uptake of TB and HCV prevention, diagnosis and treatment, with earlier diagnosis and treatment initiation. Gender-responsive approaches should reduce barriers to access, uptake and completion, supported by meaningful, adequately resourced community leadership.
+Improved treatment outcomes and continuity of care.
+Reduced losses across the care pathway, increased treatment completion and cure, and access to TB preventive treatment where appropriate. Services should maintain continuity across transfer, release, migration and displacement and, where relevant, climate-related disruptions, with products remaining safe and effective.
+More efficient and affordable delivery.
+Integrated, decentralized models should improve use of shared infrastructure and workforce, reduce unnecessary visits, duplication and costs for people and health systems, and maintain quality and equity without shifting additional burdens onto households or community workers. Where feasible, models should also reduce their environmental footprint.
+Evidence-informed adoption and scale-up.
+Implementation, cost-effectiveness and budget impact evidence should inform adaptation, policy, financing and scale-up decisions during the grant. Evidence should establish what works, for whom, at what cost and under which conditions, using sex- and gender-disaggregated outcomes and assessing climate resilience where relevant.
+Sustainable, nationally owned, integrated services.
+Effective models should be embedded in routine health, justice, occupational and community systems, with clear institutional responsibilities and concrete arrangements for financing recurrent costs beyond the grant, including community and peer-led delivery. Transition plans should sustain gender-responsive approaches and relevant climate-resilience measures.
+Together, these outcomes should contribute to reduced TB and HCV transmission, morbidity and mortality, lower financial burdens, and narrower health inequities, including gender-related inequities. Wider adoption should advance disease elimination and strengthen national systems’ capacity to sustain equitable access and strengthen health systems more broadly.
+Proposal requirements
+Key criteria
+Proposals must clearly address the key criteria outlined below to be considered responsive to this Call for Proposals. The full call text provides further elaboration and detailed guidance on each requirement. Proposals will first be screened for eligibility and responsiveness, including evidence of the lead applicant’s capacity to manage a grant of this size and its track record of implementation in the proposed or comparable settings; only proposals that pass this screening will proceed to technical review. Proposals that do not meet the minimum requirements below, or that rely on statements of intent, or omit the evidence required, will not proceed to technical review.
+Country selection and context:
+Applicants must provide a rationale for each proposed country, with an overview of relevant TB and HCV policies, financing and critical gaps. They must also map current services in the proposed settings, showing who delivers what and who funds them (e.g., Global Fund, government, other donors), and show which gap each activity fills without duplicating existing funding. Applicants should describe existing engagement with national authorities (e.g., current agreements, technical working groups, named counterparts) and alignment with national strategies. Letters of support are not required; Unitaid will confirm engagement directly for shortlisted proposals.
+Populations and settings of focus:
+Applicants must specify the populations and high-transmission settings targeted, with initial and potential expansion sites in each country and the rationale for their selection, supported by available data on population size and TB and HCV burden, with sources.
+Model of care and integration:
+Applicants must describe an integrated model of care anchored in both TB and HCV, setting out the products and approaches to be used and how they fit into existing service delivery platforms; related areas (e.g., HIV) may be included where they strengthen the model. They must also name the referral partner at each end of the main transitions (e.g., prison release, migration) and identify three to five indicators of expected efficiency gains (e.g., time from screening to treatment, cost per person treated), with baselines or estimates where available.
+Experience, partnerships and setting access:
+Applicants must demonstrate existing relationships with the ministries and authorities responsible for the proposed settings (e.g., health, justice, migration), including confirmation of access from the responsible authority for each setting or the steps taken to secure it, and at least two examples of comparable work with the target populations in the past five years, with results.
+Community and civil society leadership:
+Applicants must name the community-led and civil society organizations involved and set out their role in design, implementation and governance, their decision-making authority and their share of the budget. Consultation alone will not be sufficient.
+Comparative advantage of the consortium:
+Applicants must explain why the proposed team is well placed to deliver, including Global South leadership and relevant partnerships, and provide evidence of capacity to manage a grant of this size (e.g., previous grants of comparable value).
+Sustainability and co-funding:
+Applicants must provide a short transition plan listing the main recurrent costs, the expected future funder for each and the target year, recognizing that peer and community-led delivery and prison health services are often the hardest for domestic budgets to absorb. They must also give details of secured co-funding (amount, duration, source) and potential co-funding (likelihood, timeline, amount); secured co-funding is strongly encouraged.
+Project and portfolio oversight
+Effective governance and coordination are essential for impact and sustainability. Proposals should describe mechanisms for collaboration with government at all levels, alignment with national TB and HCV strategies, and measurable coordination with other actors working in the proposed settings. Depending on the approach, these may include disease-specific and technical partners, such as WHO, the Global Fund, as well as setting- and population-focused partners, such as prison and justice authorities, UNODC, IOM, UNHCR, and community and harm-reduction networks. Where responsibility is shared across ministries or institutions, proposals should establish clear arrangements for joint decision-making, service delivery, referral, data sharing and monitoring.
+Affected communities, civil society organizations and people with lived experience should be positioned as strategic leaders, with meaningful influence over project priorities, resource allocation, implementation and accountability. Proposals should demonstrate how this leadership will be embedded and adequately resourced through consortium roles, governance structures, workplans and budgets. Community partners should not be limited to advocacy, consultation or demand generation.
+Consortia should bring together the technical expertise, implementation capacity, institutional influence and community legitimacy required to drive sustainable change in the proposed settings. Roles and decision-making authority should be clearly defined, with leadership located as close as possible to the countries, settings and populations concerned. Proposals should demonstrate how the consortium will use its collective position to strengthen national ownership, address structural barriers and secure uptake of successful approaches.
+Unitaid will act as a funder and strategic partner, using its portfolio oversight, technical expertise and convening power to strengthen coordination, address common implementation barriers and support the adoption and scale-up of successful approaches.
+Additional information
+Community and civil society leadership:
+Proposals should position affected communities, civil society organizations and people with lived experience as core partners, with adequately resourced roles in project design, governance, implementation and monitoring. Their leadership, decision-making authority and associated resources should be clearly reflected in consortium arrangements, workplans and budgets.
+Global South leadership:
+Unitaid is seeking proposals led by organizations based in low- and middle-income countries, ideally in the countries of implementation. Consortium arrangements should demonstrate equitable leadership, decision-making authority and allocation of resources, with at least 60% of the budget expected to be allocated to Global South partners. The role of Global North partners should be complementary and clearly justified.
+Climate and health:
+Many of the populations prioritized under this Call are highly exposed to climate-related risks, both sudden-onset events such as floods, cyclones and heatwaves, and slow-onset changes such as rising temperatures, drought and food insecurity, which can increase disease transmission and disrupt access to care. Consistent with Unitaid’s Climate and Health Strategy[1], where these risks are relevant to the proposed settings, proposals should:
+·
+identify how they could affect the populations and services concerned;
+·
+favor products and delivery models that are climate-smart (per the Climate and Health Strategy);
+·
+describe both practical and more innovative measures to maintain product integrity and continuity of care during disruptions.
+These elements should be built into the proposed model of care rather than added as separate climate and health activities.
+Consistent with Unitaid’s Climate action roadmap to 2035[2], applicants should also describe measures to reduce the environmental footprint of project activities and identify opportunities for climate and environmental co-benefits aligned with the project’s objectives. Further guidance will be provided in the proposal template.
+Gender equality, equity and inclusion:
+Proponents are expected to integrate gender considerations throughout the proposed project, from grant design and research to implementation, monitoring and evaluation. At a minimum, proposals should be gender-responsive: proponents should identify how gender norms, roles and power relations affect access to and use of TB and HCV services among the populations concerned and describe concrete measures to address these barriers. For this Call, relevant dimensions may include decision-making power and the ability to seek care, including delayed care-seeking among men; the caregiving burden on women in affected households; the distinct needs of women in prisons and of women who inject drugs; and gender dynamics within the community and peer workforce. These factors can strongly influence timely care-seeking, referral completion, treatment acceptance and continuity of care. Measures may include meaningful participation of women and other affected groups in service design, inclusive research practices that capture diverse experiences, and delivery approaches that reduce stigma and respond to people’s needs and preferences. Beyond this, applicants are strongly encouraged to adopt gender-transformative approaches that address the root causes of gender-related barriers to access and uptake.
+Proposals should describe their gender approach, explain how it is informed by a gender analysis (existing or planned), reflect it in the theory of change as an embedded approach and include sex- and gender-disaggregated indicators (including at the outcome level) to track progress and results. Gender considerations should be integrated and resourced within the overall budget rather than treated as a separate budget line.
+Impact and sustainability:
+Proposals should demonstrate value for money and present a clear pathway to measurable impact, scale and sustainability. This should include national ownership, integration into routine systems and sustainable financing beyond the project period. Applicants should explain how Unitaid funding will be used strategically to catalyze implementation and help unlock additional resources. Co-funding is not required but will strengthen the proposal.
+Proposals should identify the principal assumptions and risks underlying their approach and explain how these will be monitored and addressed. Particular attention should be given to risks affecting equitable access, coordination across responsible institutions, continuity of care, national ownership and the sustainable use of shared infrastructure.
+Out of scope:
+This Call will not support clinical trials; small-scale pilots or demonstration projects without a credible pathway to scale or that involve establishing parallel systems to country mechanism; proposals that do not address both TB and HCV as a core focus; or service-delivery projects that do not generate evidence on the feasibility, cost-effectiveness, budget impact and potential impact of the proposed approach.
+AI Use Disclosure:
+Each proponent remains responsible for the content of their proposal (including without limitation for any copyright infringement, biases, inaccuracies) and should comply with the applicable laws and their own policies while inputting data into AI tools and using the output.
+[1]
+https://unitaid.org/uploads/Unitaid-Climate-and-Health-Strategy-2023-2027.pdf
+[2]
+https://climateactionaccelerator.org/wp-content/uploads/2025/12/Unitaid-climate-roadmap-executive-summary.pdf
+Process for proposal submission
+Submission and format of proposals
+Proposals must be submitted electronically through Unitaid’s Unify platform. Follow the link below to create an account or sign in, select this Call for Proposals, and start your application. You can save your draft proposal and return to it at your convenience. Complete all required sections of the online proposal form, upload the required annexes using the templates provided, carefully review your application, and select Submit before the application deadline. Your proposal will show in Unify as submitted and you will receive an automated email of confirmation of submission. Applications left in draft form are not considered submitted.
+For questions about the Call for Proposals or application requirements, contact
+[email protected]
+. For technical assistance with registration, access or use of Unify, contact
+[email protected]
+.
+Please note the following detailed step by step proposal submission process below:
+Create your Unify account
+. Follow the link ("Apply Now") at the bottom of the Call for Proposal. You will be brought to a page where you can login. If you do not already have an account, click "Create a new account". Complete the requested registration information and follow the instructions provided to activate/access your account.
+Open the Call for Proposals
+. Once signed in to Unify, go to the "Call for Proposals" tab, access the relevant Call for Proposals and start a new proposal.
+Complete the online proposal form
+. Enter the information requested in each section of the proposal form. Please save often. You may work on your proposal and return to your saved draft before making the final submission. The Unify design specifically allows proposal information to be entered online and supporting documents to be uploaded as annexes.
+Upload the required annexes
+. Complete the annexes using the templates provided with the Call for Proposals and upload them to the relevant sections of your application. Please ensure that you upload the final version of each required document.
+Review your application carefully
+. Before submitting, check that all required sections have been completed and that the correct annexes have been uploaded. The system will not allow you to finalize the submission unless all of the above is completed. Click the "Mark complete" checkbox for each section after you have completed it.
+Submit the proposal to Unitaid
+. When your application is complete, use the Submit function to formally submit it to Unitaid. Your proposal will show in Unify as submitted and you will receive an automated email of confirmation of submission.
+A full proposal
+must
+include the completed proposal form in Unify
+plus
+the following annexes:
+• Annex 1: GANTT chart and additional project information (form provided below in "Annexes");
+• Annex 2: Declaration regarding tobacco and arms entities (form provided below in "Annexes");
+• Annex 3: Anti-Terrorism Declaration (form provided below in "Annexes");
+• Annex 4: Declaration of relevant interests (form provided below in "Annexes");
+• Annex 5: Applicable ethics, anti-discrimination, safeguarding and environmental policies (form provided below in "Annexes");
+• Annex 6: Organizational details (information you usually include on your organization’s webpage under “about” section) and CVs of key team members (no template provided below);
+• Annex 7: Evidence of country engagement and support from relevant authorities, including health and, where applicable, justice, migration, labor or occupational-health authorities (no template provided below);
+• Annex 8: Audited financial statements for the past three years (no template provided below).
+Important Dates
+Webinar
+09 December 2026
+Unitaid will host a webinar to present the scope and content of the Call for Proposals and answer any process-related questions on
+Wednesday 9 December at 15:00 CET
+. To register for the webinar please complete the online form
+here
+. Please note that only registered participants will receive the call-in details. During registration you will have the option to send questions which Unitaid will aim to address during the webinar. If you are unable to participate in the webinar, a recording of the session will be made available on this page shortly after the webinar takes place. Participation in the webinar is optional, and you can respond to the call for proposals by sending your application at any point before the deadline indicated below.
+Closing date
+01 March 2027
+The call will close at
+noon (12:00) on Monday, 1 March 2027
+. The system will not accept the proposals beyond this deadline.
+Submission and format of proposals
+Annex 1: GANTT chart and additional project information
+Download
+Annex 2: Declaration regarding tobacco and arms entities
+Download
+Annex 3: Anti-Terrorism Declaration
+Download
+Annex 4: Declaration of relevant interests
+Download
+Annex 5: Applicable ethics, anti-discrimination, safeguarding and environmental policies
+Download
+Additional guidance can be found in the following documents
+The specific guidance provided in the sections above takes precedence over any general information. If you have any questions about the application processes throughout any stage of the application review process, please send your queries to the Grant Application Manager:
+[email protected]
+Further guidance in the Unitaid proposal process document
+learn more
+Guidance on Impact Assessment
+learn more
+Financial Guidelines for Unitaid Grantees
+learn more
+Unitaid Results Framework
+learn more
+Unitaid Scalability Framework
+learn more
+Supplementary guidance documents
+Guideline 1: TB and HCV: Equitable Care in Vulnerable Settings
+learn more
+Apply for proposal
+Apply now

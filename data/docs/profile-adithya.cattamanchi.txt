@@ -1,0 +1,5610 @@
+Source: https://profiles.ucsf.edu/adithya.cattamanchi
+Saved: 2026-12-29
+
+University of California, San Francisco
+About UCSF
+Search UCSF
+UCSF Medical Center
+Return to Top
+Adithya Cattamanchi, MD
+Title(s)
+Professor, Medicine
+School
+School of Medicine
+Address
+1001 Potrero Avenue, #0
+San Francisco CA 94110
+ORCID
+0000-0002-6553-2601
+vCard
+Download vCard
+Overview
+overview
+The major focus of my research program is to improve the diagnosis and treatment of patients with tuberculosis (TB). Each year, nearly 2 million of the 8 million estimated patients with TB worldwide are “missed”. The failure to diagnose TB rapidly and initiate treatment contributes to worse outcomes for patients and ongoing transmission of the disease in the community. To address this challenge, I have developed an innovative research program that spans the translational research spectrum. First, my group collaborates actively with basic scientists and engineers to identify novel biomarkers for TB screening and diagnosis and to develop point-of-care platforms for biomarker detection. Second, we conduct primary studies at field sites in Uganda and the Philippines and systematic reviews to support guideline development for TB diagnostics. We focus not only on diagnostic accuracy but also on evaluating the impact of new diagnostics on clinical decisions and patient outcomes. Third, we measure the quality of care delivered to patients with TB and use implementation science-based approaches to develop and test strategies to improve care delivery. Our expertise in this area has led to collaborations to study and improve care delivery for other lung health conditions (e.g., asthma, COPD) in domestic and international settings.
+Biography
+education and training
+University of California, San Francisco
+M.A.S. in Clinical Research
+2010
+Graduate Division (Advance Training in Clinical Research)
+University of California, San Francisco
+Residency
+School of Medicine
+University of California, San Francisco
+M.D.
+2003
+Medicine
+University of California, San Francisco, CA
+2022
+Diversity, Equity, and Inclusion Champion Training
+Research
+keywords
+Implementation Science
+,
+limited English proficiency
+,
+Socioeconomically marginalized groups
+,
+International (public health)
+,
+International (medical)
+,
+Policy-making institute or agency
+,
+Education
+,
+Audit and feedback
+,
+Practice guidelines
+,
+mHealth
+,
+tuberculosis
+,
+hiv/aids
+,
+Interdisciplinary research collaboration
+,
+Works-in-progress seminars
+,
+Implementation & dissemination science listservs
+Featured Publications
+research activities and funding
+Rapid Research for Diagnostics Development in TB Network: Episode 2 (R2D2 TB Network II)
+NIH
+R01AI190419
+Sep 11, 2025 - Aug 31, 2030
+Role: Co-Principal Investigator
+Diagnosis of tuberculosis and monitoring of treatment via RNA liquid biopsy
+NIH
+R01AI192977
+Aug 1, 2025 - Jul 31, 2030
+Role: Co-Principal Investigator
+Partnerships for Research in Implementation Science for Equity in Heart and Lung diseases training program (PRISE-HL T32)
+NIH
+T32HL166114
+Jul 1, 2023 - Jun 30, 2028
+Role: Co-Principal Investigator
+PROgression of Tuberculosis infECTion in young children living with and without HIV: the PROTECT study
+NIH
+R01AI175312
+Apr 1, 2023 - Mar 31, 2028
+Role: Principal Investigator
+Rapid Research for Diagnostics Development in TB Network (R2D2 TB Network)
+NIH
+U01AI152087
+Aug 21, 2020 - May 31, 2025
+Role: Principal Investigator
+Childhood ?Omics? and Mycobacterium tuberculosis-derived BiOsignatures (COMBO) for TB diagnosis in high HIV prevalence settings
+NIH
+R01AI152161
+Apr 22, 2020 - Aug 31, 2025
+Role: Principal Investigator
+Options for Delivery of Short-Course Tuberculosis Preventive Therapy: The 3HP Options Trial
+NIH
+R01HL144406
+Aug 1, 2018 - Jul 31, 2030
+Role: Principal Investigator
+Evaluation of a novel breath sensor for rapid, low-cost diagnosis of tuberculosis in children
+NIH
+R01HL139717
+Apr 1, 2018 - Mar 31, 2022
+Role: Principal Investigator
+UCSF Career Development Program in Implementation Research in Heart and Lung Diseases
+NIH
+K12HL138046
+Sep 1, 2017 - Jun 30, 2022
+Role: Co-Principal Investigator
+Improving the molecular diagnosis of drug resistant tuberculosis
+NIH
+R01AI121144
+Mar 1, 2016 - Feb 28, 2021
+Role: Co-Principal Investigator
+SIngle-saMPLE tuberculosis evaluation to facilitate linkage to care: The SIMPLE TB trial
+NIH
+R01HL130192
+Jan 15, 2016 - Dec 31, 2021
+Role: Principal Investigator
+TB Guidline Observation and Adherence in Low Income Countries (TB GOAL)
+NIH
+R21AI096158
+Jul 1, 2011 - Jun 30, 2014
+Role: Principal Investigator
+Immunodiagnosis of Active Tuberculosis in HIV-infected Patients
+NIH
+K23HL094141
+Apr 9, 2009 - Mar 31, 2015
+Role: Principal Investigator
+Clinical Trials
+Featured Content
+webpage
+Posts on X @acattamanchi
+UCSF TB
+media links
+Tracking and Treating Tuberculosis in Developing Countries
+(10/02/2012)
+Global Health Equity
+Bibliographic
+publications
+Publications listed below are automatically derived from MEDLINE/PubMed and other sources, which might result in incorrect or missing publications. 
+		Researchers can
+login
+to make corrections and additions, or
+contact us for help
+.  
+        to make corrections and additions.
+Newest
+|
+Oldest
+|
+Most Cited
+|
+Most Discussed
+|
+Timeline
+|
+Field Summary
+|
+Plain Text
+Altmetrics Details
+PMC Citations
+indicate the number of times the publication was cited by articles in PubMed Central, and the
+Altmetric
+score represents citations in news articles and social media.
+        (Note that publications are often cited in additional ways that are not shown here.)
+Fields
+are based on how the National Library of Medicine (NLM) classifies the publication's journal and might not represent the specific topic of the publication.
+Translation
+tags are based on the publication type and the MeSH terms NLM assigns to the publication.
+        Some publications (especially newer ones and publications not in PubMed) might not yet be assigned Field or Translation tags.)
+        Click a Field or Translation tag to filter the publications.
+Baseline tuberculosis bacterial burden as a predictor of patient cough frequency during the first two weeks of anti-tuberculosis therapy. PLOS Glob Public Health. 2026; 6(12):e0007688.
+Zimmer AJ, Rabereahona M,
+Jaganath D
+, Rakotoarivelo R, Devasahayam CJ, Nguyen N, Trinh T, Theron G, Worodria W, Yu C,
+Nahid P
+, Denkinger CM, Benedetti A, Pai M,
+Cattamanchi A
+, Grandjean Lapierre S,
+Huddart S
+.  PMID: 43138360; PMCID:
+PMC13838176
+.
+View in:
+PubMed
+Mentions:
+Informing people-centred target product profiles for TB diagnostics: a multicountry qualitative study. BMJ Glob Health. 2026 Dec 02; 11(12).
+Castro MDM, Le H, Manoj Kumar K, Mamani-Mategula E, Nakaweesa A, Dalay V,
+Shah K
+, Venter R, Christopher DJ, Yu C, Theron G, Worodria W,
+Nahid P
+,
+Cattamanchi A
+, Denkinger CM,
+Kerkhoff AD
+, West N, Phan H.  PMID: 43139423.
+View in:
+PubMed
+Mentions:
+Rapid diagnosis of pulmonary tuberculosis on induced sputum in children in a high burden setting for HIV and malnutrition. PLOS Glob Public Health. 2026; 6(10):e0007271.
+Luiz J, Workman LJ, Baard CB, Hlombe Y, Prins M, Makubalo N,
+Jaganath D
+,
+Cattamanchi A
+, Nicol MP, Zar HJ.  PMID: 42821542; PMCID:
+PMC13630226
+.
+View in:
+PubMed
+Mentions:
+Bridging Programmatic Gap in Post-TB Treatment Prevention: Applying the COM-B Model and Behavior Change Wheel to Improve the Uptake of TB Preventive Therapy. Open Forum Infect Dis. 2026 Oct; 13(10):ofag601.
+Izudi J, Sekaggya-Wiltshire C,
+Kerkhoff AD
+,
+Cattamanchi A
+.  PMID: 42819914; PMCID:
+PMC13625191
+.
+View in:
+PubMed
+Mentions:
+Evaluating metagenomic sequencing as a stool-based diagnostic in children with presumptive TB in Uganda. Clin Infect Dis. 2026 Sep 18.
+Agudelo C, Nsereko M, Ainebyona A, Andama A, Castro R, Leung SRM, Nakafeero J, Nannyonga G,
+Nolan K
+, Teran L, Wambi P, Young MG,
+Kato-Maeda M
+,
+Cattamanchi A
+,
+Jaganath D
+, Wobudeya E, Wolf AR.  PMID: 42758039.
+View in:
+PubMed
+Mentions:
+Predicted choice and acceptability of regimens for tuberculosis preventive treatment among people living with HIV in Uganda - A discrete choice experiment. PLOS Glob Public Health. 2026; 6(9):e0005630.
+Aschmann HE, Musinguzi A,
+Kadota JL
+, Namale C, Kakeeto J, Nakimuli J, Akello L, Welishe F, Nakitende A,
+Berger C
+, Dowdy DW,
+Cattamanchi A
+, Semitala FC,
+Kerkhoff AD
+.  PMID: 42721162; PMCID:
+PMC13561322
+.
+View in:
+PubMed
+Mentions:
+Evaluating the Cepheid Xpert TB/LTBI Research-Use-Only Assay for Detection of Active and Latent Mycobacterium tuberculosis Infection. Clin Infect Dis. 2026 09 02; 83(2):e379-e385.
+Sweetser B, Nguyen H, Dang H, Katumba D,
+Mochizuki T
+, Wang Q, Wilson M, Phan H,
+Phillips P
+, Yerlikaya S,
+Nahid P
+, Denkinger CM,
+Cattamanchi A
+, Worodria W, R2D2 TB Network.  PMID: 41562455; PMCID:
+PMC13537147
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Com
+Communicable Diseases
+Predicted Preferences for Tuberculosis Point-of-Care Tests Among Tuberculosis-Affected Individuals in 5 High Burden Countries. Clin Infect Dis. 2026 09 02; 83(2):e395-e398.
+Nalugwa T,
+Shah KM
+, Marcelo D, Nakawunde R, Trinh T, Emmanuel J, Nakaweesa A, Schraufnagel A, Andama A, Christopher DJ, Van Luong D, Theron G, Worodria W, Del Mar Castro M,
+Nahid P
+, Denkinger CM,
+Cattamanchi A
+, Yu C, Kendall E, Katamba A,
+Kerkhoff AD
+.  PMID: 41539934; PMCID:
+PMC13537115
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Com
+Communicable Diseases
+Overall sensitivity of tongue swab Xpert MTB/RIF Ultra testing for TB. Int J Tuberc Lung Dis. 2026 Aug 28; 30(9):423-424.
+de Vos M, Ajide B, Moe CA, Barrameda J, Chirwa M, Rockman L, de Haas P,
+Kato-Maeda M
+, Tasca B, Bimba J, Yu C, Denkinger CM, Kremer K,
+Nahid P
+,
+Cattamanchi A
+, Theron G, Muyoyeta M.  PMID: 42665895.
+View in:
+PubMed
+Mentions:
+Barriers and facilitators to viral load suppression among adolescents and young people living with HIV receiving intensive adherence counselling in east central Uganda: A COM-B model-informed qualitative study. PLOS Glob Public Health. 2026; 6(8):e0007131.
+Ejalu DL, Joan N, Okello PS, Bakeera-Kitaka S, Katamba A, Kalyango J,
+Cattamanchi A
+, Semitata FC, Kamya MR, Katahoire AR.  PMID: 42623400; PMCID:
+PMC13492741
+.
+View in:
+PubMed
+Mentions:
+Tuberculosis Detection with MiniDock MTB. Reply. N Engl J Med. 2026 Aug 13; 395(7):727-728.
+Yerlikaya S, Andama A,
+Cattamanchi A
+.  PMID: 42585660.
+View in:
+PubMed
+Mentions:
+Retention in intensive adherence counselling as a pathway to viral suppression among virally non-suppressed adolescents and young people living with HIV in east-central Uganda: a sequential explanatory mixed-methods study. Res Sq. 2026 Jul 25.
+Ejalu DL, Okello PS, Nangendo J, Katamba A, Katahoire AR, Bakeera-Kitaka S, Kalyango J,
+Cattamanchi A
+, Semitata FC, Kamya MR.  PMID: 42539117; PMCID:
+PMC13419628
+.
+View in:
+PubMed
+Mentions:
+"That is why I trust": a qualitative study on acceptability and feasibility of novel tongue swab diagnostics to assess people presenting with tuberculosis symptoms in Viet Nam and Zambia. BMC Health Serv Res. 2026 Jun 19; 26(1).
+Sales A, Le H, Muzazu S, Kunda-Ng'andu E, Castro MDM,
+Kerkhoff AD
+, Phan H, Denkinger CM,
+Cattamanchi A
+,
+West N
+, Muyoyeta M.  PMID: 42321775; PMCID:
+PMC13536577
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Hea
+Health Services Research
+Multilevel factors associated with virological suppression among adolescents and young people with prior non-suppression receiving intensive adherence counselling in East-Central Uganda. AIDS Res Ther. 2026 Jun 13; 23(1).
+Ejalu DL, Namutundu J, Puleh SS, Joy A, Nankinga Z, Akech SI, Nangendo J, Bakeera-Kitaka S, Katamba A, Katahoire AR, Kalyango J,
+Cattamanchi A
+, Semitala FC, Kamya MR.  PMID: 42288798; PMCID:
+PMC13520402
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Effect of prior TB preventive therapy on all-cause mortality during TB treatment among people with HIV/TB in rural eastern Uganda: an observational causal analysis. BMC Infect Dis. 2026 Jun 08; 26(1).
+Izudi J, Bajunirwe F, Ssentongo SM, Appeli S,
+Cattamanchi A
+.  PMID: 42260436; PMCID:
+PMC13474493
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Com
+Communicable Diseases
+Multicountry assessment of tongue swabs for tuberculosis using a common protocol for Xpert MTB/RIF Ultra testing: a prospective diagnostic accuracy study. Lancet Microbe. 2026 06; 7(6):101330.
+de Vos M, Le H, Marcelo D, Ajide B, Alí-Francia KG, Borkman AL, Desravines R, Chang HT, Dowling W, Kamulegeya L, Marconi S, Moe CA, Rockman L, Shuma B, Christopher DJ, Hapeela N, Muyoyeta M, Nakiyingi L, Theron G, Ugarte-Gil C, Hung NV, Luong DV, Yu C, Alland D, Denkinger CM, Ellner J, Dorman SE, Kremer K, Manabe YC,
+Nahid P
+, Ruhwald M, Shah M, Penn-Nicholson A,
+Cattamanchi A
+, Bimba JS, FEND-TB, R2D2 TB Network, and SMART4TB/ADAPT Consortia.  PMID: 42134368; PMCID:
+PMC13673448
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Bac
+Bacteriology
+Mic
+Microbiology
+Par
+Parasitology
+Vir
+Virology
+Translation:
+Humans
+Cells
+Sputum scarcity and associated factors in people undergoing tuberculosis testing in South Africa, Uganda, India, and the Philippines: an analysis of cross-sectional observational data. EClinicalMedicine. 2026 May; 95:103977.
+Nwamba WV, Okunola AO, Crowder R, Christopher DJ, Worodria W, Yu C, Palmer Z, Ndlangalavu G, Naidoo D, Mitchell EMH, Marx FM,
+Cattamanchi A
+, Theron G.  PMID: 42180402; PMCID:
+PMC13195755
+.
+View in:
+PubMed
+Mentions:
+Near point-of-care molecular tests for tuberculosis: what will it take to realize their potential? EClinicalMedicine. 2026 May; 95:103972.
+Denkinger CM, Yerlikaya S,
+Cattamanchi A
+, Pai M.  PMID: 42163970; PMCID:
+PMC13186005
+.
+View in:
+PubMed
+Mentions:
+A multi-country head-to-head accuracy comparison of automated chest X-ray algorithms for tuberculosis. Ann Am Thorac Soc. 2026 May 01; 23(5):728-736.
+Worodria W, Castro R, Kik SV, Dalay V, Derendinger B, Festo C, Nguyen TQ, Raberahona M, Sudarsan S, Andama A, Thangakunam B, Lyimo I, Nguyen VN, Rakotoarivelo R, Theron G, Yu C, Denkinger CM, Lapierre SG,
+Cattamanchi A
+, Christopher DJ,
+Jaganath D
+, R2D2 TB Network.  PMID: 41973983; PMCID:
+PMC13152663
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Diagnostic Yield of Tongue Swab- Compared to Sputum-Based Molecular Testing for Tuberculosis in Four High-Burden Countries. Clin Infect Dis. 2026 04 30; 82(4):e816-e823.
+Moe CA, Luswata RK, Barrameda AJ, Le H, Muzazu S, Crowder R, Andama AO, Denkinger CM, Muyoyeta M, Phan H,
+Cattamanchi A
+, Yu C.  PMID: 41804811; PMCID:
+PMC13131914
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Pulmonary Tuberculosis Detection with MiniDock MTB Using Swab Samples. N Engl J Med. 2026 Apr 30; 394(17):1710-1722.
+Yerlikaya S, Chirwa M, Ajide B, Castro MDM, Ha H,
+Kato-Maeda M
+, Kisakye E, Marcelo D,
+Mochizuki T
+, Rockman L, Steadman A, Thangakunam B, Bimba JS, Christopher DJ, Muyoyeta M, Phan H, Theron G, Yu C, Kremer K,
+Phillips PPJ
+,
+Nahid P
+, Denkinger CM,
+Cattamanchi A
+, Andama A, R2D2 TB Network and SMART4TB Consortia.  PMID: 42054680; PMCID:
+PMC13132025
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Cells
+CT
+Clinical Trials
+Rapid Review of Community Pharmacies and Potential for Expanded Access for the Treatment of HIV Infection and/or Tuberculosis in Sub-Saharan Africa. Am J Trop Med Hyg. 2026 Jun 03; 114(6):1027-1031.
+Izudi J, Ng'oda M, Sekaggya-Wiltshire C,
+Sammann A
+, Kiwanuka N, King R,
+Cattamanchi A
+.  PMID: 41956085; PMCID:
+PMC13235599
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Tro
+Tropical Medicine
+Translation:
+Humans
+Impact of sputum quality on Xpert MTB/RIF Ultra test results for tuberculosis: A multi-country study. medRxiv. 2026 Apr 03.
+Moe CA, Barua S, Vijayan S, Andama AO, Bimba J, Christopher DJ, Dinh VL, Phan H, Theron G, Worodria W, Yu C, Kremer K,
+Nahid P
+, Yerlikaya S, Denkinger CM,
+Cattamanchi A
+, Muyoyeta M.  PMID: 41959809; PMCID:
+PMC13060491
+.
+View in:
+PubMed
+Mentions:
+Stool Processing Methods for Xpert Ultra Testing in Childhood Tuberculosis: A Prospective, Multicountry Accuracy Study. Clin Infect Dis. 2026 03 17; 82(3):526-534.
+Jaganath D
+, Nabeta P, Nicol MP, Castro R, Wambi P, Zar HJ, Workman L, Lodha R, Singh UB, Bavdekar A, Sanghavi S, Trollip A, Mace A, Bonnet M, Lounnas M, de Haas P, Tiemersma E, Alland D, Banada P,
+Cattamanchi A
+, Ruhwald M, Wobudeya E, Denkinger CM, Stool H2H Study Team.  PMID: 40460214; PMCID:
+PMC13017658
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Person-centered strategies for integrating TB treatment into community pharmacies for people with TB/HIV in Uganda: A human-centered design methodology study protocol. PLoS One. 2026; 21(3):e0344913.
+Izudi J,
+Cattamanchi A
+, Sekaggya-Wiltshire C, King R, Kiwanuka N,
+Sammann A
+.  PMID: 41818207; PMCID:
+PMC12981485
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Viral Load Suppression After Intensive Adherence Counselling Among Previously Non-Suppressed Adolescents and Young People with HIV in East-Central Uganda. HIV AIDS (Auckl). 2026; 18:588885.
+Ejalu DL, Okello PS, Puleh SS, Nangendo J, Izudi J, Bakeera-Kitaka S, Katamba A, Katahoire AR, Kalyango JN,
+Cattamanchi A
+, Semitala FC, Kamya MR.  PMID: 41804316; PMCID:
+PMC12967417
+.
+View in:
+PubMed
+Mentions:
+Preferences for tongue swab versus sputum collection for TB testing: a multi-country survey. Int J Tuberc Lung Dis. 2026 Feb 27; 30(3):134-136.
+Kumar KM, Borkman A, Kim A, Crowder R, Ajide B, Alí-Francia K, Chirwa M, Kamulegeya L, Le H, Trung VN, Venter R, Bimba J, Christopher DJ, Dalay V, Van Hung N, Muyoyeta M, Nakiyingi L, Theron G, Yu C, Zamudio-Fuertes C, Atim J,
+Kerkhoff AD
+, Del Mar Castro M,
+Nahid P
+, Denkinger CM,
+Cattamanchi A
+, Dorman SE, West N.  PMID: 41761390; PMCID:
+PMC13245111
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Pul
+Pulmonary Medicine
+Diagnostic Accuracy of Tuberculosis Screening Tests in a Prospective Multinational Cohort: Chest Radiography With Computer-Aided Detection, Xpert Tuberculosis Host Response, and C-Reactive Protein. Clin Infect Dis. 2026 02 25; 82(2):e239-e247.
+Crowder R, Thangakunam B, Andama A, Christopher DJ, Dalay V, Nwamba W, Kik SV, Van Nguyen D, Viet Nhung N,
+Phillips PPJ
+, Ruhwald M, Theron G, Worodria W, Yu C,
+Nahid P
+,
+Cattamanchi A
+, Gupta-Wright A, Denkinger CM, R2D2 TB Network.  PMID: 39509711; PMCID:
+PMC13016676
+.
+View in:
+PubMed
+Mentions:
+8
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+PH
+Public Health
+Multicohort assessment of plasma metabolic signatures of tuberculosis disease in children: a retrospective cross-sectional study. Sci Rep. 2026 Jan 23; 16(1):3283.
+Nellis MM, Luiz J,
+Jaganath D
+, Mousavian Z, Nkereuwem E, Wambi P, Calderon R, Paradkar M, Castro R, Nerurkar R, Franke MF, Kinikar A, Wobudeya E, Zar HJ, Jones DP,
+Segal M
+, Sigal G,
+Swaney DL
+,
+Cattamanchi A
+,
+Ernst JD
+, Ziegler TR, Kampmann B, Collins JM, COMBO Study.  PMID: 41577684; PMCID:
+PMC12835163
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Sci
+Science
+Translation:
+Humans
+The Three-Gene Xpert Host Response Signature for Pediatric Tuberculosis Screening: A Prospective Diagnostic Accuracy Study. Clin Infect Dis. 2025 12 24; 81(5):e424-e431.
+Poore H, Wambi P, Nkereuwem E, Nakafeero J, Gomez MP, Nsereko M, Sweetser B, Andama A, Wobudeya E,
+Ernst JD
+,
+Cattamanchi A
+,
+Jaganath D
+, Kampmann B, COMBO Study.  PMID: 40835229; PMCID:
+PMC12728297
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+PH
+Public Health
+Barriers and facilitators to integrating tuberculosis treatment into community pharmacies for people with TB/HIV in Kampala, Uganda: A qualitative study. PLOS Glob Public Health. 2025; 5(11):e0004951.
+Izudi J,
+Cattamanchi A
+, Sekaggya-Wiltshire C, Kiwanuka N,
+Sammann A
+,
+King R
+.  PMID: 41270094; PMCID:
+PMC12637944
+.
+View in:
+PubMed
+Mentions:
+A mixed methods evaluation of 99DOTS digital adherence technology uptake among adolescents treated for pulmonary tuberculosis in Uganda. SSM Health Syst. 2025 Dec; 5.
+Wambi P, West SN, Nabugoomu J, Kityamuwesi A, Crowder R, Kunihira L, Wobudeya E,
+Cattamanchi A
+,
+Jaganath D
+, Katamba A.  PMID: 41573532; PMCID:
+PMC12823135
+.
+View in:
+PubMed
+Mentions:
+Missed Opportunities in Engaging Community Pharmacies for Integrated Tuberculosis Care in Sub-Saharan Africa: A Call to Action. Am J Trop Med Hyg. 2026 01 07; 114(1):3-5.
+Izudi J, Sekaggya-Wiltshire C,
+Cattamanchi A
+.  PMID: 41197147; PMCID:
+PMC12781335
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Tro
+Tropical Medicine
+Translation:
+Humans
+Projecting the Impact and Costs of Near Point-of-Care Tuberculosis Screening Assays in Community-based Active Case Finding. Clin Infect Dis. 2025 11 06; 81(4):776-784.
+Andrews JR, Kendall EA,
+Cattamanchi A
+, Denkinger CM,
+Nahid P
+, Shrestha S, Marx FM, Dowdy D, Hermans S, Cobelens F.  PMID: 40674508; PMCID:
+PMC12596382
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+PH
+Public Health
+Diagnostic accuracy of swab-based molecular tests for tuberculosis using near-point-of-care platforms: a multi-country evaluation. EBioMedicine. 2025 Nov; 121:105991.
+Steadman A, Kumar KM, Asege L,
+Kato-Maeda M
+, Mukwatamundu J,
+Shah K
+, Trang T, Ball A, Khimani K, Kim Dung DT, Michael JS, Christopher DJ, Phan H, Yerlikaya S,
+Nahid P
+, Denkinger CM,
+Cattamanchi A
+, Andama A.  PMID: 41175672; PMCID:
+PMC12617638
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Gen
+Genetics
+Med
+Medicine (General)
+Translation:
+Humans
+Cells
+Effect of eosinophilia on duration of hospital stay in patients admitted with acute exacerbation of chronic obstructive pulmonary disease. Respir Med. 2025 Nov-Dec; 249:108467.
+Gupta N, Mohan S,
+Cattamanchi A
+, Prasad B, Isaac B, Christopher DJ, Goel K, Basu S, Vollmer W, Goel A, Kumar R.  PMID: 41176094.
+View in:
+PubMed
+Mentions:
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+Importance of confirmatory test characteristics in optimizing community-based screening for tuberculosis: an epidemiological modeling analysis. BMC Infect Dis. 2025 Oct 27; 25(1):1415.
+Brümmer LE, Ryckman TS, Shrestha S, Marx FM, Worodria W, Christopher DJ, Theron G,
+Cattamanchi A
+, Denkinger CM, Dowdy DW, Kendall EA.  PMID: 41146044; PMCID:
+PMC12560579
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+PH
+Public Health
+Preferences for tongue swab-based versus sputum-based testing in the context of TB care: a best-worst scaling exercise in Vietnam and Zambia. BMJ Glob Health. 2025 10 20; 10(10).
+Castro MDM, Le H, Muzazu S, Pham N, Trinh T, Nyirenda HC, Shabalu P,
+West N
+, Phan H,
+Cattamanchi A
+, Denkinger CM, Muyoyeta M,
+Kerkhoff AD
+.  PMID: 41120199; PMCID:
+PMC12542534
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Translation:
+Humans
+Whom tuberculosis tests detect and why it matters: implications for diagnostic algorithms. Lancet Microbe. 2025 12; 6(12):101237.
+Kendall EA, Denkinger CM,
+Cattamanchi A
+, Dowdy DW, Andrews JR.  PMID: 41115442; PMCID:
+PMC12829553
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Bac
+Bacteriology
+Mic
+Microbiology
+Par
+Parasitology
+Vir
+Virology
+Translation:
+Humans
+Cells
+A cost-effectiveness analysis of novel stool processing methods for diagnosis of tuberculosis in children under 5 years of age in Uganda. BMC Health Serv Res. 2025 Oct 13; 25(1):1353.
+Gaeddert M,
+Jaganath D
+, Nguyen HT, Civan A, Nabeta P, Trollip A, Castro R, Nakabuye M, Nsereko M, Aben E, Wambi P, Marcy O, Wobudeya E,
+Cattamanchi A
+, Andama A, De Allegri M, Denkinger CM.  PMID: 41083973; PMCID:
+PMC12519833
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Identifying Gaps in Tuberculosis Preventive Care for Non-U.S.-born Persons at Community Health Clinics in the United States. Open Forum Infect Dis. 2025 Oct; 12(10):ofaf589.
+Shete PB
+,
+Murrill MT
+, Tatum KM, Ahmed A, Aiona K, Aldous JL, Flood J, Haas MK, Narita M, Pettit AC, Séraphin MN,
+Cattamanchi A
+, Ayers TL.  PMID: 41103780; PMCID:
+PMC12527284
+.
+View in:
+PubMed
+Mentions:
+Lessons From Federally Qualified Health Centers in the US Territories on Managing Non-Communicable Diseases in the Setting of Disasters: A Qualitative Study Using the Exploration, Preparation, Implementation, Sustainment (EPIS) Framework. J Prim Care Community Health. 2025 Jan-Dec; 16:21501319251371090.
+Hassan S, Wiciak MT, Escobar K, Richards T, Villanueva H, Evans DP, Nunez-Smith M,
+Cattamanchi A
+.  PMID: 40970290; PMCID:
+PMC12449628
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Pri
+Primary Health Care
+Pub
+Public Health
+Translation:
+Humans
+Accelerating Cough-Based Algorithms for Pulmonary Tuberculosis Screening: Results From the CODA TB DREAM Challenge. Open Forum Infect Dis. 2025 Oct; 12(10):ofaf572.
+Jaganath D
+, Sieberts SK, Raberahona M,
+Huddart S
+, Omberg L, Rakotoarivelo R, Lyimo I, Lweno O, Christopher DJ, Nhung NV, Worodria W, Yu C, Chen JY, Chen SH, Chen TM, Huang CH, Huang KL, Mulier F, Rafter D, Shih ESC, Tsao Y, Wang HK, Wu CH, Bachman C, Burkot S, Dewan P, Kulhare S, Small PM, Yadav V, Grandjean Lapierre S, Theron G,
+Cattamanchi A
+, Cough Diagnostic Algorithm for Tuberculosis (CODA TB) DREAM Challenge Consortium .  PMID: 41064697; PMCID:
+PMC12502651
+.
+View in:
+PubMed
+Mentions:
+Appropriateness, barriers, and facilitators of multi-month dispensing of tuberculosis drugs in rural eastern Uganda: A qualitative study to inform a non-inferiority randomized trial. PLOS Glob Public Health. 2025; 5(9):e0004539.
+Izudi J, Bajunirwe F,
+Cattamanchi A
+,
+West N
+.  PMID: 40911557; PMCID:
+PMC12412997
+.
+View in:
+PubMed
+Mentions:
+Preferences for tuberculosis diagnostic test features among people tested for tuberculosis: a multicountry discrete choice experiment. . 2025 Sep 1; 100012.
+Shah SK, Nalugwa NT, Marcelo MD, Nakawunde NR, Trinh TT, Shankar SD, Nakaweesa NA, Schraufnagel SA, Andama AA, Christopher CD, Van Luong VD, Theron TG, Worodria WW, del Mar Castro dM,
+Nahid NP
+, Denkinger DC,
+Cattamanchi CA
+, Yu YC,
+Kerkhoff KA
+. .
+View in:
+Publisher Site
+Mentions:
+Use of a digital adherence technology to support TB treatment among adolescents. Int J Tuberc Lung Dis. 2025 Aug 29; 29(9):404-409.
+Schraufnagel AM, Crowder R, Wambi P, Nakasendwa S, Kityamuwesi A,
+Jaganath D
+, Musoke M, Nannozi J, Waswa J, Sanyu AN, Lamunu M, Twinamasiko A, Tinka LK, Oyuku D, Babirye D,
+Berger C
+, Thompson R, Turyahabwe S, Dowdy D, Katamba A,
+Cattamanchi A
+, Kiwanuka N.  PMID: 40883883.
+View in:
+PubMed
+Mentions:
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+AveloMask, a novel breath aerosol collection kit for airborne Mycobacterium tuberculosis: a proof-of-principle assessment. J Clin Microbiol. 2025 09 10; 63(9):e0054625.
+Risch P, Broger T, Booi Z, Tiseo K, Santhosh Kumar H, van Schalkwyk J, Heinrich T, Willi R, Botha SM, Sander P,
+Cattamanchi A
+, Hubold S, Denkinger CM, Theron G, Fialová C, Adlhart C, Venter R.  PMID: 40839691; PMCID:
+PMC12421833
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Cells
+PH
+Public Health
+Addressing Stigma, Mental Well-Being, and Alcohol Use among People with Tuberculosis in Sub-Saharan Africa: A Call for an Integrated Care Model. Am J Trop Med Hyg. 2025 Oct 01; 113(4):720-723.
+Izudi J, Bajunirwe F,
+Cattamanchi A
+,
+West N
+.  PMID: 40730178; PMCID:
+PMC12493261
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Tro
+Tropical Medicine
+Translation:
+Humans
+Multicohort assessment of plasma metabolic signatures of tuberculosis disease in children. Res Sq. 2025 Jul 29.
+Nellis MM, Luiz J,
+Jaganath D
+, Mousavian Z, Nkereuwem E, Wambi P, Calderon R, Paradkar M, Castro R, Nerurkar R, Franke MF, Kinikar A, Wobudeya E, Zar HJ, Segal M, Sigal G,
+Swaney DL
+,
+Cattamanchi A
+,
+Ernst JD
+, Ziegler TR, Kampmann B, Collins JM.  PMID: 40766222; PMCID:
+PMC12324607
+.
+View in:
+PubMed
+Mentions:
+Plasma proteomics for biomarker discovery in childhood tuberculosis. Nat Commun. 2025 Jul 19; 16(1):6657.
+Fossati A, Wambi P,
+Jaganath D
+, Calderon R, Castro R,
+Mohapatra A
+, McKetney J, Luiz J, Nerurkar R, Nkereuwem E, Franke MF, Mousavian Z, Collins JM, Sigal GB,
+Segal MR
+, Kampman B, Wobudeya E,
+Cattamanchi A
+,
+Ernst JD
+, Zar HJ,
+Swaney DL
+, COMBO Study Consortium.  PMID: 40683862; PMCID:
+PMC12276249
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Bio
+Biology
+Sci
+Science
+Translation:
+Humans
+Informing People-Centered Target Product Profiles for TB Diagnostics: A Multi-Country Qualitative Study. medRxiv. 2025 Jul 14.
+Castro MDM, Le H, Manoj Kumar K, Mamani-Mategula E, Nakaweesa A, Dalay V,
+Shah K
+, Venter R, Christopher DJ, Yu C, Theron G, Worodria W,
+Nahid P
+,
+Cattamanchi A
+, Denkinger CM, Kerkhoff AD, West N, Phan H.  PMID: 40791696; PMCID:
+PMC12338892
+.
+View in:
+PubMed
+Mentions:
+Tongue Swab Xpert MTB/RIF Ultra Testing for Tuberculosis Using a Revised Consensus Protocol: A multi-country diagnostic accuracy study. medRxiv. 2025 Jul 10.
+Ajide B, Moe CA, Barrameda J, Chirwa M, Rockman L, de Haas P, de Vos M,
+Kato-Maeda M
+, Tasca B, Bimba J, Yu C, Denkinger CM, Kremer K,
+Nahid P
+,
+Cattamanchi A
+, Theron G, Muyoyeta M, R2D2 TB Network.  PMID: 40672472; PMCID:
+PMC12265798
+.
+View in:
+PubMed
+Mentions:
+Preferences for Tongue Swab versus Sputum Collection for Tuberculosis Testing: A Multi-Country Survey. medRxiv. 2025 Jul 05.
+Manoj Kumar K, Borkman A, Kim A, Crowder R, Ajide B, Alí-Francia K, Chirwa M, Kamulegeya L, Le H, Trung VN, Venter R, Bimba J, Christopher DJ, Dalay V, Van Hung N, Muyoyeta M, Nakiyingi L, Van Nhung N, Theron G, Yu C, Zamudio-Fuertes C, Atim J, Kerkhoff AD, Castro Noriega MDM,
+Nahid P
+, Denkinger CM,
+Cattamanchi A
+, Dorman SE, West N.  PMID: 40630583; PMCID:
+PMC12236871
+.
+View in:
+PubMed
+Mentions:
+Scale-up of 99DOTS for TB treatment supervision: an interrupted time series analysis. Int J Tuberc Lung Dis. 2025 Jun 27; 29(7):306-311.
+Crowder R, Nakasendwa S, Kityamuwesi A, Musoke M, Nannozi J, Waswa J, Sanyu AN, Lamunu M, Twinamasiko A, Tinka LK, Oyuku D, Babirye D,
+Berger C
+, Thompson R, Turyahabwe S, Dowdy D, Katamba A,
+Cattamanchi A
+, Kiwanuka N.  PMID: 40579762.
+View in:
+PubMed
+Mentions:
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Identifying gaps in tuberculosis preventive care for non-U.S.-born persons at community health clinics in the United States. medRxiv. 2025 Jun 24.
+Shete PB
+,
+Murrill MT
+, Tatum KM, Ahmed A, Aiona K, Aldous JL, Flood J, Haas MK, Narita M, Pettit AC, Séraphin MN,
+Cattamanchi A
+, Ayers TL.  PMID: 40666372; PMCID:
+PMC12262796
+.
+View in:
+PubMed
+Mentions:
+Multi-month dispensing of tuberculosis medications in sub-Saharan Africa: A feasible, person-centered care model. J Clin Tuberc Other Mycobact Dis. 2025 Aug; 40:100541.
+Izudi J,
+Cattamanchi A
+, Bajunirwe F.  PMID: 40613038; PMCID:
+PMC12221744
+.
+View in:
+PubMed
+Mentions:
+1
+Molecular diagnostics improve the yield of diagnosis of community-acquired pneumonia and multidrug-resistant pathogens in hospitalised patients with HIV in a low-income setting. African Journal of Thoracic and Critical Care Medicine. 2025 Jun 4; e2415-e2415.
+Worodria WW, Andama AA, Sanyu SI, Orit OD, Kwizera KR, Sessolo SA, Byanyima BP, Zawedde ZJ, Kaswabuli KS, Mande ME, Mukashyaka MC, Semitala SF,
+Cattamanchi CA
+, Boulware BD, Huang HL. .
+View in:
+Publisher Site
+Mentions:
+Molecular diagnostics improve the yield of diagnosis of community-acquired pneumonia and multidrug-resistant pathogens in hospitalised patients with HIV in a low-income setting. African Journal of Thoracic and Critical Care Medicine. 2025 Jun 4; e2415-e2415.
+Worodria WW, Andama AA, Sanyu SI, Orit OD, Kwizera KR, Sessolo SA, Byanyima BP, Zawedde ZJ, Kaswabuli KS, Mande ME, Mukashyaka MC, Semitala SF,
+Cattamanchi CA
+, Boulware BD, Huang HL. .
+View in:
+Publisher Site
+Mentions:
+A Prospective Evaluation of a Three-Gene Host Response Signature to Classify Tuberculosis Severity in Children. J Pediatric Infect Dis Soc. 2025 May 13; 14(5).
+Sweetser B, Nkereuwem E, Nakafeero J, Gomez M, Wambi P, Nsereko M, Andama A,
+Ernst JD
+,
+Cattamanchi A
+, Kampmann B,
+Jaganath D
+, Wobudeya E.  PMID: 40319382; PMCID:
+PMC12117649
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Com
+Communicable Diseases
+Ped
+Pediatrics
+Translation:
+Humans
+Cells
+Importance of confirmatory test characteristics in optimizing community-based screening for tuberculosis: An epidemiological modeling analysis. medRxiv. 2025 May 11.
+Brümmer LE, Ryckman TS, Shrestha S, Marx FM, Worodria W, Christopher DJ, Theron G,
+Cattamanchi A
+, Denkinger CM, Dowdy DW, Kendall EA.  PMID: 40385422; PMCID:
+PMC12083569
+.
+View in:
+PubMed
+Mentions:
+Population-Based Screening for Chronic Obstructive Pulmonary Disease Using the St. George's Respiratory Questionnaire in Resource-Limited Settings. Am J Respir Crit Care Med. 2025 05; 211(5):779-788.
+Checkley W, Yang M, Robertson NM, Sharma AK, Chandyo RK, Shrestha L, Das SK, Kirenga B, Alupo P, Gianella G, Siddharthan T, Pollard SL, Quaderi S, Rykiel N, Flores-Flores O, Hurst JR, Wise RA, Global Excellence in COPD outcomes (GECo) Study Investigators.  PMID: 40068167; PMCID:
+PMC12091018
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+PH
+Public Health
+Causal inference methodologies to assess the effect of missed clinic visits on treatment success rate among people with tuberculosis in rural Uganda. BMC Med Res Methodol. 2025 04 17; 25(1):104.
+Izudi J,
+Cattamanchi A
+, Bajunirwe F.  PMID: 40247175; PMCID:
+PMC12004605
+.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+The Accuracy of the Uganda National Tuberculosis and Leprosy Program diagnostic algorithm and the World Health Organisation treatment decision algorithms for childhood tuberculosis: A retrospective analysis. PLOS Glob Public Health. 2025; 5(4):e0004026.
+Kitonsa PJ, Kikaire B, Wambi P, Nalutaaya A, Nakafeero J, Nanyonga G, Kiconco E, Atwiine D, Castro R, Oumo EA, Aanyu HT, Mudiope MN, Mupere E, Sekadde MP, Mohanty S,
+Cattamanchi A
+, Wobudeya E,
+Jaganath D
+.  PMID: 40193335; PMCID:
+PMC11975100
+.
+View in:
+PubMed
+Mentions:
+3
+Sex differences in systematic screening for tuberculosis among antiretroviral therapy naïve people with HIV in Kampala, Uganda. BMC Infect Dis. 2025 Apr 01; 25(1):452.
+Chaisson LH
+, Semitala FC, Mwebe S, Scully EP, Katende J, Asege L, Nakaye M, Andama AO,
+Cattamanchi A
+,
+Yoon C
+.  PMID: 40169948; PMCID:
+PMC11963461
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+PH
+Public Health
+Identifying mechanisms by which social determinants of health impact TB diagnostic evaluation uptake in Uganda: a qualitative study. Int J Equity Health. 2025 03 14; 24(1):73.
+Nalugwa T, Annerstedt KS, Nabwire S,
+West NS
+,
+Kadota JL
+, Atkins S,
+Cattamanchi A
+, Lönnroth K, Katamba A,
+Shete PB
+.  PMID: 40087654; PMCID:
+PMC11909805
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Hea
+Health Services
+Pub
+Public Health
+Translation:
+Humans
+Predicted choice and acceptability of regimens for tuberculosis preventive treatment among people living with HIV in Uganda - a discrete choice experiment. medRxiv. 2025 Mar 13.
+Aschmann HE, Musinguzi A,
+Kadota JL
+, Namale C, Kakeeto J, Nakimuli J, Akello L, Welishe F, Nakitende A, Berger C, Dowdy DW,
+Cattamanchi A
+, Semitala FC, Kerkhoff AD.  PMID: 40162275; PMCID:
+PMC11952610
+.
+View in:
+PubMed
+Mentions:
+C-Reactive Protein-based Screening of People with Tuberculosis Symptoms: A Diagnostic Accuracy Study. Am J Respir Crit Care Med. 2025 03; 211(3):499-506.
+Derendinger B,
+Mochizuki TK
+, Marcelo D, Shankar D, Mangeni W, Nguyen H, Yerikaya S, Worodria W, Yu C, Nguyen NV, Christopher DJ, Theron G,
+Phillips PPJ
+,
+Nahid P
+, Denkinger CM,
+Cattamanchi A
+,
+Yoon C
+.  PMID: 39642368; PMCID:
+PMC11936131
+.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+PH
+Public Health
+Stool processing methods for Xpert Ultra testing in childhood tuberculosis: A prospective, multi-country accuracy study. medRxiv. 2024 Dec 18.
+Jaganath D
+, Nabeta P, Nicol MP, Castro R, Wambi P, Zar HJ, Workman L, Lodha R, Singh UB, Bavdekar A, Sanghavi S, Trollip A, Mace A, Bonnet M, Lounnas M, de Haas P, Tiemersma E, Alland D, Banada P,
+Cattamanchi A
+, Ruhwald M, Wobudeya E, Denkinger CM.  PMID: 39763536; PMCID:
+PMC11702738
+.
+View in:
+PubMed
+Mentions:
+Preferences of people living with HIV for features of tuberculosis preventive treatment regimens in Uganda: a discrete choice experiment. J Int AIDS Soc. 2024 Dec; 27(12):e26390.
+Aschmann HE, Musinguzi A,
+Kadota JL
+, Namale C, Kakeeto J, Nakimuli J, Akello L, Welishe F, Nakitende A,
+Berger C
+, Dowdy DW,
+Cattamanchi A
+, Semitala FC,
+Kerkhoff AD
+.  PMID: 39587885; PMCID:
+PMC11589386
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Impact of a multicomponent strategy including decentralized molecular testing for tuberculosis on mortality: planned analysis of a cluster-randomized trial in Uganda. EClinicalMedicine. 2024 Dec; 78:102953.
+Katamba A,
+Mochizuki T
+, Nalugwa T, Nantale M, Oyuku D, Nabwire S, Babirye D, Musinguzi J, Nakawesa A, Nekesa I, Turyahabwe S, Joloba M, Dowdy DW, Moore DAJ, Davis JL,
+Shete P
+, Adams K, Reza T, Fielding K,
+Cattamanchi A
+.  PMID: 39659443; PMCID:
+PMC11629260
+.
+View in:
+PubMed
+Mentions:
+Adverse Events Reported During Weekly Isoniazid-Rifapentine (3HP) Tuberculosis Preventive Treatment Among People With Human Immunodeficiency Virus in Uganda. Open Forum Infect Dis. 2024 Nov; 11(11):ofae667.
+Kadota JL
+, Musinguzi A, Aschmann HE, Akello L, Welishe F, Nakimuli J,
+Berger CA
+, Kiwanuka N,
+Phillips PPJ
+, Katamba A, Dowdy DW,
+Cattamanchi A
+, Semitala FC.  PMID: 39582503; PMCID:
+PMC11584509
+.
+View in:
+PubMed
+Mentions:
+1
+Evaluating the implementation of weekly rifapentine-isoniazid (3HP) for tuberculosis prevention among people living with HIV in Uganda: A qualitative evaluation of the 3HP Options Trial. PLOS Glob Public Health. 2024; 4(10):e0003347.
+Musinguzi A, Kasidi JR,
+Kadota JL
+, Welishe F, Nakitende A, Akello L, Nakimuli J, Kunihira LT, Opira B, Baik Y, Patel D,
+Sammann A
+,
+Berger CA
+, Aschmann HE,
+Nahid P
+, Belknap R, Kamya MR,
+Handley MA
+,
+Phillips PPJ
+, Kiwanuka N, Katamba A, Dowdy DW,
+Cattamanchi A
+, Semitala FC, Katahoire AR.  PMID: 39446746; PMCID:
+PMC11500930
+.
+View in:
+PubMed
+Mentions:
+1
+A dataset of Solicited Cough Sound for Tuberculosis Triage Testing. Sci Data. 2024 10 18; 11(1):1149.
+Huddart S
+, Yadav V, Sieberts SK, Omberg L, Raberahona M, Rakotoarivelo R, Lyimo IN, Lweno O, Christopher DJ, Nhung NV, Theron G, Worodria W, Yu CY, Bachman CM, Burkot S, Dewan P, Kulhare S, Small PM,
+Cattamanchi A
+,
+Jaganath D
+, Grandjean Lapierre S.  PMID: 39424635; PMCID:
+PMC11489852
+.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Sci
+Science
+Translation:
+Humans
+Innovative COVID-19 Point-of-Care Diagnostics Suitable for Tuberculosis Diagnosis: A Scoping Review. J Clin Med. 2024 Oct 02; 13(19).
+Holtgrewe LML, Jain S, Dekova R, Broger T, Isaacs C, Theron G,
+Nahid P
+,
+Cattamanchi A
+, Denkinger CM, Yerlikaya S.  PMID: 39407954; PMCID:
+PMC11477317
+.
+View in:
+PubMed
+Mentions:
+2
+Impact of heteroresistance on treatment outcomes of people with drug-resistant TB. IJTLD Open. 2024 Oct; 1(10):466-472.
+Crowder R,
+Kato-Maeda M
+, Schwem B, Dela Tonga A, Geocaniga-Gaviola DM, Lopez E, Valdez CL, Lim AR, Hunat N, Sedusta AG, Sacopon CA, Atienza GAM, Bulag E, Lim D, Bascuña J, Shah K, Basillio RP,
+Berger CA
+, Lopez MCDP, Sen S, Allender C, Folkerts M, Karaoz U, Brodie E, Mitarai S, Garfin AMC, Ama MC, Engelthaler DM,
+Cattamanchi A
+, Destura R.  PMID: 39398438; PMCID:
+PMC11467852
+.
+View in:
+PubMed
+Mentions:
+2
+Protocol for the effectiveness of multimonth refill of antituberculosis drugs (MORAD) on treatment success among people with drug-susceptible tuberculosis in rural eastern Uganda: a non-inferiority randomised trial. BMJ Public Health. 2024 Dec; 2(2):e001136.
+Izudi J, Bajunirwe F,
+Cattamanchi A
+.  PMID: 40018619; PMCID:
+PMC11816414
+.
+View in:
+PubMed
+Mentions:
+1
+Evaluating the implementation of weekly rifapentine-isoniazid (3HP) for tuberculosis prevention among people living with HIV in Uganda: A qualitative evaluation of the 3HP Options Trial. medRxiv. 2024 Aug 22.
+Musinguzi A, Kasidi JR, Kadota JL, Welishe F, Nakitende A, Akello L, Nakimuli J, Kunihira LT, Opira B, Baik Y, Patel D,
+Sammann A
+,
+Berger CA
+, Aschmann HE,
+Nahid P
+, Belknap R, Kamya MR,
+Handley MA
+, Phillips PP, Kiwanuka N, Katamba A, Dowdy DW,
+Cattamanchi A
+, Semitala FC, Katahoire AR.  PMID: 39314926; PMCID:
+PMC11419250
+.
+View in:
+PubMed
+Mentions:
+Adverse events reported during weekly isoniazid-rifapentine (3HP) tuberculosis preventive treatment among people living with HIV in Uganda. medRxiv. 2024 Aug 09.
+Kadota JL, Musinguzi A, Aschmann HE, Akello L, Welishe F, Nakimuli J,
+Berger CA
+, Kiwanuka N, Phillips PP, Katamba A, Dowdy DW,
+Cattamanchi A
+, Semitala FC.  PMID: 39148841; PMCID:
+PMC11326332
+.
+View in:
+PubMed
+Mentions:
+Diagnostic yield as an important metric for the evaluation of novel tuberculosis tests: rationale and guidance for future research. Lancet Glob Health. 2024 07; 12(7):e1184-e1191.
+Broger T, Marx FM, Theron G, Marais BJ, Nicol MP,
+Kerkhoff AD
+, Nathavitharana R, Huerga H, Gupta-Wright A, Kohli M, Nichols BE, Muyoyeta M, Meintjes G, Ruhwald M, Peeling RW, Pai NP, Pollock NR, Pai M,
+Cattamanchi A
+, Dowdy DW, Dewan P, Denkinger CM.  PMID: 38876764.
+View in:
+PubMed
+Mentions:
+21
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Head-to-head comparison of diagnostic accuracy of TB screening tests: Chest-X-ray, Xpert TB host response, and C-reactive protein. medRxiv. 2024 Jun 21.
+Crowder R, Thangakunam B, Andama A, Christopher DJ, Dalay V, Dube-Nwamba W, Kik SV, Nguyen DV, Nhung NV, Phillips PP, Ruhwald M, Theron G, Worodria W, Yu C,
+Nahid P
+,
+Cattamanchi A
+, Gupta-Wright A, Denkinger CM, R2D2 TB Network.  PMID: 38947093; PMCID:
+PMC11213098
+.
+View in:
+PubMed
+Mentions:
+An independent, multi-country head-to-head accuracy comparison of automated chest x-ray algorithms for the triage of pulmonary tuberculosis. medRxiv. 2024 Jun 19.
+Worodria W, Castro R, Kik SV, Dalay V, Derendinger B, Festo C, Nguyen TQ, Raberahona M, Sudarsan S, Andama A, Thangakunam B, Lyimo I, Nguyen VN, Rakotoarivelo R, Theron G, Yu C, Denkinger CM, Lapierre SG,
+Cattamanchi A
+, Christopher DJ,
+Jaganath D
+, R2D2 TB Network.  PMID: 38946949; PMCID:
+PMC11213091
+.
+View in:
+PubMed
+Mentions:
+Integration of Electrochemical Sensing and Machine Learning to Detect Tuberculosis via Methyl Nicotinate in Patient Breath. medRxiv. 2024 Jun 14.
+Jeppson MA, Rasmussen Z, Castro R, Nalugwa T, Kisakye E, Mangeni W, Andama A,
+Jaganath D
+,
+Cattamanchi A
+, Mohanty SK.  PMID: 38826389; PMCID:
+PMC11142263
+.
+View in:
+PubMed
+Mentions:
+Innovative COVID-19 Point-of-Care Diagnostics Suitable for Tuberculosis Diagnosis: A Scoping Review. medRxiv. 2024 Jun 13.
+Holtgrewe L, Jain S, Dekova R, Broger T, Isaacs C,
+Nahid P
+,
+Cattamanchi A
+, Denkinger CM, Yerlikaya S.  PMID: 38947060; PMCID:
+PMC11213065
+.
+View in:
+PubMed
+Mentions:
+Circulating cell-free RNA in blood as a host response biomarker for detection of tuberculosis. Nat Commun. 2024 06 10; 15(1):4949.
+Chang A, Loy CJ, Eweis-LaBolle D, Lenz JS, Steadman A, Andgrama A, Nhung NV, Yu C, Worodria W, Denkinger CM,
+Nahid P
+,
+Cattamanchi A
+, De Vlaminck I.  PMID: 38858368; PMCID:
+PMC11164910
+.
+View in:
+PubMed
+Mentions:
+20
+Fields:
+Bio
+Biology
+Sci
+Science
+Translation:
+Humans
+Cells
+New Manual Quantitative Polymerase Chain Reaction Assay Validated on Tongue Swabs Collected and Processed in Uganda Shows Sensitivity That Rivals Sputum-based Molecular Tuberculosis Diagnostics. Clin Infect Dis. 2024 05 15; 78(5):1313-1320.
+Steadman A, Andama A, Ball A, Mukwatamundu J, Khimani K,
+Mochizuki T
+, Asege L, Bukirwa A, Kato JB, Katumba D, Kisakye E, Mangeni W, Mwebe S, Nakaye M, Nassuna I, Nyawere J, Nakaweesa A,
+Cook C
+,
+Phillips P
+, Nalugwa T, Bachman CM, Semitala FC, Weigl BH, Connelly J, Worodria W,
+Cattamanchi A
+.  PMID: 38306491; PMCID:
+PMC11093664
+.
+View in:
+PubMed
+Mentions:
+22
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+C-reactive protein-based tuberculosis triage testing: a multi-country diagnostic accuracy study. medRxiv. 2024 Apr 24.
+Derendinger B,
+Mochizuki TK
+, Marcelo D, Shankar D, Mangeni W, Nguyen H, Yerikaya S, Worodria W, Yu C, Nguyen NV, Christopher DJ, Theron G, Phillips PPJ,
+Nahid P
+, Denkinger CM,
+Cattamanchi A
+,
+Yoon C
+.  PMID: 38712173; PMCID:
+PMC11071588
+.
+View in:
+PubMed
+Mentions:
+Solicited Cough Sound Analysis for Tuberculosis Triage Testing: The CODA TB DREAM Challenge Dataset. medRxiv. 2024 Mar 28.
+Huddart S, Yadav V, Sieberts SK, Omberg L, Raberahona M, Rakotoarivelo R, Lyimo IN, Lweno O, Christopher DJ, Nhung NV, Theron G, Worodria W, Yu CY, Bachman CM, Burkot S, Dewan P, Kulhare S, Small PM,
+Cattamanchi A
+,
+Jaganath D
+, Lapierre SG.  PMID: 38585855; PMCID:
+PMC10996751
+.
+View in:
+PubMed
+Mentions:
+Decline in prevalence of tuberculosis following an intensive case finding campaign and the COVID-19 pandemic in an urban Ugandan community. Thorax. 2024 03 15; 79(4):325-331.
+Kendall EA, Kitonsa PJ, Nalutaaya A, Robsky KO, Erisa KC, Mukiibi J,
+Cattamanchi A
+,
+Kato-Maeda M
+, Katamba A, Dowdy D.  PMID: 38050134; PMCID:
+PMC10947924
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+PH
+Public Health
+Negative effects of undernutrition on sputum smear conversion and treatment success among retreatment cases in Uganda: A quasi-experimental study. J Clin Tuberc Other Mycobact Dis. 2024 May; 35:100422.
+Izudi J, Bajunirwe F,
+Cattamanchi A
+.  PMID: 38434999; PMCID:
+PMC10907175
+.
+View in:
+PubMed
+Mentions:
+8
+Comparison of 3 optimized delivery strategies for completion of isoniazid-rifapentine (3HP) for tuberculosis prevention among people living with HIV in Uganda: A single-center randomized trial. PLoS Med. 2024 02; 21(2):e1004356.
+Semitala FC,
+Kadota JL
+, Musinguzi A, Welishe F, Nakitende A, Akello L, Kunihira Tinka L, Nakimuli J, Ritar Kasidi J, Bishop O, Nakasendwa S, Baik Y, Patel D,
+Sammann A
+,
+Nahid P
+, Belknap R, Kamya MR,
+Handley MA
+,
+Phillips PP
+, Katahoire A,
+Berger CA
+, Kiwanuka N, Katamba A, Dowdy DW,
+Cattamanchi A
+.  PMID: 38377166; PMCID:
+PMC10914279
+.
+View in:
+PubMed
+Mentions:
+8
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Evaluation of the Xpert MTB Host Response assay for the triage of patients with presumed pulmonary tuberculosis: a prospective diagnostic accuracy study in Viet Nam, India, the Philippines, Uganda, and South Africa. Lancet Glob Health. 2024 02; 12(2):e226-e234.
+Gupta-Wright A, Ha H, Abdulgadar S, Crowder R, Emmanuel J, Mukwatamundu J, Marcelo D,
+Phillips PPJ
+, Christopher DJ, Nhung NV, Theron G, Yu C,
+Nahid P
+,
+Cattamanchi A
+, Worodria W, Denkinger CM, R2D2 TB Network.  PMID: 38245113; PMCID:
+PMC11046618
+.
+View in:
+PubMed
+Mentions:
+20
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Cells
+CT
+Clinical Trials
+Cost-effectiveness of Low-complexity Screening Tests in Community-based Case-finding for Tuberculosis. Clin Infect Dis. 2024 01 25; 78(1):154-163.
+Brümmer LE, Thompson RR, Malhotra A, Shrestha S, Kendall EA, Andrews JR,
+Phillips P
+,
+Nahid P
+,
+Cattamanchi A
+, Marx FM, Denkinger CM, Dowdy DW.  PMID: 37623745; PMCID:
+PMC10810711
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Barriers and facilitators to viral load suppression among people living with HIV following intensive adherence counseling in Kampala, Uganda: A qualitative study. Soc Sci Med. 2024 02; 343:116595.
+Izudi J,
+Cattamanchi A
+, Castelnuovo B,
+King R
+.  PMID: 38242033.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+Hea
+Health Services
+Soc
+Social Sciences
+Translation:
+Humans
+Cells
+Risk factors for unsuppressed viral load after intensive adherence counseling among HIV infected persons in Kampala, Uganda: a nested case-control study. AIDS Res Ther. 2023 12 19; 20(1):90.
+Izudi J, Castelnuovo B,
+King R
+,
+Cattamanchi A
+.  PMID: 38110982; PMCID:
+PMC10729480
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Cells
+Feasibility of a social protection linkage program for individuals at-risk for tuberculosis in Uganda. PLOS Glob Public Health. 2023; 3(12):e0002122.
+Nanyunja G,
+Kadota JL
+, Namale C,
+Hudson M
+, Nalugwa T, Turyahabwe S,
+Cattamanchi A
+, Katamba A, Muhumuza P,
+Shete PB
+.  PMID: 38064449; PMCID:
+PMC10707648
+.
+View in:
+PubMed
+Mentions:
+1
+Tuberculin test using Indian indigenous purified-protein derivative (PPD) shows only moderate agreement with international standard PPD. J Clin Tuberc Other Mycobact Dis. 2024 Feb; 34:100404.
+Christopher DJ, Priya N, Shankar D, Isaac B, DeLuca A, Sarkar S, Prakash Babu S, Samuel P,
+Cattamanchi A
+, Gupta A, Ellner J, Srinivasan S, Cox S, Thangakunam B.  PMID: 38174327; PMCID:
+PMC10761766
+.
+View in:
+PubMed
+Mentions:
+1
+Blazing the trail for innovative tuberculosis diagnostics. Infection. 2024 Feb; 52(1):29-42.
+Yerlikaya S, Broger T, Isaacs C, Bell D, Holtgrewe L, Gupta-Wright A,
+Nahid P
+,
+Cattamanchi A
+, Denkinger CM.  PMID: 38032537; PMCID:
+PMC10811035
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+All
+Allergy and Immunology
+Com
+Communicable Diseases
+Translation:
+Humans
+PH
+Public Health
+The socioeconomic burden of pediatric tuberculosis and role of child-sensitive social protection. BMC Public Health. 2023 11 25; 23(1):2339.
+Shah K
+, Nakafeero J,
+Kadota JL
+, Wambi P, Nanyonga G, Kiconco E, Deus A, Sekadde MP, Nabukenya-Mudiope MG, Tukamuhebwa HA, Mupere E, Mohanty S,
+Cattamanchi A
+, Wobudeya E,
+Shete PB
+,
+Jaganath D
+.  PMID: 38007477; PMCID:
+PMC10675962
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Placing the values and preferences of people most affected by TB at the center of screening and testing: an approach for reaching the unreached. BMC Glob Public Health. 2023; 1(1).
+Kerkhoff AD
+,
+West NS
+, Del Mar Castro M, Branigan D, Christopher DJ, Denkinger CM, Nhung NV, Theron G, Worodria W, Yu C, Muyoyeta M,
+Cattamanchi A
+.  PMID: 39239641; PMCID:
+PMC11376596
+.
+View in:
+PubMed
+Mentions:
+11
+Preferences of people living with HIV for features of tuberculosis preventive treatment regimens - a discrete choice experiment. medRxiv. 2023 Sep 14.
+Aschmann HE, Musinguzi A,
+Kadota JL
+, Namale C, Kakeeto J, Nakimuli J, Akello L, Welishe F, Nakitende A, Berger C, Dowdy DW,
+Cattamanchi A
+, Semitala FC, Kerkhoff AD.  PMID: 37745521; PMCID:
+PMC10516058
+.
+View in:
+PubMed
+Mentions:
+Scientific advances and the end of tuberculosis: a report from the Lancet Commission on Tuberculosis. Lancet. 2023 10 21; 402(10411):1473-1498.
+Reid M
+, Agbassi YJP, Arinaminpathy N, Bercasio A, Bhargava A, Bhargava M, Bloom A,
+Cattamanchi A
+, Chaisson R, Chin D, Churchyard G, Cox H, Denkinger CM, Ditiu L, Dowdy D, Dybul M, Fauci A, Fedaku E, Gidado M, Harrington M, Hauser J, Heitkamp P, Herbert N, Herna Sari A,
+Hopewell P
+, Kendall E, Khan A, Kim A, Koek I, Kondratyuk S, Krishnan N, Ku CC, Lessem E, McConnell EV,
+Nahid P
+, Oliver M, Pai M, Raviglione M, Ryckman T, Schäferhoff M, Silva S, Small P, Stallworthy G, Temesgen Z, van Weezenbeek K, Vassall A,
+Velásquez GE
+, Venkatesan N, Yamey G, Zimmerman A,
+Jamison D
+, Swaminathan S,
+Goosby E
+.  PMID: 37716363.
+View in:
+PubMed
+Mentions:
+40
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+A user-centred implementation strategy for tuberculosis contact investigation in Uganda: protocol for a stepped-wedge, cluster-randomised trial. BMC Public Health. 2023 08 17; 23(1):1568.
+Katamba A, Gupta AJ, Turimumahoro P, Ochom E, Ggita JM, Nakasendwa S, Nanziri L, Musinguzi J, Hennein R, Sekadde M, Hanrahan C, Byaruhanga R, Yoeli E, Turyahabwe S,
+Cattamanchi A
+, Dowdy DW, Haberer JE, Armstrong-Hough M, Kiwanuka N, Davis JL.  PMID: 37592314; PMCID:
+PMC10436440
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+PH
+Public Health
+CT
+Clinical Trials
+New manual qPCR assay validated on tongue swabs collected and processed in Uganda shows sensitivity that rivals sputum-based molecular TB diagnostics. medRxiv. 2023 Aug 15.
+Steadman A, Andama A, Ball A, Mukwatamundu J, Khimani K,
+Mochizuki T
+, Asege L, Bukirwa A, Kato JB, Katumba D, Kisakye E, Mangeni W, Mwebe S, Nakaye M, Nasuna I, Nyawere J, Visente D, Cook C, Nalugwa T, Bachman CM, Semitalia F, Weigl BH, Connelly J, Worodria W,
+Cattamanchi A
+.  PMID: 37645869; PMCID:
+PMC10462213
+.
+View in:
+PubMed
+Mentions:
+Acceptability and feasibility of digital adherence technologies for drug-susceptible tuberculosis treatment supervision: A meta-analysis of implementation feedback. PLOS Digit Health. 2023 Aug; 2(8):e0000322.
+Guzman K, Crowder R, Leddy A, Maraba N, Jennings L, Ahmed S, Sultana S, Onjare B, Shilugu L, Alacapa J, Levy J, Katamba A, Kityamuwesi A, Bogdanov A, Gamazina K,
+Cattamanchi A
+, Khan A.  PMID: 37582066; PMCID:
+PMC10426983
+.
+View in:
+PubMed
+Mentions:
+17
+Impact of intensive adherence counseling on viral load suppression and mortality among people living with HIV in Kampala, Uganda: A regression discontinuity design. PLOS Glob Public Health. 2023; 3(8):e0002240.
+Izudi J, Castelnuovo B, King R,
+Cattamanchi A
+.  PMID: 37549128; PMCID:
+PMC10406184
+.
+View in:
+PubMed
+Mentions:
+3
+A user-centred implementation strategy for tuberculosis contact investigation in Uganda: Protocol for a stepped-wedge, cluster-randomised trial. Res Sq. 2023 Jul 06.
+Katamba A, Gupta AJ, Turimumahoro P, Ochom E, Ggita JM, Nakasendwa S, Nanziri L, Musinguzi J, Hennein R, Sekadde M, Hanrahan C, Byaruhanga R, Yoeli E, Turyahabwe S,
+Cattamanchi A
+, Dowdy DW, Haberer JE, Armstrong-Hough M, Kiwanuka N, Davis JL.  PMID: 37461631; PMCID:
+PMC10350172
+.
+View in:
+PubMed
+Mentions:
+mHealth to improve implementation of TB contact investigation: a case study from Uganda. Implement Sci Commun. 2023 Jun 20; 4(1):71.
+Gupta AJ, Turimumahoro P, Ochom E, Ggita JM, Babirye D, Ayakaka I, Mark D, Okello DA,
+Cattamanchi A
+, Dowdy DW, Haberer JE, Armstrong-Hough M, Katamba A, Davis JL.  PMID: 37340456; PMCID:
+PMC10280918
+.
+View in:
+PubMed
+Mentions:
+5
+Evaluating the impact of cash transfers on tuberculosis (ExaCT TB): a stepped wedge cluster randomised controlled trial. ERJ Open Res. 2023 May; 9(3).
+Shete PB
+,
+Kadota JL
+, Nanyunja G, Namale C, Nalugwa T, Oyuku D, Turyahabwe S, Kiwanuka N,
+Cattamanchi A
+, Katamba A.  PMID: 37342088; PMCID:
+PMC10277874
+.
+View in:
+PubMed
+Mentions:
+2
+Clinical utility of WHO-recommended screening tools and development and validation of novel clinical prediction models for pulmonary tuberculosis screening among outpatients living with HIV: an individual participant data meta-analysis. Eur Respir Rev. 2023 Jun 30; 32(168).
+Dhana A, Gupta RK, Hamada Y, Kengne AP,
+Kerkhoff AD
+,
+Yoon C
+,
+Cattamanchi A
+, Reeve BWP, Theron G, Ndlangalavu G, Wood R, Drain PK, Calderwood CJ, Noursadeghi M, Boyles T, Meintjes G, Maartens G, Barr DA.  PMID: 37286216; PMCID:
+PMC10245131
+.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Diagnostic yield of urine lipoarabinomannan and sputum tuberculosis tests in people living with HIV: a systematic review and meta-analysis of individual participant data. Lancet Glob Health. 2023 06; 11(6):e903-e916.
+Broger T, Koeppel L, Huerga H, Miller P, Gupta-Wright A, Blanc FX, Esmail A, Reeve BWP, Floridia M,
+Kerkhoff AD
+, Ciccacci F, Kasaro MP, Thit SS, Bastard M, Ferlazzo G,
+Yoon C
+, Van Hoving DJ, Sossen B, García JI, Cummings MJ, Wake RM, Hanson J,
+Cattamanchi A
+, Meintjes G, Maartens G, Wood R, Theron G, Dheda K, Olaru ID, Denkinger CM, TBYield Study Consortium.  PMID: 37202025.
+View in:
+PubMed
+Mentions:
+49
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Cells
+Barriers and Facilitators to Implementing a Digital Adherence Technology for Tuberculosis Treatment Supervision in Uganda: Qualitative Study. J Med Internet Res. 2023 05 30; 25:e38828.
+Leddy A, Ggita J,
+Berger CA
+, Kityamuwesi A, Sanyu AN, Tinka LK, Crowder R, Turyahabwe S, Katamba A,
+Cattamanchi A
+.  PMID: 37252774; PMCID:
+PMC10265431
+.
+View in:
+PubMed
+Mentions:
+9
+Fields:
+Med
+Medical Informatics
+Translation:
+Humans
+Increase in rifampicin resistance among people previously treated for TB. Public Health Action. 2023 Mar 21; 13(1):4-6.
+Izudi IJ, Bajunirwe BF,
+Cattamanchi CA
+. .
+View in:
+Publisher Site
+Mentions:
+Innovative COVID-19 point-of-care diagnostics suitable for tuberculosis diagnosis: a scoping review protocol. BMJ Open. 2023 02 08; 13(2):e065194.
+Yerlikaya S, Holtgrewe LM, Broger T, Isaacs C,
+Nahid P
+,
+Cattamanchi A
+, Denkinger CM.  PMID: 36754560; PMCID:
+PMC9922875
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Cells
+Multicomponent strategy with decentralised molecular testing for tuberculosis in Uganda: a cost and cost-effectiveness analysis. Lancet Glob Health. 2023 02; 11(2):e278-e286.
+Thompson RR, Nalugwa T, Oyuku D, Tucker A, Nantale M, Nakaweesa A, Musinguzi J, Reza TF, Zimmer AJ, Ferguson O, Turyahabwe S, Joloba M,
+Cattamanchi A
+, Katamba A, Dowdy DW, Sohn H.  PMID: 36669808; PMCID:
+PMC9848406
+.
+View in:
+PubMed
+Mentions:
+17
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Cells
+Circulating Cell-Free RNA in Blood as a Host Response Biomarker for the Detection of Tuberculosis. medRxiv. 2023 Jan 11.
+Chang A, Loy CJ, Lenz JS, Steadman A, Andama A, Nhung NV, Yu C, Worodria W, Denkinger CM,
+Nahid P
+,
+Cattamanchi A
+, De Vlaminck I.  PMID: 36711999; PMCID:
+PMC9882491
+.
+View in:
+PubMed
+Mentions:
+Is aggregated surveillance data a reliable method for constructing tuberculosis care cascades? A secondary data analysis from Uganda. PLOS Glob Public Health. 2022; 2(11):e0000716.
+White EB, Hernández-Ramírez RU, Majwala RK, Nalugwa T, Reza T,
+Cattamanchi A
+, Katamba A, Davis JL.  PMID: 36962541; PMCID:
+PMC10045605
+.
+View in:
+PubMed
+Mentions:
+Adherence trajectory as an on-treatment risk indicator among drug-resistant TB patients in the Philippines. PLoS One. 2022; 17(11):e0277078.
+Huddart S
+, Geocaniga-Gaviola DM, Crowder R, Lim AR, Lopez E, Valdez CL,
+Berger CA
+, Destura R,
+Kato-Maeda M
+,
+Cattamanchi A
+, Garfin AMC.  PMID: 36346814; PMCID:
+PMC9642894
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Analyzing Pragmatic Trials to Inform Cost-Effectiveness Analyses. Value Health. 2024 01; 27(1):129-130.
+Dowdy DW, Thompson RR, Kityamuwesi A, Crowder R,
+Cattamanchi A
+, Katamba A, Sohn H.  PMID: 36319573.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Dru
+Drug Therapy
+Pub
+Public Health
+Translation:
+Humans
+Metagenomic DNA sequencing to quantify Mycobacterium tuberculosis DNA and diagnose tuberculosis. Sci Rep. 2022 10 10; 12(1):16972.
+Chang A, Mzava O, Djomnang LK, Lenz JS, Burnham P, Kaplinsky P, Andama A, Connelly J, Bachman CM,
+Cattamanchi A
+, Steadman A, De Vlaminck I.  PMID: 36216964; PMCID:
+PMC9551046
+.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+Sci
+Science
+Translation:
+Humans
+Cells
+The Role of C-Reactive Protein as a Triage Tool for Pulmonary Tuberculosis in Children. J Pediatric Infect Dis Soc. 2022 Jul 21; 11(7):316-321.
+Jaganath D
+, Reza TF, Wambi P, Nakafeero J, Kiconco E, Nanyonga G, Oumo EA, Nsereko MC, Sekadde MP, Nabukenya-Mudiope MG,
+Kato-Maeda M
+, Andama A,
+Yoon C
+, Mohanty S, Wobudeya E,
+Cattamanchi A
+.  PMID: 35451001; PMCID:
+PMC9302699
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Com
+Communicable Diseases
+Ped
+Pediatrics
+Translation:
+Humans
+Making cough count in tuberculosis care. Commun Med (Lond). 2022; 2:83.
+Zimmer AJ, Ugarte-Gil C, Pathri R, Dewan P,
+Jaganath D
+,
+Cattamanchi A
+, Pai M, Grandjean Lapierre S.  PMID: 35814294; PMCID:
+PMC9258463
+.
+View in:
+PubMed
+Mentions:
+26
+Patient and health system level barriers to and facilitators for tuberculosis treatment initiation in Uganda: a qualitative study. BMC Health Serv Res. 2022 Jun 28; 22(1):831.
+Zawedde-Muyanja S, Manabe YC,
+Cattamanchi A
+, Castelnuovo B, Katamba A.  PMID: 35764982; PMCID:
+PMC9513807
+.
+View in:
+PubMed
+Mentions:
+13
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Accuracy of Tongue Swab Testing Using Xpert MTB-RIF Ultra for Tuberculosis Diagnosis. J Clin Microbiol. 2022 07 20; 60(7):e0042122.
+Andama A, Whitman GR, Crowder R, Reza TF,
+Jaganath D
+, Mulondo J, Nalugwa TK, Semitala FC, Worodria W, Cook C, Wood RC, Weigel KM, Olson AM, Lohmiller Shaw J,
+Kato-Maeda M
+, Denkinger CM,
+Nahid P
+, Cangelosi GA,
+Cattamanchi A
+.  PMID: 35758702; PMCID:
+PMC9297831
+.
+View in:
+PubMed
+Mentions:
+48
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Cells
+Transaminitis prevalence among HIV-infected adults eligible for tuberculosis preventive therapy. AIDS. 2022 09 01; 36(11):1591-1595.
+Chaisson LH
+, Semitala FC, Mwebe S, Katende J, Asege L, Nakaye M, Andama AO, Atuhumuza E, Kamya M,
+Cattamanchi A
+,
+Yoon C
+.  PMID: 35730395; PMCID:
+PMC9391292
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Feasibility of a multifaceted intervention to improve treatment initiation among patients diagnosed with TB using Xpert MTB/RIF testing in Uganda. PLoS One. 2022; 17(6):e0265035.
+Zawedde-Muyanja S, Musaazi J, Castelnuovo B,
+Cattamanchi A
+, Katamba A, Manabe YC.  PMID: 35714072; PMCID:
+PMC9491700
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Time Trend Analysis of Tuberculosis Treatment While Using Digital Adherence Technologies-An Individual Patient Data Meta-Analysis of Eleven Projects across Ten High Tuberculosis-Burden Countries. Trop Med Infect Dis. 2022 Apr 22; 7(5).
+de Groot LM, Straetemans M, Maraba N, Jennings L, Gler MT, Marcelo D, Mekoro M, Steenkamp P, Gavioli R, Spaulding A, Prophete E, Bury M, Banu S, Sultana S, Onjare B, Efo E, Alacapa J, Levy J, Morales MLL, Katamba A, Bogdanov A, Gamazina K, Kumarkul D, Ekaterina OL,
+Cattamanchi A
+, Khan A, Bakker MI.  PMID: 35622692; PMCID:
+PMC9145978
+.
+View in:
+PubMed
+Mentions:
+7
+Perceptions, preferences, and experiences of tuberculosis education and counselling among patients and providers in Kampala, Uganda: A qualitative study. Glob Public Health. 2022 11; 17(11):2911-2928.
+Ayakaka I, Armstrong-Hough M, Hannaford A, Ggita JM, Turimumahoro P, Katamba A, Katahoire A,
+Cattamanchi A
+, Shenoi SV, Davis JL.  PMID: 35442147; PMCID:
+PMC11005908
+.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Theory-Informed Design of a Tailored Strategy for Implementing Household TB Contact Investigation in Uganda. Front Public Health. 2022; 10:837211.
+Davis JL, Ayakaka I, Ggita JM, Ochom E, Babirye D, Turimumahoro P, Gupta AJ, Mugabe FR, Armstrong-Hough M,
+Cattamanchi A
+, Katamba A.  PMID: 35400072; PMCID:
+PMC8987305
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+PH
+Public Health
+Readiness to implement on-site molecular testing for tuberculosis in community health centers in Uganda. Implement Sci Commun. 2022 Feb 02; 3(1):9.
+Nalugwa T,
+Handley M
+,
+Shete P
+, Ojok C, Nantale M, Reza T, Katamba A,
+Cattamanchi A
+,
+Ackerman S
+.  PMID: 35109936; PMCID:
+PMC8812219
+.
+View in:
+PubMed
+Mentions:
+7
+Addressing health disparities through implementation science-a need to integrate an equity lens from the outset. Implement Sci. 2022 01 31; 17(1):13.
+Kerkhoff AD
+,
+Farrand E
+,
+Marquez C
+,
+Cattamanchi A
+,
+Handley MA
+.  PMID: 35101088; PMCID:
+PMC8802460
+.
+View in:
+PubMed
+Mentions:
+71
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Cost and Cost-Effectiveness of a Digital Adherence Technology for Tuberculosis Treatment Support in Uganda. Value Health. 2022 06; 25(6):924-930.
+Thompson RR, Kityamuwesi A, Kuan A, Oyuku D, Tucker A, Ferguson O, Kunihira Tinka L, Crowder R, Turyahabwe S,
+Cattamanchi A
+, Dowdy DW, Katamba A, Sohn H.  PMID: 35667781.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Dru
+Drug Therapy
+Pub
+Public Health
+Translation:
+Humans
+Multicomponent Strategy with Decentralized Molecular Testing for Tuberculosis. N Engl J Med. 2021 12 23; 385(26):2441-2450.
+Cattamanchi A
+, Reza TF, Nalugwa T, Adams K, Nantale M, Oyuku D, Nabwire S, Babirye D, Turyahabwe S, Tucker A, Sohn H, Ferguson O, Thompson R,
+Shete PB
+,
+Handley MA
+,
+Ackerman S
+, Joloba M, Moore DAJ, Davis JL, Dowdy DW, Fielding K, Katamba A.  PMID: 34936740; PMCID:
+PMC9212879
+.
+View in:
+PubMed
+Mentions:
+18
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Completion of isoniazid-rifapentine (3HP) for tuberculosis prevention among people living with HIV: Interim analysis of a hybrid type 3 effectiveness-implementation randomized trial. PLoS Med. 2021 12; 18(12):e1003875.
+Semitala FC,
+Kadota JL
+, Musinguzi A, Nabunje J, Welishe F, Nakitende A, Akello L, Bishop O, Patel D,
+Sammann A
+,
+Nahid P
+, Belknap R, Kamya MR,
+Handley MA
+,
+Phillips PPJ
+, Katahoire A,
+Berger CA
+, Kiwanuka N, Katamba A, Dowdy DW,
+Cattamanchi A
+.  PMID: 34914696; PMCID:
+PMC8726462
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Tuberculosis screening among ambulatory people living with HIV: a systematic review and individual participant data meta-analysis. Lancet Infect Dis. 2022 04; 22(4):507-518.
+Dhana A, Hamada Y, Kengne AP,
+Kerkhoff AD
+, Rangaka MX, Kredo T, Baddeley A, Miller C, Singh S, Hanifa Y, Grant AD, Fielding K, Affolabi D, Merle CS, Wachinou AP,
+Yoon C
+,
+Cattamanchi A
+, Hoffmann CJ, Martinson N, Mbu ET, Sander MS, Balcha TT, Skogmar S, Reeve BWP, Theron G, Ndlangalavu G, Modi S, Cavanaugh J, Swindells S, Chaisson RE, Ahmad Khan F, Howard AA, Wood R, Thit SS, Kyi MM, Hanson J, Drain PK, Shapiro AE, Kufa T, Churchyard G, Nguyen DT, Graviss EA, Bjerrum S, Johansen IS, Gersh JK, Horne DJ, LaCourse SM, Al-Darraji HAA, Kamarulzaman A, Kempker RR, Tukvadze N, Barr DA, Meintjes G, Maartens G.  PMID: 34800394; PMCID:
+PMC8942858
+.
+View in:
+PubMed
+Mentions:
+46
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Engineered Electroactive Solutions for Electrochemical Detection of Tuberculosis-Associated Volatile Organic Biomarkers. IEEE Sensors Journal. 2021 Nov 1; PP(99):1-1.
+Willis WC, Larson LS, Andama AA, Jaganath JD, Misra MM,
+Cattamanchi CA
+, Mohanty MS. .
+View in:
+Publisher Site
+Mentions:
+Impact of shelter-in-place orders on TB case notifications and mortality in the Philippines during the COVID-19 pandemic. J Clin Tuberc Other Mycobact Dis. 2021 Dec; 25:100282.
+Crowder R, Geocaniga-Gaviola DM, Fabella RA, Lim A, Lopez E,
+Kadota JL
+, Reza TF,
+Cattamanchi A
+, Garfin AMC.  PMID: 34693036; PMCID:
+PMC8519831
+.
+View in:
+PubMed
+Mentions:
+5
+Author Correction: Lipoarabinomannan antigenic epitope differences in tuberculosis disease subtypes. Sci Rep. 2021 Sep 27; 11(1):19546.
+Magni R, Rruga F, Alsaab FM, Sharif S, Howard M, Espina V, Kim B, Lepene B, Lee G, Alayouni MA, Steinberg H, Araujo R, Kashanchi F, Riccardi F, Morreira S, Araujo A, Poli F,
+Jaganath D
+, Semitala FC, Worodria W, Andama A, Choudhary A, Honnen WJ, Petricoin EF,
+Cattamanchi A
+, Colombatti R, de Waard JH, Oberhelman R, Pinter A, Gilman RH, Liotta LA, Luchini A.  PMID: 34580341; PMCID:
+PMC8476616
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Sci
+Science
+Validating novel diagnostic assays for tuberculosis in the context of existing tools. Lancet Glob Health. 2021 09; 9(9):e1209.
+Kerkhoff AD
+,
+Cattamanchi A
+, Muyoyeta M, Denkinger CM, Dowdy DW.  PMID: 34416206; PMCID:
+PMC9541186
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Cells
+Barriers to the Use of Clinical Decision Support for the Evaluation of Pulmonary Embolism: Qualitative Interview Study. JMIR Hum Factors. 2021 Aug 04; 8(3):e25046.
+Richardson S, Dauber-Decker KL, McGinn T, Barnaby DP,
+Cattamanchi A
+, Pekmezaris R.  PMID: 34346901; PMCID:
+PMC8374661
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Hea
+Health Services Research
+Is Glycemic Control the Secret to Tuberculosis Control? Am J Respir Crit Care Med. 2021 08 01; 204(3):254-255.
+Huddart S
+,
+Savic RM
+,
+Cattamanchi A
+.  PMID: 33826869; PMCID:
+PMC8513585
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Toward Comprehensive Plasma Proteomics by Orthogonal Protease Digestion. J Proteome Res. 2021 08 06; 20(8):4031-4040.
+Fossati A, Richards AL, Chen KH,
+Jaganath D
+,
+Cattamanchi A
+,
+Ernst JD
+,
+Swaney DL
+.  PMID: 34319755; PMCID:
+PMC8442619
+.
+View in:
+PubMed
+Mentions:
+13
+Fields:
+Bio
+Biochemistry
+Translation:
+Humans
+Field evaluation of a prototype tuberculosis lipoarabinomannan lateral flow assay on HIV-positive and HIV-negative patients. PLoS One. 2021; 16(7):e0254156.
+Connelly JT, Andama A, Grant BD, Ball A, Mwebe S, Asege L, Nakaye M, Lopez BB, Hsieh HV, Katumba D, Mukwatamundu J, Nalubega M, Hunt VM, Burkot S, Ramachandraiah H, Choudhary A, Ignatowicz L, Weigl BH, Bachman C, Mulondo J, Semitala F, Worodria W, Pinter A, Hamasur B, Bell D,
+Cattamanchi A
+, Somoskovi A.  PMID: 34310609; PMCID:
+PMC8312950
+.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Where will it end? Pathways to care and catastrophic costs following negative TB evaluation in Uganda. PLoS One. 2021; 16(7):e0253927.
+Samuels THA,
+Shete PB
+, Ojok C, Nalugwa T, Farr K, Turyahabwe S, Katamba A,
+Cattamanchi A
+, Moore DAJ.  PMID: 34270582; PMCID:
+PMC8284677
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Acceptance and completion of rifapentine-based TB preventive therapy (3HP) among people living with HIV (PLHIV) in Kampala, Uganda-patient and health worker perspectives. Implement Sci Commun. 2021 Jun 30; 2(1):71.
+Semitala FC, Musinguzi A, Ssemata J, Welishe F, Nabunje J,
+Kadota JL
+,
+Berger CA
+, Katamba A, Kiwanuka N, Kamya MR, Dowdy D,
+Cattamanchi A
+, Katahoire AR.  PMID: 34193311; PMCID:
+PMC8247167
+.
+View in:
+PubMed
+Mentions:
+17
+The Spectrum of Tuberculosis Disease in an Urban Ugandan Community and Its Health Facilities. Clin Infect Dis. 2021 06 15; 72(12):e1035-e1043.
+Kendall EA, Kitonsa PJ, Nalutaaya A, Erisa KC, Mukiibi J, Nakasolya O, Isooba D, Baik Y, Robsky KO,
+Kato-Maeda M
+,
+Cattamanchi A
+, Katamba A, Dowdy DW.  PMID: 33283227; PMCID:
+PMC8204779
+.
+View in:
+PubMed
+Mentions:
+40
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+A Prospective Evaluation of Xpert MTB/RIF Ultra for Childhood Pulmonary Tuberculosis in Uganda. J Pediatric Infect Dis Soc. 2021 May 28; 10(5):586-592.
+Jaganath D
+, Wambi P, Reza TF, Nakafeero J, Aben EO, Kiconco E, Nannyonga G, Nsereko M, Sekadde MP, Mudiope M,
+Kato-Maeda M
+, Starke J, Andama A, Mohanty S, Wobudeya E,
+Cattamanchi A
+.  PMID: 33416072; PMCID:
+PMC8163061
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Com
+Communicable Diseases
+Ped
+Pediatrics
+Translation:
+Humans
+Cells
+Characterization of oral swab samples for diagnosis of pulmonary tuberculosis. PLoS One. 2021; 16(5):e0251422.
+Wood RC, Andama A, Hermansky G, Burkot S, Asege L, Job M, Katumba D, Nakaye M, Mwebe SZ, Mulondo J, Bachman CM, Nichols KP, Le Ny AM, Ortega C, Olson RN, Weigel KM, Olson AM, Madan D, Bell D,
+Cattamanchi A
+, Worodria W, Semitala FC, Somoskovi A, Cangelosi GA, Minch KJ.  PMID: 33999938; PMCID:
+PMC8128230
+.
+View in:
+PubMed
+Mentions:
+40
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Digital adherence technology for tuberculosis treatment supervision: A stepped-wedge cluster-randomized trial in Uganda. PLoS Med. 2021 05; 18(5):e1003628.
+Cattamanchi A
+, Crowder R, Kityamuwesi A, Kiwanuka N, Lamunu M, Namale C, Tinka LK, Nakate AS, Ggita J, Turimumahoro P, Babirye D, Oyuku D,
+Berger C
+, Tucker A, Patel D,
+Sammann A
+, Turyahabwe S, Dowdy D, Katamba A.  PMID: 33956802; PMCID:
+PMC8136841
+.
+View in:
+PubMed
+Mentions:
+31
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Impact of T-Cell Xtend on T-SPOT.TB Assay in High-Risk Individuals after Delayed Blood Sample Processing. J Clin Microbiol. 2021 04 20; 59(5).
+Feng PJ, Wu Y, Ho CS, Chinna L, Whelen AC, Largen A, Brostrom R, Reves R, Belknap R,
+Cattamanchi A
+, Banaei N.  PMID: 33658266; PMCID:
+PMC8091829
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Cells
+Patient Perspectives and Willingness to Accept Incentives for Tuberculosis Diagnostic Evaluation in Uganda. Value Health Reg Issues. 2021 Sep; 25:48-56.
+Kadota JL
+, Nabwire S, Nalugwa T, White JS,
+Cattamanchi A
+, Katamba A,
+Shete PB
+.  PMID: 33773327; PMCID:
+PMC8434939
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Dru
+Drug Therapy
+Pub
+Public Health
+Translation:
+Humans
+Diabetes prevention in the Caribbean using Lifestyle Intervention and Metformin Escalation (LIME): Protocol for a hybrid Type-1 effectiveness-implementation trial using a quasi-experimental study design. Contemp Clin Trials Commun. 2021 Jun; 22:100750.
+Hassan S, Sobers N, Paul-Charles J, Herbert J, Dharamraj K, Cruz E, Garcia E, Fredericks L, Desai MM, Roy S, Williams S, Linnander E, Crusto C, Horowitz CR, Arniella G,
+Cattamanchi A
+, Adams OP, Nunez-Smith M.  PMID: 33997458; PMCID:
+PMC8095103
+.
+View in:
+PubMed
+Mentions:
+1
+Design and execution of a public randomization ceremony to enhance stakeholder engagement within a cluster randomized trial to improve tuberculosis diagnosis in Uganda. Contemp Clin Trials Commun. 2021 Jun; 22:100707.
+Reza TF, Nalugwa T, Nantale M, Adams K, Fielding K, Nakaweesa A, Oyuku D, Nabwire S, Musinguzi J, Ojok C, Babirye D,
+Ackerman SL
+,
+Handley MA
+, Kityamuwesi A, Dowdy DW, Moore DAJ, Davis JL, Turyahabwe S, Katamba A,
+Cattamanchi A
+.  PMID: 34027222; PMCID:
+PMC8131570
+.
+View in:
+PubMed
+Mentions:
+2
+Patient choice improves self-efficacy and intention to complete tuberculosis preventive therapy in a routine HIV program setting in Uganda. PLoS One. 2021; 16(2):e0246113.
+Lim RK, Semitala FC, Atuhumuza E, Sabiti L, Namakula-Katende J, Muyindike WR, Kamya MR, Dowdy D,
+Cattamanchi A
+.  PMID: 33539400; PMCID:
+PMC7861427
+.
+View in:
+PubMed
+Mentions:
+11
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+The transition to Xpert MTB/RIF ultra: diagnostic accuracy for pulmonary tuberculosis in Kampala, Uganda. BMC Infect Dis. 2021 Jan 11; 21(1):49.
+Andama A,
+Jaganath D
+, Crowder R, Asege L, Nakaye M, Katumba D, Mukwatamundu J, Mwebe S, Semitala CF, Worodria W, Joloba M, Mohanty S, Somoskovi A,
+Cattamanchi A
+.  PMID: 33430790; PMCID:
+PMC7802232
+.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+448. Disproportionate Burden of COVID-19 on Latinx Residents among Hospitalized Patients at San Francisco’s Public Health Hospital. Open Forum Infectious Diseases. 2020 Dec 31; 7(Suppl 1):s292-s292.
+Jain JV, Brown BL, Marquez MC, Rubio RL, Spottiswoode SN, Churnet CB, Brooks BK, Zhou ZM, Muldoon MT,
+Hendrickson HC
+,
+Cattamanchi CA
+, Gomez GA, Haas HB,
+Charlebois CE
+, Luetkemeyer LA, Luetkemeyer LA,
+Gandhi GM
+, Havlir HD,
+Ranji RS
+,
+Winston WL
+. .
+View in:
+Publisher Site
+Mentions:
+C-Reactive Protein Testing for Active Tuberculosis among Inpatients without HIV in Uganda: a Diagnostic Accuracy Study. J Clin Microbiol. 2020 12 17; 59(1).
+Meyer AJ, Ochom E, Turimumahoro P, Byanyima P, Sanyu I, Lalitha R, Kaswabuli S, Andama A, Walter ND, Katamba A,
+Cattamanchi A
+, Worodria W,
+Huang L
+,
+Yoon C
+, Davis JL.  PMID: 33087439; PMCID:
+PMC7771459
+.
+View in:
+PubMed
+Mentions:
+15
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Cells
+Iterative Adaptation of a Tuberculosis Digital Medication Adherence Technology to Meet User Needs: Qualitative Study of Patients and Health Care Providers Using Human-Centered Design Methods. JMIR Form Res. 2020 Dec 08; 4(12):e19270.
+Patel D,
+Berger CA
+, Kityamuwesi A, Ggita J, Kunihira Tinka L, Turimumahoro P, Feler J, Chehab L, Chen AZ, Gupta N, Turyahabwe S, Katamba A,
+Cattamanchi A
+,
+Sammann A
+.  PMID: 33289494; PMCID:
+PMC7755538
+.
+View in:
+PubMed
+Mentions:
+11
+Fields:
+Hea
+Health Services Research
+Patient and health system factors associated with pretreatment loss to follow up among patients diagnosed with tuberculosis using Xpert® MTB/RIF testing in Uganda. BMC Public Health. 2020 Dec 03; 20(1):1855.
+Zawedde-Muyanja S, Katamba A,
+Cattamanchi A
+, Castelnuovo B, Manabe YC.  PMID: 33272226; PMCID:
+PMC7713043
+.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Cells
+Predictors of Quality Improvement in Pediatric Asthma Care. Hosp Pediatr. 2020 12; 10(12):1114-1119.
+Kaiser S
+, Gupta N, Mendoza J, Azzarone G, Parikh K, Nazif J,
+Cattamanchi A
+.  PMID: 33257318; PMCID:
+PMC13549468
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Ped
+Pediatrics
+Translation:
+Humans
+Study protocol and implementation details for a pragmatic, stepped-wedge cluster randomised trial of a digital adherence technology to facilitate tuberculosis treatment completion. BMJ Open. 2020 11 27; 10(11):e039895.
+Crowder R, Kityamuwesi A, Kiwanuka N, Lamunu M, Namale C, Tinka LK, Nakate AS, Ggita J, Turimumahoro P, Babirye D, Oyuku D,
+Berger CA
+, Tucker A, Patel D,
+Sammann A
+, Dowdy D, Stavia T,
+Cattamanchi A
+, Katamba A.  PMID: 33247012; PMCID:
+PMC7703448
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+CT
+Clinical Trials
+Impact of hematocrit on point-of-care C-reactive protein-based tuberculosis screening among people living with HIV initiating antiretroviral therapy in Uganda. Diagn Microbiol Infect Dis. 2021 Mar; 99(3):115281.
+Mwebe SZ,
+Yoon C
+, Asege L, Nakaye M, Katende J, Andama A,
+Cattamanchi A
+, Semitala FC.  PMID: 33453673; PMCID:
+PMC8915862
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Com
+Communicable Diseases
+Mic
+Microbiology
+Translation:
+Humans
+PH
+Public Health
+Estimating the effect of pretreatment loss to follow up on TB associated mortality at public health facilities in Uganda. PLoS One. 2020; 15(11):e0241611.
+Zawedde-Muyanja S, Musaazi J, Manabe YC, Katamba A, Nankabirwa JI, Castelnuovo B,
+Cattamanchi A
+.  PMID: 33206650; PMCID:
+PMC7673517
+.
+View in:
+PubMed
+Mentions:
+19
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Impact of shelter-in-place on TB case notifications and mortality during the COVID-19 pandemic. Int J Tuberc Lung Dis. 2020 11 01; 24(11):1212-1214.
+Kadota JL
+, Reza TF, Nalugwa T, Kityamuwesi A, Nanyunja G, Kiwanuka N,
+Shete P
+, Davis JL, Dowdy D, Turyahabwe S, Katamba A,
+Cattamanchi A
+.  PMID: 33172531; PMCID:
+PMC7895296
+.
+View in:
+PubMed
+Mentions:
+22
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+PH
+Public Health
+Costs incurred by patients with drug-susceptible pulmonary tuberculosis in semi-urban and rural settings of Western India. Infect Dis Poverty. 2020 Oct 19; 9(1):144.
+Rupani MP,
+Cattamanchi A
+,
+Shete PB
+, Vollmer WM, Basu S, Dave JD.  PMID: 33076969; PMCID:
+PMC7574230
+.
+View in:
+PubMed
+Mentions:
+13
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Opportunities to improve digital adherence technologies and TB care using human-centered design. Int J Tuberc Lung Dis. 2020 10 01; 24(10):1112-1115.
+Berger C
+, Patel D, Kityamuwesi A, Ggita J, Tinka LK, Turimumahoro P, Neville K, Chehab L, Chen AZ, Gupta N, Turyahabwe S, Katamba A,
+Cattamanchi A
+,
+Sammann A
+.  PMID: 33126949; PMCID:
+PMC9094398
+.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Variation in tuberculosis treatment outcomes and treatment supervision practices in Uganda. J Clin Tuberc Other Mycobact Dis. 2020 Dec; 21:100184.
+Berger CA
+, Kityamuwesi A, Crowder R, Lamunu M, Kunihira Tinka L, Ggita J, Sanyu Nakate A, Namale C, Oyuku D, Chen K, Turyahabwe S,
+Cattamanchi A
+, Katamba A.  PMID: 33204851; PMCID:
+PMC7648165
+.
+View in:
+PubMed
+Mentions:
+8
+Lipoarabinomannan antigenic epitope differences in tuberculosis disease subtypes. Sci Rep. 2020 08 18; 10(1):13944.
+Magni R, Rruga F, Alsaab FM, Sharif S, Howard M, Espina V, Kim B, Lepene B, Lee G, Alayouni MA, Steinberg H, Araujo R, Kashanchi F, Riccardi F, Morreira S, Araujo A, Poli F,
+Jaganath D
+, Semitala FC, Worodria W, Andama A, Choudhary A, Honnen WJ, Petricoin EF,
+Cattamanchi A
+, Colombatti R, de Waard JH, Oberhelman R, Pinter A, Gilman RH, Liotta LA, Luchini A.  PMID: 32811861; PMCID:
+PMC7434769
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Sci
+Science
+Translation:
+Humans
+Cells
+Protocol for the 3HP Options Trial: a hybrid type 3 implementation-effectiveness randomized trial of delivery strategies for short-course tuberculosis preventive therapy among people living with HIV in Uganda. Implement Sci. 2020 08 12; 15(1):65.
+Kadota JL
+, Musinguzi A, Nabunje J, Welishe F, Ssemata JL, Bishop O,
+Berger CA
+, Patel D,
+Sammann A
+, Katahoire A,
+Nahid P
+, Belknap R,
+Phillips PPJ
+, Namusobya J, Kamya M,
+Handley MA
+, Kiwanuka N, Katamba A, Dowdy D, Semitala FC,
+Cattamanchi A
+.  PMID: 32787925; PMCID:
+PMC7425004
+.
+View in:
+PubMed
+Mentions:
+15
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+CT
+Clinical Trials
+Willingness to accept reimbursement for visits to an HIV clinic for tuberculosis preventive therapy. Int J Tuberc Lung Dis. 2020 07 01; 24(7):729-731.
+Kadota JL
+, Katamba A, Musinguzi A, Welishe F, Nabunje J, Ssemata JL,
+Berger CA
+, Kamya MR, Namusobya J, Semitala FC,
+Cattamanchi A
+, Dowdy DW.  PMID: 32718409; PMCID:
+PMC7891860
+.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Evaluation of multi-antigen serological screening for active tuberculosis among people living with HIV. PLoS One. 2020; 15(6):e0234130.
+Jaganath D
+, Rajan J,
+Yoon C
+,
+Ravindran R
+, Andama A, Asege L, Mwebe SZ, Katende J, Nakaye M, Semitala FC,
+Khan IH
+,
+Cattamanchi A
+.  PMID: 32497095; PMCID:
+PMC7272080
+.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Management and Outcomes of Critically-III Patients with COVID-19 Pneumonia at a Safety-net Hospital in San Francisco, a Region with Early Public Health Interventions: A Case Series. medRxiv. 2020 May 29.
+Vanderburg S, Alipanah N, Crowder R,
+Yoon C
+, Wang R,
+Thakur N
+, Slown K,
+Shete PB
+,
+Rofael M
+, Metcalfe JZ, Merrifield C,
+Marquez C
+,
+Malcolm K
+,
+Lipnick M
+,
+Jain V
+,
+Gomez A
+, Burns G, Brown LB,
+Berger C
+,
+Auyeung V
+,
+Cattamanchi A
+,
+Hendrickson CM
+.  PMID: 32511538; PMCID:
+PMC7273306
+.
+View in:
+PubMed
+Mentions:
+Study protocol: a cluster randomized trial to evaluate the effectiveness and implementation of onsite GeneXpert testing at community health centers in Uganda (XPEL-TB). Implement Sci. 2020 04 21; 15(1):24.
+Reza TF, Nalugwa T, Farr K, Nantale M, Oyuku D, Nakaweesa A, Musinguzi J, Vangala M,
+Shete PB
+, Tucker A, Ferguson O, Fielding K, Sohn H, Dowdy D, Moore DAJ, Davis JL,
+Ackerman SL
+,
+Handley MA
+, Katamba A,
+Cattamanchi A
+.  PMID: 32316993; PMCID:
+PMC7171793
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+CT
+Clinical Trials
+The University of California San Francisco (UCSF) Training Program in Implementation Science: Program Experiences and Outcomes. Front Public Health. 2020; 8:94.
+Shete PB
+,
+Gonzales R
+,
+Ackerman S
+,
+Cattamanchi A
+,
+Handley MA
+.  PMID: 32292773; PMCID:
+PMC7118197
+.
+View in:
+PubMed
+Mentions:
+8
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Community-wide Screening for Tuberculosis. N Engl J Med. 2020 03 19; 382(12):1185-1186.
+Kerkhoff AD
+, Muyoyeta M,
+Cattamanchi A
+.  PMID: 32187484.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+PH
+Public Health
+Implementing pediatric inpatient asthma pathways. J Asthma. 2021 07; 58(7):893-902.
+Gupta N,
+Cattamanchi A
+, Cabana MD, Jennings B, Parikh K,
+Kaiser SV
+.  PMID: 32160068.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+All
+Allergy and Immunology
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Challenges with scale-up of GeneXpert MTB/RIF® in Uganda: a health systems perspective. BMC Health Serv Res. 2020 Mar 04; 20(1):162.
+Nalugwa T,
+Shete PB
+, Nantale M, Farr K, Ojok C, Ochom E, Mugabe F, Joloba M, Dowdy DW, Moore DAJ, Davis JL,
+Cattamanchi A
+, Katamba A.  PMID: 32131814; PMCID:
+PMC7057496
+.
+View in:
+PubMed
+Mentions:
+40
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Implementation science to improve the quality of tuberculosis diagnostic services in Uganda. J Clin Tuberc Other Mycobact Dis. 2020 Feb; 18:100136.
+Cattamanchi A
+,
+Berger CA
+,
+Shete PB
+, Turyahabwe S, Joloba M, Moore DA, Davis LJ, Katamba A.  PMID: 31879703; PMCID:
+PMC6920311
+.
+View in:
+PubMed
+Mentions:
+19
+Brief Report: Yield and Efficiency of Intensified Tuberculosis Case-Finding Algorithms in 2 High-Risk HIV Subgroups in Uganda. J Acquir Immune Defic Syndr. 2019 12 01; 82(4):416-420.
+Semitala FC,
+Cattamanchi A
+, Andama A, Atuhumuza E, Katende J, Mwebe S, Asege L, Nakaye M, Kamya MR,
+Yoon C
+.  PMID: 31658185; PMCID:
+PMC6822376
+.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Treatment of Drug-Resistant Tuberculosis. An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline. Am J Respir Crit Care Med. 2019 11 15; 200(10):e93-e142.
+Nahid P
+, Mase SR, Migliori GB, Sotgiu G, Bothamley GH, Brozek JL,
+Cattamanchi A
+, Cegielski JP, Chen L, Daley CL, Dalton TL, Duarte R, Fregonese F, Horsburgh CR, Ahmad Khan F, Kheir F, Lan Z, Lardizabal A, Lauzardo M, Mangan JM, Marks SM, McKenna L, Menzies D, Mitnick CD, Nilsen DM, Parvez F, Peloquin CA,
+Raftery A
+, Schaaf HS, Shah NS, Starke JR, Wilson JW, Wortham JM, Chorba T, Seaworth B.  PMID: 31729908; PMCID:
+PMC6857485
+.
+View in:
+PubMed
+Mentions:
+209
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Investigation of Preanalytical Variables Impacting Pathogen Cell-Free DNA in Blood and Urine. J Clin Microbiol. 2019 11; 57(11).
+Murugesan K, Hogan CA, Palmer Z, Reeve B, Theron G, Andama A, Somoskovi A, Steadman A, Madan D, Andrews J, Croda J, Sahoo MK,
+Cattamanchi A
+, Pinsky BA, Banaei N.  PMID: 31511335; PMCID:
+PMC6813001
+.
+View in:
+PubMed
+Mentions:
+26
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Animals
+Cells
+Guidance for Studies Evaluating the Accuracy of Tuberculosis Triage Tests. J Infect Dis. 2019 10 08; 220(220 Suppl 3):S116-S125.
+Nathavitharana RR,
+Yoon C
+, Macpherson P, Dowdy DW,
+Cattamanchi A
+, Somoskovi A, Broger T, Ottenhoff THM, Arinaminpathy N, Lonnroth K, Reither K, Cobelens F, Gilpin C, Denkinger CM, Schumacher SG.  PMID: 31593600; PMCID:
+PMC6782021
+.
+View in:
+PubMed
+Mentions:
+26
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Accuracy and incremental yield of urine Xpert MTB/RIF Ultra versus Determine TB-LAM for diagnosis of pulmonary tuberculosis. Diagn Microbiol Infect Dis. 2020 Jan; 96(1):114892.
+Andama A,
+Jaganath D
+, Crowder R, Asege L, Nakaye M, Katumba D, Mwebe S, Semitala F, Worodria W, Joloba M, Mohanty S, Somoskovi A,
+Cattamanchi A
+.  PMID: 31727376; PMCID:
+PMC6906254
+.
+View in:
+PubMed
+Mentions:
+22
+Fields:
+Com
+Communicable Diseases
+Mic
+Microbiology
+Translation:
+Humans
+Improving the cascade of global tuberculosis care: moving from the "what" to the "how" of quality improvement. Lancet Infect Dis. 2019 12; 19(12):e437-e443.
+Agins BD
+, Ikeda DJ,
+Reid MJA
+,
+Goosby E
+, Pai M,
+Cattamanchi A
+.  PMID: 31447305.
+View in:
+PubMed
+Mentions:
+21
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Home-based tuberculosis contact investigation in Uganda: a household randomised trial. ERJ Open Res. 2019 Jul; 5(3).
+Davis JL, Turimumahoro P, Meyer AJ, Ayakaka I, Ochom E, Ggita J, Mark D, Babirye D, Okello DA, Mugabe F,
+Fair E
+,
+Vittinghoff E
+, Armstrong-Hough M, Dowdy D,
+Cattamanchi A
+, Haberer JE, Katamba A.  PMID: 31367636; PMCID:
+PMC6661318
+.
+View in:
+PubMed
+Mentions:
+26
+Empiric treatment of pulmonary TB in the Xpert era: Correspondence of sputum culture, Xpert MTB/RIF, and clinical diagnoses. PLoS One. 2019; 14(7):e0220251.
+Kendall EA, Kamoga C, Kitonsa PJ, Nalutaaya A, Salvatore PP, Robsky K, Nakasolya O, Mukiibi J, Isooba D,
+Cattamanchi A
+,
+Kato-Maeda M
+, Katamba A, Dowdy DW.  PMID: 31339935; PMCID:
+PMC6655770
+.
+View in:
+PubMed
+Mentions:
+17
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Feasibility of a short message service (SMS) intervention to deliver tuberculosis testing results in peri-urban and rural Uganda. J Clin Tuberc Other Mycobact Dis. 2019 Aug; 16:100110.
+Babirye D,
+Shete PB
+, Farr K, Nalugwa T, Ojok C, Nantale M, Oyuku D, Ayakaka I, Katamba A, Davis JL, Nadunga D, Joloba M,
+Moore D
+,
+Cattamanchi A
+.  PMID: 31720434; PMCID:
+PMC6830162
+.
+View in:
+PubMed
+Mentions:
+16
+A Novel, 5-Transcript, Whole-blood Gene-expression Signature for Tuberculosis Screening Among People Living With Human Immunodeficiency Virus. Clin Infect Dis. 2019 06 18; 69(1):77-83.
+Rajan JV, Semitala FC, Mehta T,
+Seielstad M
+, Montalvo L, Andama A, Asege L, Nakaye M, Katende J, Mwebe S, Kamya MR,
+Yoon C
+,
+Cattamanchi A
+.  PMID: 30462176; PMCID:
+PMC6579960
+.
+View in:
+PubMed
+Mentions:
+16
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Feasibility of Direct Sputum Molecular Testing for Drug Resistance as Part of Tuberculosis Clinical Trials Eligibility Screening. Diagnostics (Basel). 2019 May 30; 9(2).
+Alipanah N,
+Shete PB
+, Nguyen H, Nguyen NV, Luu L, Pham T, Nguyen H, Nguyen P, Tran MC, Pham N, Phan H,
+Phillips PPJ
+,
+Cattamanchi A
+,
+Nahid P
+.  PMID: 31151255; PMCID:
+PMC6627302
+.
+View in:
+PubMed
+Mentions:
+2
+Outcomes of empiric treatment for pediatric tuberculosis, Kampala, Uganda, 2010-2015. BMC Public Health. 2019 Apr 29; 19(1):446.
+Wobudeya E,
+Jaganath D
+, Sekadde MP, Nsangi B, Haq H,
+Cattamanchi A
+.  PMID: 31035984; PMCID:
+PMC6489192
+.
+View in:
+PubMed
+Mentions:
+22
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Quality of care for patients evaluated for tuberculosis in the context of Xpert MTB/RIF scale-up. J Clin Tuberc Other Mycobact Dis. 2019 May; 15:100099.
+Farr K, Nalugwa T, Ojok C, Nantale M, Nabwire S, Oyuku D,
+Shete PB
+,
+Han AH
+, Fielding K, Joloba M, Mugabe F, Dowdy DW, Moore D, Davis JL, Katamba A,
+Cattamanchi A
+.  PMID: 31720425; PMCID:
+PMC6830152
+.
+View in:
+PubMed
+Mentions:
+6
+Seasonality of childhood tuberculosis cases in Kampala, Uganda, 2010-2015. PLoS One. 2019; 14(4):e0214555.
+Jaganath D
+, Wobudeya E, Sekadde MP, Nsangi B, Haq H,
+Cattamanchi A
+.  PMID: 30964908; PMCID:
+PMC6456174
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Outlook for tuberculosis elimination in California: An individual-based stochastic model. PLoS One. 2019; 14(4):e0214532.
+Goodell AJ,
+Shete PB
+, Vreman R, McCabe D,
+Porco TC
+, Barry PM, Flood J, Marks SM, Hill A,
+Cattamanchi A
+,
+Kahn JG
+.  PMID: 30964878; PMCID:
+PMC6456190
+.
+View in:
+PubMed
+Mentions:
+16
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+PH
+Public Health
+Point-of-care C-reactive protein and risk of early mortality among adults initiating antiretroviral therapy. AIDS. 2019 04 01; 33(5):895-902.
+Chaisson LH
+, Semitala FC, Asege L, Mwebe S, Katende J, Nakaye M, Andama AO,
+Marquez C
+, Atuhumuza E, Kamya M,
+Cattamanchi A
+,
+Yoon C
+.  PMID: 30649057; PMCID:
+PMC6423982
+.
+View in:
+PubMed
+Mentions:
+8
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Ultrasensitive detection of lipoarabinomannan with plasmonic grating biosensors in clinical samples of HIV negative patients with tuberculosis. PLoS One. 2019; 14(3):e0214161.
+Wood A, Barizuddin S, Darr CM, Mathai CJ, Ball A, Minch K, Somoskovi A, Hamasur B, Connelly JT, Weigl B, Andama A,
+Cattamanchi A
+, Gangopadhyay K, Bok S, Gangopadhyay S.  PMID: 30913250; PMCID:
+PMC6435140
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+CT
+Clinical Trials
+Building a tuberculosis-free world: The Lancet Commission on tuberculosis. Lancet. 2019 Mar 30; 393(10178):1331-1384.
+Reid MJA
+, Arinaminpathy N, Bloom A, Bloom BR, Boehme C, Chaisson R, Chin DP, Churchyard G, Cox H, Ditiu L, Dybul M, Farrar J, Fauci AS, Fekadu E, Fujiwara PI, Hallett TB, Hanson CL, Harrington M, Herbert N,
+Hopewell PC
+, Ikeda C,
+Jamison DT
+, Khan AJ, Koek I, Krishnan N, Motsoaledi A, Pai M, Raviglione MC, Sharman A, Small PM, Swaminathan S, Temesgen Z, Vassall A, Venkatesan N, van Weezenbeek K, Yamey G,
+Agins BD
+, Alexandru S, Andrews JR, Beyeler N, Bivol S, Brigden G,
+Cattamanchi A
+, Cazabon D, Crudu V, Daftary A, Dewan P, Doepel LK, Eisinger RW, Fan V, Fewer S, Furin J, Goldhaber-Fiebert JD, Gomez GB, Graham SM, Gupta D, Kamene M, Khaparde S, Mailu EW, Masini EO, McHugh L, Mitchell E, Moon S, Osberg M, Pande T, Prince L, Rade K, Rao R, Remme M, Seddon JA, Selwyn C,
+Shete P
+, Sachdeva KS, Stallworthy G, Vesga JF, Vilc V,
+Goosby EP
+.  PMID: 30904263.
+View in:
+PubMed
+Mentions:
+183
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Cells
+PH
+Public Health
+Diagnostic accuracy of TB-LAMP for pulmonary tuberculosis: a systematic review and meta-analysis. BMC Infect Dis. 2019 Mar 19; 19(1):268.
+Shete PB
+, Farr K, Strnad L, Gray CM,
+Cattamanchi A
+.  PMID: 30890135; PMCID:
+PMC6425614
+.
+View in:
+PubMed
+Mentions:
+37
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Moving toward Tuberculosis Elimination. Critical Issues for Research in Diagnostics and Therapeutics for Tuberculosis Infection. Am J Respir Crit Care Med. 2019 03 01; 199(5):564-571.
+Keshavjee S, Amanullah F,
+Cattamanchi A
+, Chaisson R, Dobos KM, Fox GJ, Gendelman HE, Gordon R, Hesseling A, Le Van H, Kampmann B, Kana B, Khuller G, Lewinsohn DM, Lewinsohn DA, Lin PL, Lu LL, Maartens G, Owen A, Protopopova M, Rengarajan J, Rubin E, Salgame P, Schurr E, Seddon JA, Swindells S, Tobin DM, Udwadia Z, Walzl G, Srinivasan S, Rustomjee R,
+Nahid P
+.  PMID: 30335466; PMCID:
+PMC6396859
+.
+View in:
+PubMed
+Mentions:
+15
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+PH
+Public Health
+Reply to Parker: Implications of Tuberculosis Sputum Culture Test Sensitivity on Accuracy of Other Diagnostic Modalities. Am J Respir Crit Care Med. 2019 03 01; 199(5):665.
+Yoon C
+, Semitala FC,
+Cattamanchi A
+.  PMID: 30525900; PMCID:
+PMC6396856
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Yield and Efficiency of Novel Intensified Tuberculosis Case-Finding Algorithms for People Living with HIV. Am J Respir Crit Care Med. 2019 03 01; 199(5):643-650.
+Yoon C
+, Semitala FC, Asege L, Katende J, Mwebe S, Andama AO, Atuhumuza E, Nakaye M, Armstrong DT, Dowdy DW,
+McCulloch CE
+, Kamya M,
+Cattamanchi A
+.  PMID: 30192649; PMCID:
+PMC6396864
+.
+View in:
+PubMed
+Mentions:
+27
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+PH
+Public Health
+Identifying Barriers to Physical Activity Among African American Women with Asthma. Cogent Med. 2019; 6(1).
+Nyenhuis SM, Shah N, Ma J, Marquez DX, Wilbur J,
+Cattamanchi A
+, Sharp LK.  PMID: 31754624; PMCID:
+PMC6871513
+.
+View in:
+PubMed
+Mentions:
+9
+Identifying barriers to physical activity among African American women with asthma. Cogent Medicine. 2019 Feb 26; 6(1).
+Nyenhuis NS, Shah SN, Ma MJ, Marquez MD, Wilbur WJ,
+Cattamanchi CA
+, Sharp SL. .
+View in:
+Publisher Site
+Mentions:
+Diagnosis of HIV-Associated Tuberculosis. . 2019 Jan 1; 127-159.
+Kerkhoff KA,
+Cattamanchi CA
+. .
+View in:
+Publisher Site
+Mentions:
+Variation in the observed effect of Xpert MTB/RIF testing for tuberculosis on mortality: A systematic review and analysis of trial design considerations. Wellcome Open Research. 2019 Jan 1; 4:173.
+Ochodo OE, Kalema KN, Schumacher SS, Steingart SK, Young YT, Mallett MS, Deeks DJ, Cobelens CF, Bossuyt BP, Nicol NM,
+Cattamanchi CA
+. .
+View in:
+Publisher Site
+Mentions:
+Diagnostic performance of blood inflammatory markers for tuberculosis screening in people living with HIV. PLoS One. 2018; 13(10):e0206119.
+Farr K,
+Ravindran R
+, Strnad L, Chang E,
+Chaisson LH
+,
+Yoon C
+, Worodria W, Andama A, Ayakaka I, Bbosa Nalwanga P, Byanyima P, Kalema N, Kaswabuli S, Katagira W, Aman KD, Musisi E, Tumwine NW, Sanyu I, Ssebunya R, Davis JL,
+Huang L
+,
+Khan IH
+,
+Cattamanchi A
+.  PMID: 30352099; PMCID:
+PMC6198956
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+PH
+Public Health
+Effectiveness-implementation of COPD case finding and self-management action plans in low- and middle-income countries: global excellence in COPD outcomes (GECo) study protocol. Trials. 2018 Oct 19; 19(1):571.
+Siddharthan T, Pollard SL, Quaderi SA, Mirelman AJ, Cárdenas MK, Kirenga B, Rykiel NA, Miranda JJ, Shrestha L, Chandyo RK,
+Cattamanchi A
+, Michie S, Barber J, Checkley W, Hurst JR, GECo Study Investigators.  PMID: 30340648; PMCID:
+PMC6194571
+.
+View in:
+PubMed
+Mentions:
+25
+Fields:
+Med
+Medicine (General)
+The
+Therapeutics
+Translation:
+Humans
+CT
+Clinical Trials
+Association of Rapid Molecular Testing With Duration of Respiratory Isolation for Patients With Possible Tuberculosis in a US Hospital. JAMA Intern Med. 2018 10 01; 178(10):1380-1388.
+Chaisson LH
+, Duong D,
+Cattamanchi A
+, Roemer M,
+Handley MA
+,
+Schillinger D
+, Sur M, Pham P, Lin MA,
+Goldman LE
+, Quan J, Perez S, Healy M, Higashi J,
+Winston L
+,
+Haller B
+, Luetkemeyer AF, Davis JL.  PMID: 30178007; PMCID:
+PMC6368387
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Int
+Internal Medicine
+Translation:
+Humans
+Cells
+PH
+Public Health
+Quality of care in childhood tuberculosis diagnosis at primary care clinics in Kampala, Uganda. Int J Tuberc Lung Dis. 2018 10 01; 22(10):1196-1202.
+Kizito S, Katamba A,
+Marquez C
+, Turimumahoro P, Ayakaka I, Davis JL,
+Cattamanchi A
+.  PMID: 30236188; PMCID:
+PMC6339686
+.
+View in:
+PubMed
+Mentions:
+11
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+'Something so hard': a mixed-methods study of home sputum collection for tuberculosis contact investigation in Uganda. Int J Tuberc Lung Dis. 2018 10 01; 22(10):1152-1159.
+Armstrong-Hough M, Ggita J, Turimumahoro P, Meyer AJ, Ochom E, Dowdy D,
+Cattamanchi A
+, Katamba A, Davis JL.  PMID: 30236182; PMCID:
+PMC6496950
+.
+View in:
+PubMed
+Mentions:
+22
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+PH
+Public Health
+Whole-genome sequencing and single nucleotide polymorphisms in multidrug-resistant clinical isolates of Mycobacterium tuberculosis from the Philippines. J Glob Antimicrob Resist. 2018 12; 15:239-245.
+Roa MB, Tablizo FA, Morado EKD, Cunanan LF, Uy IDC, Ng KCS, Manalastas-Cantos KG, Reyes JM, Ganchua SKC, Ang CF,
+Kato-Maeda M
+,
+Cattamanchi A
+, Karaoz U, Destura RV, Lluisma AO.  PMID: 30130640.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Ant
+Anti-Infective Agents
+Bac
+Bacteriology
+Mic
+Microbiology
+Translation:
+Humans
+Cells
+Tuberculosis. Emergency Management of Infectious Diseases. 2018 Aug 9; 308-318.
+Blount BR,
+Nahid NP
+,
+Cattamanchi CA
+. .
+View in:
+Publisher Site
+Mentions:
+Patterns of usage and preferences of users for tuberculosis-related text messages and voice calls in Uganda. Int J Tuberc Lung Dis. 2018 05 01; 22(5):530-536.
+Ggita JM, Ojok C, Meyer AJ, Farr K,
+Shete PB
+, Ochom E, Turimumahoro P, Babirye D, Mark D, Dowdy D, Ackerman S, Armstrong-Hough M, Nalugwa T, Ayakaka I, Moore D, Haberer JE,
+Cattamanchi A
+, Katamba A, Davis JL.  PMID: 29663958; PMCID:
+PMC6350252
+.
+View in:
+PubMed
+Mentions:
+19
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Comparison of different treatments for isoniazid-resistant tuberculosis: an individual patient data meta-analysis. Lancet Respir Med. 2018 04; 6(4):265-275.
+Fregonese F, Ahuja SD, Akkerman OW, Arakaki-Sanchez D, Ayakaka I, Baghaei P, Bang D, Bastos M, Benedetti A, Bonnet M,
+Cattamanchi A
+, Cegielski P, Chien JY, Cox H, Dedicoat M, Erkens C, Escalante P, Falzon D, Garcia-Prats AJ, Gegia M, Gillespie SH, Glynn JR, Goldberg S, Griffith D, Jacobson KR, Johnston JC, Jones-López EC, Khan A, Koh WJ, Kritski A, Lan ZY, Lee JH, Li PZ, Maciel EL, Galliez RM, Merle CSC, Munang M, Narendran G, Nguyen VN, Nunn A, Ohkado A, Park JS,
+Phillips PPJ
+, Ponnuraja C, Reves R, Romanowski K, Seung K, Schaaf HS, Skrahina A, Soolingen DV, Tabarsi P, Trajman A, Trieu L, Banurekha VV, Viiklepp P, Wang JY, Yoshiyama T, Menzies D.  PMID: 29595509; PMCID:
+PMC9017096
+.
+View in:
+PubMed
+Mentions:
+49
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Brief Report: "Give Me Some Time": Facilitators of and Barriers to Uptake of Home-Based HIV Testing During Household Contact Investigation for Tuberculosis in Kampala, Uganda. J Acquir Immune Defic Syndr. 2018 04 01; 77(4):400-404.
+Armstrong-Hough M, Ggita J, Ayakaka I, Dowdy D,
+Cattamanchi A
+, Haberer JE, Katamba A, Davis JL.  PMID: 29300218; PMCID:
+PMC5825267
+.
+View in:
+PubMed
+Mentions:
+13
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+PH
+Public Health
+Selecting and Improving Quasi-Experimental Designs in Effectiveness and Implementation Research. Annu Rev Public Health. 2018 04 01; 39:5-25.
+Handley MA
+,
+Lyles CR
+,
+Lyles CR
+,
+McCulloch C
+,
+Cattamanchi A
+.  PMID: 29328873; PMCID:
+PMC8011057
+.
+View in:
+PubMed
+Mentions:
+151
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Unusual Radiographic Presentation of Pneumocystis Pneumonia in a Patient with AIDS. Case Rep Infect Dis. 2017; 2017:3183525.
+Block BL
+, Mehta T,
+Ortiz GM
+, Ferris SP,
+Vu TH
+,
+Huang L
+,
+Cattamanchi A
+.  PMID: 29362681; PMCID:
+PMC5738569
+.
+View in:
+PubMed
+Mentions:
+8
+The sixth vital sign: HIV status assessment and severe illness triage in Uganda. Public Health Action. 2017 Dec 21; 7(4):245-250.
+Cummings MJ, Goldberg E, Mwaka S, Kabajaasi O,
+Vittinghoff E
+, Katamba A,
+Cattamanchi A
+, Kenya-Mugisha N, Davis JL, Jacob ST.  PMID: 29584800; PMCID:
+PMC5753776
+.
+View in:
+PubMed
+Mentions:
+2
+Drop-out from the tuberculosis contact investigation cascade in a routine public health setting in urban Uganda: A prospective, multi-center study. PLoS One. 2017; 12(11):e0187145.
+Armstrong-Hough M, Turimumahoro P, Meyer AJ, Ochom E, Babirye D, Ayakaka I, Mark D, Ggita J,
+Cattamanchi A
+, Dowdy D, Mugabe F,
+Fair E
+, Haberer JE, Katamba A, Davis JL.  PMID: 29108007; PMCID:
+PMC5673209
+.
+View in:
+PubMed
+Mentions:
+39
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+PH
+Public Health
+A complex intervention to improve implementation of World Health Organization guidelines for diagnosis of severe illness in low-income settings: a quasi-experimental study from Uganda. Implement Sci. 2017 11 06; 12(1):126.
+Cummings MJ, Goldberg E, Mwaka S, Kabajaasi O,
+Vittinghoff E
+,
+Cattamanchi A
+, Katamba A, Kenya-Mugisha N, Jacob ST, Davis JL.  PMID: 29110667; PMCID:
+PMC5674818
+.
+View in:
+PubMed
+Mentions:
+17
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Diagnostic accuracy of C-reactive protein for active pulmonary tuberculosis: a meta-analysis. Int J Tuberc Lung Dis. 2017 Sep 01; 21(9):1013-1019.
+Yoon C
+,
+Chaisson LH
+, Patel SM,
+Allen IE
+, Drain PK, Wilson D,
+Cattamanchi A
+.  PMID: 28826451; PMCID:
+PMC5633000
+.
+View in:
+PubMed
+Mentions:
+68
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+PH
+Public Health
+Point-of-care C-reactive protein-based tuberculosis screening for people living with HIV: a diagnostic accuracy study. Lancet Infect Dis. 2017 12; 17(12):1285-1292.
+Yoon C
+, Semitala FC, Atuhumuza E, Katende J, Mwebe S, Asege L, Armstrong DT, Andama AO, Dowdy DW, Davis JL,
+Huang L
+, Kamya M,
+Cattamanchi A
+.  PMID: 28847636; PMCID:
+PMC5705273
+.
+View in:
+PubMed
+Mentions:
+80
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Evaluation of antibody responses to panels of M. tuberculosis antigens as a screening tool for active tuberculosis in Uganda. PLoS One. 2017; 12(8):e0180122.
+Shete PB
+,
+Ravindran R
+, Chang E, Worodria W,
+Chaisson LH
+, Andama A, Davis JL,
+Luciw PA
+,
+Huang L
+,
+Khan IH
+,
+Cattamanchi A
+.  PMID: 28767658; PMCID:
+PMC5540581
+.
+View in:
+PubMed
+Mentions:
+16
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Sputum quality and diagnostic performance of GeneXpert MTB/RIF among smear-negative adults with presumed tuberculosis in Uganda. PLoS One. 2017; 12(7):e0180572.
+Meyer AJ, Atuheire C, Worodria W, Kizito S, Katamba A, Sanyu I, Andama A, Ayakaka I,
+Cattamanchi A
+, Bwanga F,
+Huang L
+, Davis JL.  PMID: 28686705; PMCID:
+PMC5501569
+.
+View in:
+PubMed
+Mentions:
+30
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Feasibility of a streamlined tuberculosis diagnosis and treatment initiation strategy. Int J Tuberc Lung Dis. 2017 07 01; 21(7):746-752.
+Shete PB
+, Nalugwa T, Farr K, Ojok C, Nantale M, Howlett P, Haguma P, Ochom E, Mugabe F, Joloba M,
+Chaisson LH
+, Dowdy DW, Moore D, Davis JL, Katamba A,
+Cattamanchi A
+.  PMID: 28633698; PMCID:
+PMC5479151
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+Proceedings from the 9th annual conference on the science of dissemination and implementation. Implementation Science. 2017 Apr 1; 12(Suppl 1):48.
+Chambers CD, Simpson SL, Neta NG, Schwarz SU, Percy-Laurry PA, Aarons AG, Neta NG, Brownson BR, Vogel VA, Stirman SS, Sherr SK, Sturke SR, Norton NW, Varley VA, Chambers CD, Vinson VC, Klesges KL, Heurtin-Roberts HS, Massoud MM, Kimble KL, Beck BA, Neely NC, Boggs BJ, Nichols NC, Wan WW, Staab SE, Laiteerapong LN, Moise MN, Shah SR, Essock ES, Handley HM, Jones JA, Carruthers CJ, Davidson DK, Peccoralo PL, Sederer SL, Molfenter MT, Scudder SA, Taber-Thomas TS, Schaffner SK, Herschell HA, Woodward WE, Pitcock PJ, Ritchie RM, Kirchner KJ, Moore MJ, Khan KS, Rashid RS, Park PJ, Courvoisier CM, Straus SS, Blonigen BD, Rodriguez RA, Manfredi ML, Nevedal NA, Rosenthal RJ, Smelson SD, Timko TC, Stadnick SN, Regan RJ, Barnett BM, Lau LA, Brookman-Frazee BL, Guerrero GE, Fenwick FK, Kong KY, Aarons AG, Lengnick-Hall LR, Fenwick FK, Henwood HB, Sayer SN, Rosen RC, Orazem OR, Smith SB, Rosen RC, Zimmerman ZL, Lounsbury LD, Rosen RC, Kimerling KR, Trafton TJ, Lindley LS, Bhargava BR, Roberts RH, Gibson GL, Escobar EG, Liu LV, Turk TB, Ragins RA, Kipnis KP, Gruszkowski GA, Kennedy KM, Drobek DE, Turgeman TL, Milicevic MA, Hubert HT, Myaskovsky ML, Tjader TY, Monte MR, Sapnas SK, Ramly RE, Lauver LD, Bartels BC, Elnahal ES, Ippolito IA, Peabody PH, Clancy CC, Cebul CR, Love LT, Einstadter ED, Bolen BS, Watts WB, Yakovchenko YV, Park PA, Lukesh LW, Miller MD, Thornton TD, Drainoni DM, Gifford GA, Smith SS, Kyle KJ, Bauer BM, Eisenberg ED, Liebrecht LC, Barbaresso BM, Kilbourne KA, Park PE, Perez PG, Ostroff OJ, Greene GS, Parchman PM, Austin AB, Larson LE, Ferreri FS, Shea SC, Smith SM, Turner TK, Bacci BJ, Bigham BK, Curran CG, Ferreri FS, Frail FC, Hamata HC, Jankowski JT, Lantaff LW, McGivney MM, Snyder SM, McCullough MM, Gillespie GC, Petrakis PB, Jones JE, Park PA, Lukas LC, Rose RA, Shoemaker SS, Curran CG, Thomas TJ, Teeter TB, Swan SH, Teeter TB, Thomas TJ, Curran CG, Balamurugan BA, Lane-Fall LM, Beidas BR, Di Taranti DL, Buddai BS, Hernandez HE, Watts WJ, Fleisher FL, Barg BF, Miake-Lye MI, Olmos OT, Chuang CE, Rodriguez RH, Kominski KG, Yano YB, Shortell SS, Hook HM, Fleisher FL, Fiks FA, Halkyard HK, Gruver GR, Sykes SE, Vesco VK, Beadle BK, Bulkley BJ, Stoneburner SA, Leo LM, Clark CA, Smith SJ, Smyser SC, Wolf WM, Trivedi TS, Hackett HB, Rao RR, Cole CF, McGonigle MR, Donze DA, Proctor PE, Mathur MA, Sherr SK, Gakidou GE, Gloyd GS, Audet AC, Salato SJ, Vermund VS, Amico AR, Smith SS, Nyirandagijimana NB, Mukasakindi MH, Rusangwa RC, Franke FM, Raviola RG, Cummings CM, Goldberg GE, Mwaka MS, Kabajaasi KO,
+Cattamanchi CA
+, Katamba KA, Jacob JS, Kenya-Mugisha KN, Davis DJ, Reed RJ, Ramaswamy RR, Parry PG, Sax SS, Kaplan KH, Huang HK, Cheng CS, Yee YS, Hoagwood HK, McKay MM, Shelley SD, Ogedegbe OG, Brotman BL, Kislov KR, Humphreys HJ, Harvey HG, Wilson WP, Lieberthal LR, Payton PC, Sarfaty SM, Valko VG, Bolton BR, Lukas LC, Hartmann HC, Mueller MN, Holmes HS, Bokhour BB, Ono OS, Crabtree CB, Gordon GL, Miller MW, Balasubramanian BB, Solberg SL, Cohen CD, McGraw MK, Blatt BA, Pittman PD, McCullough MM, Hartmann HC, Kales KH, Berlowitz BD, Hudson HT, Gillespie GC, Helfrich HC, Finley FE, Garcia GA, Rosen RK, Tami TC, McGeary MD, Pugh PM, Potter PJ, Helfrich HC, Stryczek SK, Au AD, Zeliadt ZS, Sayre SG, Gillespie GC, Leeman LJ, Myers MA, Grant GJ, Wangen WM, Queen QT, Morshed MA, Dodson DE, Tabak TR, Brownson BR, Sheldrick SR, Mackie MT, Hyde HJ, Leslie LL, Yanovitzky YI, Weber WM, Gesualdo GN, Kristensen KT, Stanick SC, Halko HH, Dorsey DC, Powell PB, Weiner WB, Lewis LC, Powell PB, Weiner WB, Stanick SC, Halko HH, Dorsey DC, Lewis LC, Weiner WB, Dorsey DC, Stanick SC, Halko HH, Powell PB, Lewis LC, Stirman SS, Carreno CP, Mallard MK, Masina MT, Monson MC, Swindle ST, Curran CG, Patterson PZ, Whiteside-Mansell WL, Hanson HR, Saunders SB, Schoenwald SS, Moreland MA, Birken BS, Powell PB, Presseau PJ, Miake-Lye MI, Ganz GD, Mittman MB, Delevan DD, Finley FE, Hill HJ, Locatelli LS, Bokhour BB, Fix FG, Solomon SJ, et al. .
+View in:
+Publisher Site
+Mentions:
+Identifying barriers to and facilitators of tuberculosis contact investigation in Kampala, Uganda: a behavioral approach. Implement Sci. 2017 03 09; 12(1):33.
+Ayakaka I,
+Ackerman S
+, Ggita JM, Kajubi P, Dowdy D, Haberer JE,
+Fair E
+,
+Hopewell P
+,
+Handley MA
+,
+Cattamanchi A
+, Katamba A, Davis JL.  PMID: 28274245; PMCID:
+PMC5343292
+.
+View in:
+PubMed
+Mentions:
+94
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Predictors and short-term outcomes of recurrent pulmonary tuberculosis, Uganda: a cohort study. S Afr Respir J. 2017; 23(4):106-112.
+Kalema N,
+Lindan C
+,
+Glidden D
+, Yoo SD, Katamba A, Alfred A, Katagira W, Byanyima P, Musisi E, Kaswabuli S, Ingvar S, Zawedde J, Yoon C, Ayakaka I, Davis JL,
+Huang L
+, Worodria W,
+Cattamanchi A
+.  PMID: 29368752; PMCID:
+PMC5777612
+.
+View in:
+PubMed
+Mentions:
+4
+Treatment of non-cavitary pulmonary tuberculosis with shortened fluoroquinolone-based regimens: a meta-analysis. Int J Tuberc Lung Dis. 2016 11; 20(11):1522-1528.
+Alipanah N,
+Cattamanchi A
+, Menzies R,
+Hopewell PC
+, Chaisson RE,
+Nahid P
+.  PMID: 27776595.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+An Official American Thoracic Society Research Statement: Implementation Science in Pulmonary, Critical Care, and Sleep Medicine. Am J Respir Crit Care Med. 2016 10 15; 194(8):1015-1025.
+Weiss CH, Krishnan JA, Au DH, Bender BG, Carson SS,
+Cattamanchi A
+, Cloutier MM, Cooke CR, Erickson K, George M, Gerald JK, Gerald LB, Goss CH, Gould MK, Hyzy R, Kahn JM, Mittman BS, Mosesón EM, Mularski RA, Parthasarathy S, Patel SR, Rand CS, Redeker NS, Reiss TF, Riekert KA, Rubenfeld GD, Tate JA, Wilson KC, Thomson CC, ATS Ad Hoc Committee on Implementation Science.  PMID: 27739895; PMCID:
+PMC5441016
+.
+View in:
+PubMed
+Mentions:
+40
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Executive Summary: Official American Thoracic Society/Centers for Disease Control and Prevention/Infectious Diseases Society of America Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016 10 01; 63(7):853-67.
+Nahid P
+, Dorman SE, Alipanah N, Barry PM, Brozek JL,
+Cattamanchi A
+,
+Chaisson LH
+, Chaisson RE, Daley CL, Grzemska M, Higashi JM, Ho CS,
+Hopewell PC
+, Keshavjee SA, Lienhardt C, Menzies R, Merrifield C, Narita M, O'Brien R, Peloquin CA,
+Raftery A
+, Saukkonen J, Schaaf HS, Sotgiu G, Starke JR, Migliori GB, Vernon A.  PMID: 27621353; PMCID:
+PMC6366011
+.
+View in:
+PubMed
+Mentions:
+123
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+PH
+Public Health
+Cost-effectiveness of triage testing for facility-based systematic screening of tuberculosis among Ugandan adults. BMJ Glob Health. 2016; 1(2):e000064.
+Murray M,
+Cattamanchi A
+, Denkinger C, Van't Hoog A, Pai M, Dowdy D.  PMID: 28588939; PMCID:
+PMC5321327
+.
+View in:
+PubMed
+Mentions:
+8
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Higher cost of implementing Xpert(®) MTB/RIF in Ugandan peripheral settings: implications for cost-effectiveness. Int J Tuberc Lung Dis. 2016 09; 20(9):1212-8.
+Hsiang E
+, Little KM, Haguma P, Hanrahan CF, Katamba A,
+Cattamanchi A
+, Davis JL, Vassall A, Dowdy D.  PMID: 27510248; PMCID:
+PMC5018405
+.
+View in:
+PubMed
+Mentions:
+30
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Tuberculosis progression rates in U.S. Immigrants following screening with interferon-gamma release assays. BMC Public Health. 2016 08 25; 16(1):875.
+Blount RJ, Tran MC, Everett CK,
+Cattamanchi A
+,
+Metcalfe JZ
+,
+Connor D
+, Miller CR, Grinsdale J, Higashi J,
+Nahid P
+.  PMID: 27558397; PMCID:
+PMC4997768
+.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Cells
+Official American Thoracic Society/Centers for Disease Control and Prevention/Infectious Diseases Society of America Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016 10 01; 63(7):e147-e195.
+Nahid P
+, Dorman SE, Alipanah N, Barry PM, Brozek JL,
+Cattamanchi A
+,
+Chaisson LH
+, Chaisson RE, Daley CL, Grzemska M, Higashi JM, Ho CS,
+Hopewell PC
+, Keshavjee SA, Lienhardt C, Menzies R, Merrifield C, Narita M, O'Brien R, Peloquin CA,
+Raftery A
+, Saukkonen J, Schaaf HS, Sotgiu G, Starke JR, Migliori GB, Vernon A.  PMID: 27516382; PMCID:
+PMC6590850
+.
+View in:
+PubMed
+Mentions:
+562
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+PH
+Public Health
+Serial testing for latent tuberculosis using QuantiFERON-TB Gold In-Tube: A Markov model. Sci Rep. 2016 07 29; 6:30781.
+Moses MW, Zwerling A,
+Cattamanchi A
+, Denkinger CM, Banaei N, Kik SV,
+Metcalfe J
+, Pai M, Dowdy D.  PMID: 27469388; PMCID:
+PMC4965809
+.
+View in:
+PubMed
+Mentions:
+18
+Fields:
+Sci
+Science
+Translation:
+Humans
+PH
+Public Health
+Empiric TB Treatment of Severely Ill Patients With HIV and Presumed Pulmonary TB Improves Survival. J Acquir Immune Defic Syndr. 2016 07 01; 72(3):297-303.
+Katagira W, Walter ND, Den Boon S, Kalema N, Ayakaka I,
+Vittinghoff E
+, Worodria W,
+Cattamanchi A
+,
+Huang L
+, Davis JL.  PMID: 26918546; PMCID:
+PMC5108656
+.
+View in:
+PubMed
+Mentions:
+17
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Implementation of Xpert MTB/RIF in Uganda: Missed Opportunities to Improve Diagnosis of Tuberculosis. Open Forum Infect Dis. 2016 Mar; 3(2):ofw068.
+Hanrahan CF, Haguma P, Ochom E, Kinera I, Cobelens F,
+Cattamanchi A
+, Davis L, Katamba A, Dowdy D.  PMID: 27186589; PMCID:
+PMC4866550
+.
+View in:
+PubMed
+Mentions:
+46
+Strategies for implementing implementation science: a methodological overview. Emerg Med J. 2016 Sep; 33(9):660-4.
+Handley MA
+,
+Gorukanti A
+,
+Cattamanchi A
+.  PMID: 26893401; PMCID:
+PMC8011054
+.
+View in:
+PubMed
+Mentions:
+78
+Fields:
+Eme
+Emergency Medicine
+Translation:
+Humans
+Changing Clinician Behavior When Less Is More. JAMA Intern Med. 2015 Dec; 175(12):1921-2.
+Gonzales R
+,
+Cattamanchi A
+.  PMID: 26457364.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Int
+Internal Medicine
+Translation:
+Humans
+Blood Transcriptional Biomarkers for Active Tuberculosis among Patients in the United States: a Case-Control Study with Systematic Cross-Classifier Evaluation. J Clin Microbiol. 2016 Feb; 54(2):274-82.
+Walter ND, Miller MA, Vasquez J, Weiner M, Chapman A, Engle M, Higgins M, Quinones AM, Rosselli V, Canono E,
+Yoon C
+,
+Cattamanchi A
+, Davis JL, Phang T, Stearman RS, Datta G, Garcia BJ, Daley CL, Strong M, Kechris K, Fingerlin TE, Reves R, Geraci MW.  PMID: 26582831; PMCID:
+PMC4733166
+.
+View in:
+PubMed
+Mentions:
+33
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Cells
+Evaluation of mobile digital light-emitting diode fluorescence microscopy in Hanoi, Viet Nam. Int J Tuberc Lung Dis. 2015 Sep; 19(9):1068-72.
+Chaisson LH
+, Reber C, Phan H, Switz N, Nilsson LM, Myers F, Nhung NV, Luu L, Pham T, Vu C, Nguyen H, Nguyen A, Dinh T,
+Nahid P
+, Fletcher DA,
+Cattamanchi A
+.  PMID: 26260826.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+Pathways and costs of care for patients with tuberculosis symptoms in rural Uganda. Int J Tuberc Lung Dis. 2015 Aug; 19(8):912-7.
+Shete PB
+, Haguma P, Miller CR, Ochom E, Ayakaka I, Davis JL, Dowdy DW,
+Hopewell P
+, Katamba A,
+Cattamanchi A
+.  PMID: 26162356; PMCID:
+PMC6602531
+.
+View in:
+PubMed
+Mentions:
+25
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Investigating Barriers to Tuberculosis Evaluation in Uganda Using Geographic Information Systems. Am J Trop Med Hyg. 2015 Oct; 93(4):733-8.
+Ross JM,
+Cattamanchi A
+, Miller CR, Tatem AJ, Katamba A, Haguma P,
+Handley MA
+, Davis JL.  PMID: 26217044; PMCID:
+PMC4596591
+.
+View in:
+PubMed
+Mentions:
+11
+Fields:
+Tro
+Tropical Medicine
+Translation:
+Humans
+Theory-Informed Interventions to Improve the Quality of Tuberculosis Evaluation at Ugandan Health Centers: A Quasi-Experimental Study. PLoS One. 2015; 10(7):e0132573.
+Chaisson LH
+, Katamba A, Haguma P, Ochom E, Ayakaka I, Mugabe F, Miller C,
+Vittinghoff E
+, Davis JL,
+Handley MA
+,
+Cattamanchi A
+.  PMID: 26172948; PMCID:
+PMC4501843
+.
+View in:
+PubMed
+Mentions:
+19
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Quality of tuberculosis care in India: a systematic review. Int J Tuberc Lung Dis. 2015 Jul; 19(7):751-63.
+Satyanarayana S, Subbaraman R,
+Shete P
+, Gore G, Das J,
+Cattamanchi A
+, Mayer K, Menzies D, Harries AD,
+Hopewell P
+, Pai M.  PMID: 26056098; PMCID:
+PMC4462173
+.
+View in:
+PubMed
+Mentions:
+81
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+In vitro immunomodulation for enhancing T cell-based diagnosis of Mycobacterium tuberculosis infection. Diagn Microbiol Infect Dis. 2015 Sep; 83(1):41-5.
+Slater M, Tran MC, Platt L, Luu LT, Phan HT, Pham PT, Do TB, Nguyen HT, Gaur RL, Parsonnet J,
+Cattamanchi A
+, Luo R,
+Nahid P
+, Banaei N.  PMID: 26081239; PMCID:
+PMC5480369
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Com
+Communicable Diseases
+Mic
+Microbiology
+Translation:
+Humans
+Cells
+A Clinical Predictor Score for 30-Day Mortality among HIV-Infected Adults Hospitalized with Pneumonia in Uganda. PLoS One. 2015; 10(5):e0126591.
+Koss CA
+,
+Jarlsberg LG
+, den Boon S,
+Cattamanchi A
+, Davis JL, Worodria W, Ayakaka I, Sanyu I,
+Huang L
+, International HIV-associated Opportunistic Pneumonias (IHOP) Study.  PMID: 25962069; PMCID:
+PMC4427329
+.
+View in:
+PubMed
+Mentions:
+15
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Impact of mycobacterial culture among HIV-infected adults with presumed TB in Uganda: a prospective cohort study. Public Health Action. 2015 Jun 21; 5(2):106-11.
+Semitala FC,
+Chaisson LH
+, den Boon S, Walter N,
+Cattamanchi A
+, Awor M, Katende J,
+Huang L
+, Joloba M, Albert H, Kamya MR, Davis JL.  PMID: 26400379; PMCID:
+PMC4487479
+.
+View in:
+PubMed
+Mentions:
+1
+Transcriptional Adaptation of Drug-tolerant Mycobacterium tuberculosis During Treatment of Human Tuberculosis. J Infect Dis. 2015 Sep 15; 212(6):990-8.
+Walter ND, Dolganov GM, Garcia BJ, Worodria W, Andama A, Musisi E, Ayakaka I, Van TT, Voskuil MI, de Jong BC,
+Davidson RM
+, Fingerlin TE, Kechris K, Palmer C,
+Nahid P
+, Daley CL, Geraci M,
+Huang L
+,
+Cattamanchi A
+, Strong M, Schoolnik GK, Davis JL.  PMID: 25762787; PMCID:
+PMC4548467
+.
+View in:
+PubMed
+Mentions:
+59
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Tobacco and tuberculosis: could we improve tuberculosis outcomes by helping patients to stop smoking? Eur Respir J. 2015 Mar; 45(3):583-5.
+Zellweger JP,
+Cattamanchi A
+, Sotgiu G.  PMID: 25726531.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+Health worker perspectives on barriers to delivery of routine tuberculosis diagnostic evaluation services in Uganda: a qualitative study to guide clinic-based interventions. BMC Health Serv Res. 2015 Jan 22; 15:10.
+Cattamanchi A
+, Miller CR, Tapley A, Haguma P, Ochom E,
+Ackerman S
+, Davis JL, Katamba A,
+Handley MA
+.  PMID: 25609495; PMCID:
+PMC4307676
+.
+View in:
+PubMed
+Mentions:
+57
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+PH
+Public Health
+Implementing Implementation Science: An Approach for HIV Prevention, Care and Treatment Programs. Curr HIV Res. 2015; 13(3):244-9.
+Lambdin BH
+, Cheng B, Peter T, Mbwambo J, Apollo T, Dunbar M, Udoh IC,
+Cattamanchi A
+, Geng EH,
+Volberding P
+.  PMID: 25986374; PMCID:
+PMC4460284
+.
+View in:
+PubMed
+Mentions:
+35
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+PH
+Public Health
+Identifying multidrug resistance in previously treated tuberculosis patients: a mixed-methods study in Cambodia. Int J Tuberc Lung Dis. 2014 Nov; 18(11):1299-306.
+Royce S, Khann S, Yadav RP, Mao ET,
+Cattamanchi A
+, Sam S,
+Handley MA
+.  PMID: 25299861; PMCID:
+PMC4214146
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+Reproducibility of interferon gamma (IFN-γ) release Assays. A systematic review. Ann Am Thorac Soc. 2014 Oct; 11(8):1267-76.
+Tagmouti S, Slater M, Benedetti A, Kik SV, Banaei N,
+Cattamanchi A
+,
+Metcalfe J
+, Dowdy D, van Zyl Smit R, Dendukuri N, Pai M, Denkinger C.  PMID: 25188809; PMCID:
+PMC5469356
+.
+View in:
+PubMed
+Mentions:
+49
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Assessing the quality of tuberculosis evaluation for children with prolonged cough presenting to routine community health care settings in rural Uganda. PLoS One. 2014; 9(8):e105935.
+Marquez C
+, Davis JL, Katamba A, Haguma P, Ochom E, Ayakaka I,
+Chamie G
+,
+Dorsey G
+, Kamya MR,
+Charlebois E
+,
+Havlir DV
+,
+Cattamanchi A
+.  PMID: 25170875; PMCID:
+PMC4149493
+.
+View in:
+PubMed
+Mentions:
+9
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Impact of GeneXpert MTB/RIF assay on triage of respiratory isolation rooms for inpatients with presumed tuberculosis: a hypothetical trial. Clin Infect Dis. 2014 Nov 15; 59(10):1353-60.
+Chaisson LH
+, Roemer M, Cantu D,
+Haller B
+, Millman AJ,
+Cattamanchi A
+, Davis JL.  PMID: 25091300; PMCID:
+PMC4296131
+.
+View in:
+PubMed
+Mentions:
+24
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+PH
+Public Health
+Impact of GeneXpert MTB/RIF on patients and tuberculosis programs in a low-burden setting. a hypothetical trial. Am J Respir Crit Care Med. 2014 Jun 15; 189(12):1551-9.
+Davis JL, Kawamura LM,
+Chaisson LH
+, Grinsdale J,
+Benhammou J
+, Ho C, Babst A, Banouvong H,
+Metcalfe JZ
+, Pandori M,
+Hopewell PC
+,
+Cattamanchi A
+.  PMID: 24869625; PMCID:
+PMC4226012
+.
+View in:
+PubMed
+Mentions:
+20
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+PH
+Public Health
+The lung microbiome of Ugandan HIV-infected pneumonia patients is compositionally and functionally distinct from that of San Franciscan patients. PLoS One. 2014; 9(4):e95726.
+Iwai S, Huang D, Fong S,
+Jarlsberg LG
+, Worodria W, Yoo S,
+Cattamanchi A
+, Davis JL, Kaswabuli S,
+Segal M
+,
+Huang L
+,
+Lynch SV
+.  PMID: 24752365; PMCID:
+PMC3994144
+.
+View in:
+PubMed
+Mentions:
+41
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Point-of-care C-reactive protein testing to facilitate implementation of isoniazid preventive therapy for people living with HIV. J Acquir Immune Defic Syndr. 2014 Apr 15; 65(5):551-6.
+Yoon C
+, Davis JL,
+Huang L
+, Muzoora C, Byakwaga H, Scibetta C, Bangsberg DR,
+Nahid P
+, Semitala FC,
+Hunt PW
+,
+Martin JN
+,
+Cattamanchi A
+.  PMID: 24346636; PMCID:
+PMC3999220
+.
+View in:
+PubMed
+Mentions:
+20
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Impact of chronic renal failure on anti-tuberculosis treatment outcomes. Int J Tuberc Lung Dis. 2014 Mar; 18(3):352-6.
+Baghaei P, Marjani M, Tabarsi P, Moniri A, Rashidfarrokhi F, Ahmadi F, Nassiri AA, Masjedi MR,
+Velayati AA
+,
+Cattamanchi A
+.  PMID: 24670575.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Procalcitonin predicts mortality in HIV-infected Ugandan adults with lower respiratory tract infections. Respirology. 2014 Apr; 19(3):382-8.
+Tokman S,
+Barnett CF
+,
+Jarlsberg LG
+,
+Taub PR
+, den Boon S, Davis JL,
+Cattamanchi A
+, Worodria W,
+Maisel A
+,
+Huang L
+, International HIV-Associated Opportunistic Pneumonias (IHOP) Study Group.  PMID: 24460728; PMCID:
+PMC4276722
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Gamma interferon release assays for detection of Mycobacterium tuberculosis infection. Clin Microbiol Rev. 2014 Jan; 27(1):3-20.
+Pai M, Denkinger CM, Kik SV, Rangaka MX, Zwerling A, Oxlade O,
+Metcalfe JZ
+,
+Cattamanchi A
+, Dowdy DW, Dheda K, Banaei N.  PMID: 24396134; PMCID:
+PMC3910908
+.
+View in:
+PubMed
+Mentions:
+376
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Cells
+C-reactive protein and tuberculosis screening: a new trick for an old dog? Int J Tuberc Lung Dis. 2013 Dec; 17(12):1656.
+Yoon C
+, Davis JL,
+Cattamanchi A
+.  PMID: 24200285; PMCID:
+PMC3998661
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+PH
+Public Health
+Rapid molecular testing for TB to guide respiratory isolation in the U.S.: a cost-benefit analysis. PLoS One. 2013; 8(11):e79669.
+Millman AJ, Dowdy DW, Miller CR, Brownell R,
+Metcalfe JZ
+,
+Cattamanchi A
+, Davis JL.  PMID: 24278155; PMCID:
+PMC3835836
+.
+View in:
+PubMed
+Mentions:
+18
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+A transcriptional signature for active TB: have we found the needle in the haystack? PLoS Med. 2013 Oct; 10(10):e1001539.
+Cattamanchi A
+, Walter ND,
+Metcalfe JZ
+, Davis JL.  PMID: 24167454; PMCID:
+PMC3805486
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Population-level impact of same-day microscopy and Xpert MTB/RIF for tuberculosis diagnosis in Africa. PLoS One. 2013; 8(8):e70485.
+Dowdy DW, Davis JL, den Boon S, Walter ND, Katamba A,
+Cattamanchi A
+.  PMID: 23950942; PMCID:
+PMC3741313
+.
+View in:
+PubMed
+Mentions:
+18
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Prevalence and outcomes of cryptococcal antigenemia in HIV-seropositive patients hospitalized for suspected tuberculosis in Uganda. J Acquir Immune Defic Syndr. 2013 Jun 01; 63(2):189-94.
+Andama AO, den Boon S, Meya D,
+Cattamanchi A
+, Worodria W, Davis JL, Walter ND, Yoo SD, Kalema N,
+Haller B
+,
+Huang L
+, International HIV-Associated Opportunistic Pneumonias (IHOP) Study.  PMID: 23542636; PMCID:
+PMC3779784
+.
+View in:
+PubMed
+Mentions:
+18
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Animals
+Mobile digital fluorescence microscopy for diagnosis of tuberculosis. J Clin Microbiol. 2013 Jun; 51(6):1774-8.
+Tapley A, Switz N, Reber C, Davis JL, Miller C, Matovu JB, Worodria W,
+Huang L
+, Fletcher DA,
+Cattamanchi A
+.  PMID: 23554191; PMCID:
+PMC3716054
+.
+View in:
+PubMed
+Mentions:
+12
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Sex disparities in tuberculosis suspect evaluation: a cross-sectional analysis in rural Uganda. Int J Tuberc Lung Dis. 2013 Apr; 17(4):480-5.
+Miller CR, Davis JL, Katamba A, Sserwanga A, Kakeeto S, Kizito F,
+Cattamanchi A
+.  PMID: 23485382; PMCID:
+PMC3641887
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+Serologic responses to recombinant Pneumocystis jirovecii major surface glycoprotein among Ugandan patients with respiratory symptoms. PLoS One. 2012; 7(12):e51545.
+Blount RJ,
+Jarlsberg LG
+, Daly KR, Worodria W, Davis JL,
+Cattamanchi A
+, Djawe K, Andama A, Koch J, Walzer PD,
+Huang L
+, International HIV-Associated Opportunistic Pneumonias (IHOP) Study.  PMID: 23284710; PMCID:
+PMC3528778
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Animals
+Cells
+Low prevalence of Pneumocystis pneumonia (PCP) but high prevalence of pneumocystis dihydropteroate synthase (dhps) gene mutations in HIV-infected persons in Uganda. PLoS One. 2012; 7(11):e49991.
+Taylor SM, Meshnick SR, Worodria W, Andama A,
+Cattamanchi A
+, Davis JL, Yoo SD, Byanyima P, Kaswabuli S, Goodman CD,
+Huang L
+, International HIV-associated Opportunistic Pneumonias Study.  PMID: 23166805; PMCID:
+PMC3500344
+.
+View in:
+PubMed
+Mentions:
+20
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Animals
+Cells
+Impact of Xpert MTB/RIF testing on tuberculosis management and outcomes in hospitalized patients in Uganda. PLoS One. 2012; 7(11):e48599.
+Yoon C
+,
+Cattamanchi A
+, Davis JL, Worodria W, den Boon S, Kalema N, Katagira W, Kaswabuli S, Miller C, Andama A, Albert H, Nabeta P, Gray C, Ayakaka I,
+Huang L
+.  PMID: 23139799; PMCID:
+PMC3490868
+.
+View in:
+PubMed
+Mentions:
+52
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+In reply to 'Can LED fluorescence microscopy replace Ziehl-Neelsen microscopy in tuberculosis detection?'. Int J Tuberc Lung Dis. 2012 Nov; 16(11):1558-9.
+Van Deun A,
+Cattamanchi A
+, Davis JL, Ridderhof J.  PMID: 23044451.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Test variability of the QuantiFERON-TB gold in-tube assay in clinical practice. Am J Respir Crit Care Med. 2013 Jan 15; 187(2):206-11.
+Metcalfe JZ
+,
+Cattamanchi A
+,
+McCulloch CE
+, Lew JD, Ha NP, Graviss EA.  PMID: 23103734; PMCID:
+PMC3570654
+.
+View in:
+PubMed
+Mentions:
+77
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Diagnostic accuracy of same-day microscopy versus standard microscopy for pulmonary tuberculosis: a systematic review and meta-analysis. Lancet Infect Dis. 2013 Feb; 13(2):147-54.
+Davis JL,
+Cattamanchi A
+, Cuevas LE,
+Hopewell PC
+, Steingart KR.  PMID: 23099183; PMCID:
+PMC3836432
+.
+View in:
+PubMed
+Mentions:
+63
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Test and treat:  a new standard for smear-positive tuberculosis. J Acquir Immune Defic Syndr. 2012 Sep 01; 61(1):e6-8.
+Davis JL, Dowdy DW, den Boon S, Walter ND, Katamba A,
+Cattamanchi A
+.  PMID: 22918128; PMCID:
+PMC3427531
+.
+View in:
+PubMed
+Mentions:
+12
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Cells
+Oral antimicrobial rinse to reduce mycobacterial culture contamination among tuberculosis suspects in Uganda: a prospective study. PLoS One. 2012; 7(7):e38888.
+Kalema N, Boon SD,
+Cattamanchi A
+, Davis JL, Andama A, Katagira W, Everett C, Walter N, Byanyima P, Kaswabuli S, Worodria W,
+Huang L
+.  PMID: 22808020; PMCID:
+PMC3395623
+.
+View in:
+PubMed
+Mentions:
+11
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Bronchoalveolar lavage enzyme-linked immunospot for diagnosis of smear-negative tuberculosis in HIV-infected patients. PLoS One. 2012; 7(6):e39838.
+Cattamanchi A
+, Ssewenyana I, Nabatanzi R, Miller CR, Den Boon S, Davis JL, Andama A, Worodria W, Yoo SD, Cao H,
+Huang L
+.  PMID: 22745833; PMCID:
+PMC3383728
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Impact of isoniazid resistance-conferring mutations on the clinical presentation of isoniazid monoresistant tuberculosis. PLoS One. 2012; 7(5):e37956.
+Dantes R,
+Metcalfe J
+, Kim E,
+Kato-Maeda M
+,
+Hopewell PC
+, Kawamura M,
+Nahid P
+,
+Cattamanchi A
+.  PMID: 22649569; PMCID:
+PMC3359338
+.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Automated tuberculosis diagnosis using fluorescence images from a mobile microscope. Med Image Comput Comput Assist Interv. 2012; 15(Pt 3):345-52.
+Chang J, Arbeláez P, Switz N, Reber C, Tapley A, Davis JL,
+Cattamanchi A
+, Fletcher D, Malik J.  PMID: 23286149; PMCID:
+PMC3565532
+.
+View in:
+PubMed
+Mentions:
+18
+Fields:
+Dia
+Diagnostic Imaging
+Med
+Medical Informatics
+Translation:
+Humans
+Cells
+Low prevalence of Pneumocystis jirovecii lung colonization in Ugandan HIV-infected patients hospitalized with non-Pneumocystis pneumonia. Diagn Microbiol Infect Dis. 2012 Feb; 72(2):139-43.
+Taylor SM, Meshnick SR, Worodria W, Andama A, Davis JL,
+Cattamanchi A
+, den Boon S, Yoo SD, Goodman CD,
+Huang L
+, International HIV-associated Opportunistic Pneumonias (IHOP) Study.  PMID: 22153850; PMCID:
+PMC3308345
+.
+View in:
+PubMed
+Mentions:
+8
+Fields:
+Com
+Communicable Diseases
+Mic
+Microbiology
+Translation:
+Humans
+Animals
+Interferon-γ release assays for active pulmonary tuberculosis diagnosis in adults in low- and middle-income countries: systematic review and meta-analysis. J Infect Dis. 2011 Nov 15; 204 Suppl 4:S1120-9.
+Metcalfe JZ
+, Everett CK, Steingart KR,
+Cattamanchi A
+,
+Huang L
+,
+Hopewell PC
+, Pai M.  PMID: 21996694; PMCID:
+PMC3192542
+.
+View in:
+PubMed
+Mentions:
+131
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+The role of speciation in positive Lowenstein-Jensen culture isolates from a high tuberculosis burden country. PLoS One. 2011; 6(11):e27017.
+Worodria W, Anderson J,
+Cattamanchi A
+, Davis JL, den Boon S, Andama A, Yoo SD, Joloba M,
+Huang L
+,
+Kato-Maeda M
+.  PMID: 22073241; PMCID:
+PMC3208568
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Chest radiographic findings of pulmonary tuberculosis in severely immunocompromised patients with the human immunodeficiency virus. Br J Radiol. 2012 Jun; 85(1014):e130-9.
+Kisembo HN, Boon SD, Davis JL, Okello R, Worodria W,
+Cattamanchi A
+,
+Huang L
+, Kawooya MG.  PMID: 21976629; PMCID:
+PMC3474111
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Rad
+Radiology
+Translation:
+Humans
+Is scale-up worth it? Challenges in economic analysis of diagnostic tests for tuberculosis. PLoS Med. 2011 Jul; 8(7):e1001063.
+Dowdy DW,
+Cattamanchi A
+, Steingart KR, Pai M.  PMID: 21814496; PMCID:
+PMC3144197
+.
+View in:
+PubMed
+Mentions:
+39
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Cells
+Clinical significance of normal chest radiographs among HIV-seropositive patients with suspected tuberculosis in Uganda. Respirology. 2011 Jul; 16(5):836-41.
+Yoo SD,
+Cattamanchi A
+, Den Boon S, Worodria W, Kisembo H,
+Huang L
+, Davis JL.  PMID: 21518124; PMCID:
+PMC3126910
+.
+View in:
+PubMed
+Mentions:
+11
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Interferon-γ release assays for diagnosis of latent tuberculosis infection: evidence in immune-mediated inflammatory disorders. Curr Opin Rheumatol. 2011 Jul; 23(4):377-84.
+Smith R,
+Cattamanchi A
+, Steingart KR, Denkinger C, Dheda K, Winthrop KL, Pai M.  PMID: 21519268.
+View in:
+PubMed
+Mentions:
+20
+Fields:
+Rhe
+Rheumatology
+Translation:
+Humans
+HIV-associated Pneumocystis pneumonia. Proc Am Thorac Soc. 2011 Jun; 8(3):294-300.
+Huang L
+,
+Cattamanchi A
+, Davis JL, den Boon S, Kovacs J, Meshnick S, Miller RF, Walzer PD, Worodria W, Masur H, International HIV-associated Opportunistic Pneumonias (IHOP) Study, Lung HIV Study.  PMID: 21653531; PMCID:
+PMC3132788
+.
+View in:
+PubMed
+Mentions:
+89
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Animals
+PH
+Public Health
+Evaluating tuberculosis case detection via real-time monitoring of tuberculosis diagnostic services. Am J Respir Crit Care Med. 2011 Aug 01; 184(3):362-7.
+Davis J, Katamba A, Vasquez J, Crawford E, Sserwanga A, Kakeeto S, Kizito F,
+Dorsey G
+, den Boon S,
+Vittinghoff E
+,
+Huang L
+, Adatu F, Kamya MR,
+Hopewell PC
+,
+Cattamanchi A
+.  PMID: 21471088; PMCID:
+PMC3175538
+.
+View in:
+PubMed
+Mentions:
+38
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+PH
+Public Health
+Interferon-gamma release assays for the diagnosis of latent tuberculosis infection in HIV-infected individuals: a systematic review and meta-analysis. J Acquir Immune Defic Syndr. 2011 Mar 01; 56(3):230-8.
+Cattamanchi A
+, Smith R, Steingart KR,
+Metcalfe JZ
+, Date A, Coleman C, Marston BJ,
+Huang L
+,
+Hopewell PC
+, Pai M.  PMID: 21239993; PMCID:
+PMC3383328
+.
+View in:
+PubMed
+Mentions:
+127
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Nucleic acid amplification tests for diagnosis of smear-negative TB in a high HIV-prevalence setting: a prospective cohort study. PLoS One. 2011 Jan 27; 6(1):e16321.
+Davis JL,
+Huang L
+, Worodria W, Masur H,
+Cattamanchi A
+, Huber C, Miller C, Conville PS, Murray P, Kovacs JA.  PMID: 21298001; PMCID:
+PMC3029312
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Causes of early mortality in HIV-infected TB suspects in an East African referral hospital. J Acquir Immune Defic Syndr. 2010 Dec; 55(4):446-50.
+Kyeyune R, den Boon S,
+Cattamanchi A
+, Davis JL, Worodria W, Yoo SD,
+Huang L
+.  PMID: 21105258; PMCID:
+PMC3249444
+.
+View in:
+PubMed
+Mentions:
+51
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Integrated strategies to optimize sputum smear microscopy: a prospective observational study. Am J Respir Crit Care Med. 2011 Feb 15; 183(4):547-51.
+Cattamanchi A
+,
+Huang L
+, Worodria W, den Boon S, Kalema N, Katagira W, Byanyima P, Yoo S, Matovu J,
+Hopewell PC
+, Davis JL.  PMID: 20851925; PMCID:
+PMC3056227
+.
+View in:
+PubMed
+Mentions:
+22
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Determinants of multidrug-resistant tuberculosis clusters, California, USA, 2004-2007. Emerg Infect Dis. 2010 Sep; 16(9):1403-9.
+Metcalfe JZ
+, Kim EY, Lin SY,
+Cattamanchi A
+, Oh P, Flood J,
+Hopewell PC
+,
+Kato-Maeda M
+.  PMID: 20735924; PMCID:
+PMC3294976
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Bronchoscopy is useful for diagnosing smear-negative tuberculosis in HIV-infected patients. Eur Respir J. 2010 Aug; 36(2):446-8.
+Worodria W, Davis JL,
+Cattamanchi A
+, Andama A, den Boon S, Yoo SD,
+Hopewell PC
+,
+Huang L
+.  PMID: 20675782; PMCID:
+PMC2917268
+.
+View in:
+PubMed
+Mentions:
+21
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+The prevalence and clinical course of HIV-associated pulmonary cryptococcosis in Uganda. J Acquir Immune Defic Syndr. 2010 Jul; 54(3):269-74.
+Deok-jong Yoo S, Worodria W, Davis JL,
+Cattamanchi A
+, den Boon S, Kyeyune R, Kisembo H,
+Huang L
+.  PMID: 20150818; PMCID:
+PMC2892206
+.
+View in:
+PubMed
+Mentions:
+18
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Animals
+Does bleach processing increase the accuracy of sputum smear microscopy for diagnosing pulmonary tuberculosis? J Clin Microbiol. 2010 Jul; 48(7):2433-9.
+Cattamanchi A
+, Davis JL, Pai M,
+Huang L
+,
+Hopewell PC
+, Steingart KR.  PMID: 20421442; PMCID:
+PMC2897477
+.
+View in:
+PubMed
+Mentions:
+28
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Clinical and radiographic factors do not accurately diagnose smear-negative tuberculosis in HIV-infected inpatients in Uganda: a cross-sectional study. PLoS One. 2010 Mar 26; 5(3):e9859.
+Davis JL, Worodria W, Kisembo H,
+Metcalfe JZ
+,
+Cattamanchi A
+, Kawooya M, Kyeyune R, den Boon S, Powell K, Okello R, Yoo S,
+Huang L
+.  PMID: 20361038; PMCID:
+PMC2845634
+.
+View in:
+PubMed
+Mentions:
+35
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Cells
+Role of interferon-gamma release assays in the diagnosis of pulmonary tuberculosis in patients with advanced HIV infection. BMC Infect Dis. 2010 Mar 20; 10:75.
+Cattamanchi A
+, Ssewenyana I, Davis JL,
+Huang L
+, Worodria W, den Boon S, Yoo S, Andama A,
+Hopewell PC
+, Cao H.  PMID: 20302657; PMCID:
+PMC2846947
+.
+View in:
+PubMed
+Mentions:
+21
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Evaluation of quantitative IFN-gamma response for risk stratification of active tuberculosis suspects. Am J Respir Crit Care Med. 2010 Jan 01; 181(1):87-93.
+Metcalfe JZ
+,
+Cattamanchi A
+,
+Vittinghoff E
+, Ho C, Grinsdale J,
+Hopewell PC
+, Kawamura LM,
+Nahid P
+.  PMID: 19797760; PMCID:
+PMC2797629
+.
+View in:
+PubMed
+Mentions:
+15
+Fields:
+Cri
+Critical Care
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Sensitivity and specificity of fluorescence microscopy for diagnosing pulmonary tuberculosis in a high HIV prevalence setting. Int J Tuberc Lung Dis. 2009 Sep; 13(9):1130-6.
+Cattamanchi A
+, Davis JL, Worodria W, den Boon S, Yoo S, Matovu J, Kiidha J, Nankya F, Kyeyune R, Byanyima P, Andama A, Joloba M, Osmond DH,
+Hopewell PC
+,
+Huang L
+.  PMID: 19723403; PMCID:
+PMC2754584
+.
+View in:
+PubMed
+Mentions:
+35
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+Modified Giemsa method for confirmation of Pneumocystis pneumonia in low-income countries. BMJ Case Rep. 2009; 2009.
+Andama AO,
+Cattamanchi A
+, Davis JL, den Boon S, Worodria W,
+Huang L
+.  PMID: 21691388; PMCID:
+PMC3028160
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Med
+Medicine (General)
+Sensitivity of direct versus concentrated sputum smear microscopy in HIV-infected patients suspected of having pulmonary tuberculosis. BMC Infect Dis. 2009 May 06; 9:53.
+Cattamanchi A
+, Dowdy DW, Davis JL, Worodria W, Yoo S, Joloba M, Matovu J,
+Hopewell PC
+,
+Huang L
+.  PMID: 19419537; PMCID:
+PMC2690598
+.
+View in:
+PubMed
+Mentions:
+49
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Polymerase chain reaction of secA1 on sputum or oral wash samples for the diagnosis of pulmonary tuberculosis. Clin Infect Dis. 2009 Mar 15; 48(6):725-32.
+Davis JL,
+Huang L
+, Kovacs JA, Masur H, Murray P,
+Havlir DV
+, Worodria WO,
+Charlebois ED
+, Srikantiah P,
+Cattamanchi A
+, Huber C, Shea YR, Chow Y, Fischer SH.  PMID: 19207077; PMCID:
+PMC2657807
+.
+View in:
+PubMed
+Mentions:
+15
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Performance of modified universal sample processing method in a field study in Uganda. J Clin Microbiol. 2009 Feb; 47(2):517-8.
+Chakravorty S, Tyagi JS,
+Cattamanchi A
+, Davis JL, Worodria W, Yoo S,
+Huang L
+.  PMID: 19189927; PMCID:
+PMC2643700
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Clinical characteristics and treatment outcomes of patients with isoniazid-monoresistant tuberculosis. Clin Infect Dis. 2009 Jan 15; 48(2):179-85.
+Cattamanchi A
+, Dantes RB,
+Metcalfe JZ
+,
+Jarlsberg LG
+, Grinsdale J, Kawamura LM, Osmond D,
+Hopewell PC
+,
+Nahid P
+.  PMID: 19086909; PMCID:
+PMC2756509
+.
+View in:
+PubMed
+Mentions:
+67
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+Poor performance of universal sample processing method for diagnosis of pulmonary tuberculosis by smear microscopy and culture in Uganda. J Clin Microbiol. 2008 Oct; 46(10):3325-9.
+Cattamanchi A
+, Davis JL, Worodria W, Yoo S, Matovu J, Kiidha J, Nankya F, Kyeyune R, Andama A, Joloba M, Osmond D, Hopewell P,
+Huang L
+.  PMID: 18701657; PMCID:
+PMC2566132
+.
+View in:
+PubMed
+Mentions:
+15
+Fields:
+Mic
+Microbiology
+Translation:
+Humans
+Detailed analysis of the radiographic presentation of Mycobacterium kansasii lung disease in patients with HIV infection. Chest. 2008 Apr; 133(4):875-80.
+Cattamanchi A
+,
+Nahid P
+, Marras TK, Gotway MB, Lee TJ, Gonzalez LC, Morris A, Webb WR, Osmond DH, Daley CL.  PMID: 18263685.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+Tuberculosis. Emergency Management of Infectious Diseases. 2008 Jan 1; 175-184.
+Cattamanchi CA
+,
+Nahid NP
+. .
+View in:
+Publisher Site
+Mentions:
+A 13-year molecular epidemiological analysis of tuberculosis in San Francisco. Int J Tuberc Lung Dis. 2006 Mar; 10(3):297-304.
+Cattamanchi A
+,
+Hopewell PC
+, Gonzalez LC, Osmond DH, Masae Kawamura L, Daley CL, Jasmer RM.  PMID: 16562710.
+View in:
+PubMed
+Mentions:
+23
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Cells
+Validation of a simplified method for using molecular markers to predict sulfadoxine-pyrimethamine treatment failure in African children with falciparum malaria. Am J Trop Med Hyg. 2003 Sep; 69(3):247-52.
+Kyabayinze D,
+Cattamanchi A
+, Kamya MR,
+Rosenthal PJ
+,
+Dorsey G
+.  PMID: 14628939.
+View in:
+PubMed
+Mentions:
+36
+Fields:
+Tro
+Tropical Medicine
+Translation:
+Humans
+Animals
+PH
+Public Health
+CT
+Clinical Trials
+Distinguishing recrudescence from reinfection in a longitudinal antimalarial drug efficacy study: comparison of results based on genotyping of msp-1, msp-2, and glurp. Am J Trop Med Hyg. 2003 Feb; 68(2):133-9.
+Cattamanchi A
+, Kyabayinze D, Hubbard A,
+Rosenthal PJ
+,
+Dorsey G
+.  PMID: 12641400.
+View in:
+PubMed
+Mentions:
+89
+Fields:
+Tro
+Tropical Medicine
+Translation:
+Humans
+Animals
+Sulfadoxine/pyrimethamine alone or with amodiaquine or artesunate for treatment of uncomplicated malaria: a longitudinal randomised trial. Lancet. 2002 Dec 21-28; 360(9350):2031-8.
+Dorsey G
+, Njama D, Kamya MR,
+Cattamanchi A
+, Kyabayinze D, Staedke SG, Gasasira A,
+Rosenthal PJ
+.  PMID: 12504399.
+View in:
+PubMed
+Mentions:
+43
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Animals
+CT
+Clinical Trials
+This graph shows the total number of publications by year. To see the data as text,
+click here
+.
+This graph shows the total number of publications by year. To return to the graph,
+click here
+.
+This graph shows the number and percent of publications by field.
+            Fields are based on how the National Library of Medicine (NLM) classifies the publications' journals and might not represent the specific topics of the publications.
+            Note that an individual publication can be assigned to more than one field. As a result, the publication counts in this graph might add up to more than the number of publications the person has written.
+            To see the data as text,
+click here
+.
+This graph shows the number and percent of publications by field.
+            Fields are based on how the National Library of Medicine (NLM) classifies the publications' journals and might not represent the specific topics of the publications.
+            Note that an individual publication can be assigned to more than one field. As a result, the publication counts in this graph might add up to more than the number of publications the person has written.
+            To see the data as text,
+click here
+.
+Start with:
+newest
+oldest
+Include:
+line numbers
+double spacing
+all authors
+publication IDs
+Adithya's Networks
+Concepts
+                (494)
+Derived automatically from this person's publications.
+Tuberculosis
+Tuberculosis, Pulmonary
+Mycobacterium tuberculosis
+Sputum
+Antitubercular Agents
+Explore
+_
+Co-Authors
+                (96)
+People in Profiles who have published with this person.
+Jaganath, Devan
+UCSF
+Yoon, Christina
+UCSF
+Shete, Priya
+UCSF
+Nahid, Payam
+UCSF
+Huang, Laurence
+UCSF
+Explore
+_
+Similar People
+                (60)
+People who share similar concepts with this person.
+Nahid, Payam
+UCSF
+Phillips, Patrick
+UCSF
+Savic, Rada
+UCSF
+Kerkhoff, Andrew
+UCSF
+Gupta, Amit
+UCSF
+Explore
+_
+Same Department
+Birkmeyer, Jenna
+Hopewell, Philip
+Hsu, Sarah
+Irby, David
+Riley, Elise
+Search Department
+_
+UCSF Profiles is managed by the UCSF
+Clinical and Translational Science Institute (CTSI)
+, 
+							part of the Clinical and Translational Science Award program funded by the National Center for Advancing 
+							Translational Sciences (Grant Number UL1 TR000004) at the National Institutes of Health (NIH).
+We use cookies to operate our website. We also use cookies to analyze our site’s performance and improve your experience on our site. 
+                            For more information about how we use cookies, please see our
+Website Terms of Use
+.
+							This site is running Profiles RNS version UCSF-v3.1.0-72-gd3069631 on PROFILES-PWEB04
+.
+Home
+Contact us
+Copyright ©
+The Regents of the University of California.

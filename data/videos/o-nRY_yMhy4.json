@@ -1,0 +1,5447 @@
+{
+"id": "o-nRY_yMhy4",
+"title": "CPIPE intervention",
+"captions": "auto-generated",
+"segments": [
+{
+"start": 0,
+"text": "afternoon. Can you hear me okay?"
+},
+{
+"start": 3,
+"text": "Um, I have the honor of introducing Dr."
+},
+{
+"start": 7,
+"text": "Afulani today. Uh, my name is Kim"
+},
+{
+"start": 9,
+"text": "Baltzell and I work up on the third"
+},
+{
+"start": 11,
+"text": "floor with um in maternal neonatal"
+},
+{
+"start": 13,
+"text": "health as well."
+},
+{
+"start": 15,
+"text": "Um, there's a lot to say about Dr."
+},
+{
+"start": 17,
+"text": "Afulani. I cannot say it all or I would"
+},
+{
+"start": 19,
+"text": "take up all of her time to present."
+},
+{
+"start": 22,
+"text": "Uh, but she's an assistant professor in"
+},
+{
+"start": 24,
+"text": "the department of epi and biostats and"
+},
+{
+"start": 27,
+"text": "OBGYN and reproductive sciences. She's"
+},
+{
+"start": 30,
+"text": "affiliated with IGHS and the Bixby"
+},
+{
+"start": 33,
+"text": "Center for Global Reproductive Health."
+},
+{
+"start": 35,
+"text": "Her research focuses on social and"
+},
+{
+"start": 38,
+"text": "health system factors underpinning"
+},
+{
+"start": 40,
+"text": "inequities in reproductive, maternal,"
+},
+{
+"start": 43,
+"text": "neonatal, and child health."
+},
+{
+"start": 45,
+"text": "To this end, Dr. Afulani led the"
+},
+{
+"start": 47,
+"text": "development of a person-centered"
+},
+{
+"start": 48,
+"text": "maternity care scale that is widely used"
+},
+{
+"start": 51,
+"text": "across the globe."
+},
+{
+"start": 52,
+"text": "Today she's going to talk about a"
+},
+{
+"start": 54,
+"text": "specific trial in her role as PI in the"
+},
+{
+"start": 57,
+"text": "person-centered equity lab at UCSF of"
+},
+{
+"start": 59,
+"text": "which she is the PI, so I won't go into"
+},
+{
+"start": 61,
+"text": "that."
+},
+{
+"start": 63,
+"text": "So there's a lot to say, but I won't go"
+},
+{
+"start": 65,
+"text": "into it as I mentioned earlier, but I"
+},
+{
+"start": 67,
+"text": "did ask uh Dr. Dilys Walker, who"
+},
+{
+"start": 69,
+"text": "couldn't be here to introduce her, what"
+},
+{
+"start": 71,
+"text": "she would want you to know about Dr."
+},
+{
+"start": 73,
+"text": "Afulani if she was here introducing her."
+},
+{
+"start": 75,
+"text": "And she said, I would want to highlight"
+},
+{
+"start": 78,
+"text": "her impressive journey from preterm"
+},
+{
+"start": 80,
+"text": "birth initiative fellow to K recipient"
+},
+{
+"start": 83,
+"text": "to R01 recipient and PI in just a few"
+},
+{
+"start": 86,
+"text": "years."
+},
+{
+"start": 87,
+"text": "Most importantly, Dr. Afulani recognizes"
+},
+{
+"start": 90,
+"text": "the importance and has nurtured the"
+},
+{
+"start": 92,
+"text": "relationship with her Kenyan colleagues"
+},
+{
+"start": 94,
+"text": "in a way that is respectful, builds"
+},
+{
+"start": 96,
+"text": "trust, and assures equity."
+},
+{
+"start": 99,
+"text": "She is also unique in having bridged"
+},
+{
+"start": 102,
+"text": "global the global to local gap by"
+},
+{
+"start": 104,
+"text": "bringing her insights and tools to the"
+},
+{
+"start": 106,
+"text": "under and poorly served in California"
+},
+{
+"start": 108,
+"text": "and the US."
+},
+{
+"start": 110,
+"text": "So uh with that, Dr. Afulani uh we"
+},
+{
+"start": 113,
+"text": "welcome you today. Thanks for coming."
+},
+{
+"start": 120,
+"text": "Thank you Kim the very kind"
+},
+{
+"start": 122,
+"text": "introduction."
+},
+{
+"start": 123,
+"text": "Um and thank you all for choosing to be"
+},
+{
+"start": 126,
+"text": "here this afternoon. I'm sure you have"
+},
+{
+"start": 128,
+"text": "many other things you can be doing."
+},
+{
+"start": 130,
+"text": "Um I'm excited to present on our project"
+},
+{
+"start": 134,
+"text": "that we call the caring for providers to"
+},
+{
+"start": 136,
+"text": "improve patient experience intervention."
+},
+{
+"start": 139,
+"text": "C pipe for short. So I'll be using C"
+},
+{
+"start": 141,
+"text": "pipe as I go along."
+},
+{
+"start": 143,
+"text": "And this is one of the projects that I"
+},
+{
+"start": 145,
+"text": "am most excited about because it bridges"
+},
+{
+"start": 149,
+"text": "two of the things I'm very interested"
+},
+{
+"start": 150,
+"text": "in, the experience of the patient and"
+},
+{
+"start": 153,
+"text": "the experience of the provider. I feel"
+},
+{
+"start": 156,
+"text": "like it is um one of those things you"
+},
+{
+"start": 158,
+"text": "say killing um two birds with one stone."
+},
+{
+"start": 161,
+"text": "I'm so really excited to be talking"
+},
+{
+"start": 163,
+"text": "about this today."
+},
+{
+"start": 177,
+"text": "All right."
+},
+{
+"start": 178,
+"text": "So um the format for this presentation"
+},
+{
+"start": 181,
+"text": "is I will spend some time um describing"
+},
+{
+"start": 185,
+"text": "the process towards the development of"
+},
+{
+"start": 187,
+"text": "this intervention, which I think is"
+},
+{
+"start": 189,
+"text": "important in understanding how we came"
+},
+{
+"start": 191,
+"text": "to this particular intervention. And"
+},
+{
+"start": 193,
+"text": "then I'll talk about a pilot that we"
+},
+{
+"start": 195,
+"text": "implemented in Kenya um the last two"
+},
+{
+"start": 198,
+"text": "years. And then end with introducing the"
+},
+{
+"start": 201,
+"text": "trial that we are just about to launch."
+},
+{
+"start": 206,
+"text": "So this is my amazing all female um"
+},
+{
+"start": 209,
+"text": "black woman team um based at UCSF and"
+},
+{
+"start": 213,
+"text": "Kenya um here. This is a collaboration"
+},
+{
+"start": 215,
+"text": "with Kemri um in Kenya, the global"
+},
+{
+"start": 218,
+"text": "program and also with the Migori County"
+},
+{
+"start": 221,
+"text": "Health Directorate."
+},
+{
+"start": 225,
+"text": "So I will use the term person centered"
+},
+{
+"start": 227,
+"text": "maternity care a lot"
+},
+{
+"start": 229,
+"text": "um or PCMC,"
+},
+{
+"start": 232,
+"text": "which refers to care that is responsive,"
+},
+{
+"start": 235,
+"text": "compassionate and respectful."
+},
+{
+"start": 238,
+"text": "Um you might have heard other terms like"
+},
+{
+"start": 240,
+"text": "respectful care, obstetric violence,"
+},
+{
+"start": 242,
+"text": "mistreatment, respect, and abuse. I"
+},
+{
+"start": 245,
+"text": "choose to use person-centered maternity"
+},
+{
+"start": 247,
+"text": "care because I think it's a broader term"
+},
+{
+"start": 249,
+"text": "that captures all of these things, with"
+},
+{
+"start": 251,
+"text": "terms like mistreatment, disrespect, and"
+},
+{
+"start": 253,
+"text": "abuse being on the negative end of the"
+},
+{
+"start": 255,
+"text": "spectrum."
+},
+{
+"start": 256,
+"text": "And I'll spare you the details of why"
+},
+{
+"start": 258,
+"text": "this is important, but we'll start by"
+},
+{
+"start": 260,
+"text": "saying that despite all the evidence we"
+},
+{
+"start": 264,
+"text": "have on um the poor experiences women"
+},
+{
+"start": 267,
+"text": "experience during pregnancy and"
+},
+{
+"start": 269,
+"text": "childbirth, the evidence on how this"
+},
+{
+"start": 271,
+"text": "influences health-seeking behavior,"
+},
+{
+"start": 272,
+"text": "maternal and neonatal outcomes, there's"
+},
+{
+"start": 276,
+"text": "so really very little empirical evidence"
+},
+{
+"start": 278,
+"text": "on the best way or the most effective"
+},
+{
+"start": 280,
+"text": "ways to improve person-centered"
+},
+{
+"start": 282,
+"text": "maternity care. And so that was the"
+},
+{
+"start": 284,
+"text": "motivation for this work, really"
+},
+{
+"start": 287,
+"text": "thinking about how can we improve"
+},
+{
+"start": 289,
+"text": "person-centered maternity care in a way"
+},
+{
+"start": 292,
+"text": "that improves the experiences for all"
+},
+{
+"start": 294,
+"text": "women, but also the experiences of the"
+},
+{
+"start": 297,
+"text": "most vulnerable women."
+},
+{
+"start": 300,
+"text": "In the C-PIPE intervention, we focus on"
+},
+{
+"start": 303,
+"text": "two things, provider stress and bias. We"
+},
+{
+"start": 306,
+"text": "also focus on both the provider"
+},
+{
+"start": 308,
+"text": "experience and the patient experience,"
+},
+{
+"start": 310,
+"text": "and I'll tell you more about why we"
+},
+{
+"start": 312,
+"text": "focus on these as we go along."
+},
+{
+"start": 315,
+"text": "Um the initial work was implemented in"
+},
+{
+"start": 318,
+"text": "Migori County, which is located in"
+},
+{
+"start": 320,
+"text": "Western County, one of the counties with"
+},
+{
+"start": 323,
+"text": "the lowest with the highest maternal"
+},
+{
+"start": 325,
+"text": "mortality."
+},
+{
+"start": 326,
+"text": "And I started working in Migori County"
+},
+{
+"start": 329,
+"text": "as a postdoc with the Preterm Birth"
+},
+{
+"start": 331,
+"text": "Initiative, as Kim mentioned, and I have"
+},
+{
+"start": 335,
+"text": "continued to work in the county for the"
+},
+{
+"start": 337,
+"text": "past almost eight years now."
+},
+{
+"start": 342,
+"text": "So there's a context with C-PIPE study."
+},
+{
+"start": 344,
+"text": "When I started my postdoc here at UCSF,"
+},
+{
+"start": 348,
+"text": "I was very interested in developing a"
+},
+{
+"start": 351,
+"text": "quantitative measure for person-centered"
+},
+{
+"start": 354,
+"text": "maternity care. And we did develop that"
+},
+{
+"start": 357,
+"text": "tool, a tool for measuring"
+},
+{
+"start": 358,
+"text": "person-centered maternity care."
+},
+{
+"start": 361,
+"text": "But I was also interested in the"
+},
+{
+"start": 362,
+"text": "qualitative experiences of women during"
+},
+{
+"start": 364,
+"text": "pregnancy and childbirth."
+},
+{
+"start": 366,
+"text": "And so the initial study that was called"
+},
+{
+"start": 368,
+"text": "the perceived"
+},
+{
+"start": 370,
+"text": "quality of care during childbirth study"
+},
+{
+"start": 372,
+"text": "really focused on understanding"
+},
+{
+"start": 374,
+"text": "experiences of women during childbirth"
+},
+{
+"start": 376,
+"text": "in Makueni County."
+},
+{
+"start": 378,
+"text": "This work led to an interest in better"
+},
+{
+"start": 381,
+"text": "understanding the drivers of poor"
+},
+{
+"start": 383,
+"text": "person-centered maternity care. So women"
+},
+{
+"start": 385,
+"text": "were experiencing poor person-centered"
+},
+{
+"start": 387,
+"text": "maternity care, but what were the"
+},
+{
+"start": 388,
+"text": "factors driving this?"
+},
+{
+"start": 390,
+"text": "And then from that initial work, I"
+},
+{
+"start": 393,
+"text": "identified stress, burnout, bias as key"
+},
+{
+"start": 398,
+"text": "factors."
+},
+{
+"start": 399,
+"text": "And so I developed a K99/R00"
+},
+{
+"start": 402,
+"text": "grant really diving into these two"
+},
+{
+"start": 404,
+"text": "factors to better understand how stress"
+},
+{
+"start": 407,
+"text": "and bias showed up in person-centered"
+},
+{
+"start": 409,
+"text": "maternity care, but really also to"
+},
+{
+"start": 411,
+"text": "understand levels of stress and bias in"
+},
+{
+"start": 413,
+"text": "the county."
+},
+{
+"start": 415,
+"text": "And the K99 led to the R00 phase of the"
+},
+{
+"start": 418,
+"text": "work, which was then developing an"
+},
+{
+"start": 420,
+"text": "intervention to address these factors."
+},
+{
+"start": 423,
+"text": "And we published a lot on this, but I'll"
+},
+{
+"start": 425,
+"text": "go through and give you some quick"
+},
+{
+"start": 426,
+"text": "highlights on the findings from each of"
+},
+{
+"start": 428,
+"text": "these studies and how it led to the"
+},
+{
+"start": 429,
+"text": "final intervention."
+},
+{
+"start": 432,
+"text": "So the PCMC scale was developed as a"
+},
+{
+"start": 434,
+"text": "result of the work in the PQCC study,"
+},
+{
+"start": 437,
+"text": "and based on that scale, we identified"
+},
+{
+"start": 439,
+"text": "various gaps in PCMC with manifestations"
+},
+{
+"start": 443,
+"text": "of disrespect and abuse, but especially"
+},
+{
+"start": 445,
+"text": "poor communication and autonomy and lack"
+},
+{
+"start": 448,
+"text": "of supportive care."
+},
+{
+"start": 450,
+"text": "A key finding from this also was the"
+},
+{
+"start": 452,
+"text": "disparities in PCMC with the poorest,"
+},
+{
+"start": 455,
+"text": "the most vulnerable women being the ones"
+},
+{
+"start": 457,
+"text": "who always or who usually receive"
+},
+{
+"start": 459,
+"text": "the worst forms of care or who receive"
+},
+{
+"start": 461,
+"text": "the poorest person-centered maternity"
+},
+{
+"start": 463,
+"text": "care."
+},
+{
+"start": 466,
+"text": "And then in the next phase, as we kept"
+},
+{
+"start": 468,
+"text": "on thinking about the drivers of poor"
+},
+{
+"start": 470,
+"text": "person-centered care, two things kept"
+},
+{
+"start": 472,
+"text": "coming up, provider burnout. So when you"
+},
+{
+"start": 475,
+"text": "talk to providers about why women were"
+},
+{
+"start": 478,
+"text": "mistreated during childbirth, one of the"
+},
+{
+"start": 480,
+"text": "things that came up was the workload and"
+},
+{
+"start": 482,
+"text": "the burnout. And these are just some"
+},
+{
+"start": 484,
+"text": "quotations I pulled from a paper we did"
+},
+{
+"start": 487,
+"text": "this."
+},
+{
+"start": 488,
+"text": "So one provider talked about maybe you"
+},
+{
+"start": 490,
+"text": "called the doctor, this an emergency."
+},
+{
+"start": 493,
+"text": "He or she comes with some stress from"
+},
+{
+"start": 495,
+"text": "wherever he's come from, and when they"
+},
+{
+"start": 497,
+"text": "come they start to pour the anger on the"
+},
+{
+"start": 499,
+"text": "patients by shouting."
+},
+{
+"start": 502,
+"text": "Another one talked about whenever"
+},
+{
+"start": 504,
+"text": "they're spent out you just find yourself"
+},
+{
+"start": 506,
+"text": "not giving the clients the best care you"
+},
+{
+"start": 508,
+"text": "should."
+},
+{
+"start": 509,
+"text": "You find yourself treating the patients"
+},
+{
+"start": 511,
+"text": "as if they are the cause of the burnout."
+},
+{
+"start": 515,
+"text": "And then when we started looking into"
+},
+{
+"start": 517,
+"text": "why women are treated differently, why"
+},
+{
+"start": 519,
+"text": "are certain groups of women more likely"
+},
+{
+"start": 521,
+"text": "to receive respectful care than others."
+},
+{
+"start": 523,
+"text": "Again the issue of bias comes up and one"
+},
+{
+"start": 526,
+"text": "provider talked about"
+},
+{
+"start": 528,
+"text": "a person who is well off sometimes when"
+},
+{
+"start": 529,
+"text": "they are coming to deliver the other"
+},
+{
+"start": 531,
+"text": "mother comes with one cloth which is"
+},
+{
+"start": 533,
+"text": "torn."
+},
+{
+"start": 534,
+"text": "They are not treated like the mother who"
+},
+{
+"start": 535,
+"text": "has come with blankets and other things."
+},
+{
+"start": 538,
+"text": "Sometimes this mother has not bathed,"
+},
+{
+"start": 540,
+"text": "there's just that humanity. And you feel"
+},
+{
+"start": 543,
+"text": "like this woman they are not treating"
+},
+{
+"start": 544,
+"text": "them equally."
+},
+{
+"start": 546,
+"text": "Another talked about it will be"
+},
+{
+"start": 547,
+"text": "different when you know that somebody is"
+},
+{
+"start": 549,
+"text": "from a high class or is well informed."
+},
+{
+"start": 552,
+"text": "You will find yourself um doing the"
+},
+{
+"start": 554,
+"text": "right thing towards her even when you"
+},
+{
+"start": 556,
+"text": "are straining."
+},
+{
+"start": 558,
+"text": "Because I said that when you have"
+},
+{
+"start": 559,
+"text": "shortage of staff at times you try to"
+},
+{
+"start": 561,
+"text": "run around, but we know that this"
+},
+{
+"start": 563,
+"text": "individual is well informed and so we"
+},
+{
+"start": 566,
+"text": "tend to come back to that room."
+},
+{
+"start": 568,
+"text": "And so these were just initial findings"
+},
+{
+"start": 570,
+"text": "that got me thinking about the issue of"
+},
+{
+"start": 572,
+"text": "burnout and bias and really trying to"
+},
+{
+"start": 575,
+"text": "explore a little more how this"
+},
+{
+"start": 577,
+"text": "contributed to PCNCs."
+},
+{
+"start": 579,
+"text": "And with several other um we conducted"
+},
+{
+"start": 581,
+"text": "interviews with several providers. This"
+},
+{
+"start": 583,
+"text": "was a mixed method study. We came to the"
+},
+{
+"start": 586,
+"text": "conclusion that"
+},
+{
+"start": 588,
+"text": "disrespect and abuse is driven by um a"
+},
+{
+"start": 592,
+"text": "health system and socio-cultural"
+},
+{
+"start": 593,
+"text": "environment that um facilitates it."
+},
+{
+"start": 596,
+"text": "When providers are stressed, are"
+},
+{
+"start": 598,
+"text": "experiencing difficult situations, they"
+},
+{
+"start": 600,
+"text": "resort to disrespect and abuse as a"
+},
+{
+"start": 602,
+"text": "means of gaining compliance."
+},
+{
+"start": 605,
+"text": "And then also that bias drives patterns"
+},
+{
+"start": 608,
+"text": "of abuse. And so in the health system"
+},
+{
+"start": 612,
+"text": "where um"
+},
+{
+"start": 614,
+"text": "or in the cultural system where the"
+},
+{
+"start": 615,
+"text": "poorest tend to be treated poorly anyway"
+},
+{
+"start": 618,
+"text": "in general, providers are just"
+},
+{
+"start": 619,
+"text": "reflecting this in the healthcare"
+},
+{
+"start": 621,
+"text": "system."
+},
+{
+"start": 623,
+"text": "And also like providers are not"
+},
+{
+"start": 624,
+"text": "intentionally mistreating poor women,"
+},
+{
+"start": 628,
+"text": "but they intentionally treat the full of"
+},
+{
+"start": 629,
+"text": "higher social class better."
+},
+{
+"start": 632,
+"text": "Right? So when your default is being"
+},
+{
+"start": 634,
+"text": "disrespectful, but when you meet"
+},
+{
+"start": 636,
+"text": "somebody who challenges that social"
+},
+{
+"start": 638,
+"text": "hierarchy, you pay attention. And when"
+},
+{
+"start": 640,
+"text": "you are conscious about how you are"
+},
+{
+"start": 642,
+"text": "treating people, you are more likely to"
+},
+{
+"start": 644,
+"text": "treat them well."
+},
+{
+"start": 646,
+"text": "And so that led to see pipe one where"
+},
+{
+"start": 648,
+"text": "really we are trying to understand what"
+},
+{
+"start": 650,
+"text": "are the levels of provider stress and"
+},
+{
+"start": 653,
+"text": "burnout in this setting."
+},
+{
+"start": 655,
+"text": "And we documented um high levels of"
+},
+{
+"start": 658,
+"text": "moderate to high stress, low to high"
+},
+{
+"start": 659,
+"text": "burnout."
+},
+{
+"start": 661,
+"text": "Um so about two thirds of providers,"
+},
+{
+"start": 664,
+"text": "actually more than 80% were experiencing"
+},
+{
+"start": 666,
+"text": "some degree of burnout."
+},
+{
+"start": 668,
+"text": "20% were experiencing high burnout,"
+},
+{
+"start": 670,
+"text": "which is considered clinical burnout in"
+},
+{
+"start": 672,
+"text": "the setting."
+},
+{
+"start": 673,
+"text": "We asked questions around some of the"
+},
+{
+"start": 674,
+"text": "factors that might contribute to this,"
+},
+{
+"start": 677,
+"text": "including um disrespect from patients,"
+},
+{
+"start": 680,
+"text": "um from colleagues, and from superiors."
+},
+{
+"start": 683,
+"text": "We had about a third reporting some"
+},
+{
+"start": 685,
+"text": "disrespect from patients in the last"
+},
+{
+"start": 686,
+"text": "year,"
+},
+{
+"start": 687,
+"text": "um disrespect from a colleague, and also"
+},
+{
+"start": 689,
+"text": "about a quarter, actually a third also,"
+},
+{
+"start": 692,
+"text": "reporting disrespect and abuse from a um"
+},
+{
+"start": 694,
+"text": "a superior."
+},
+{
+"start": 697,
+"text": "And then we looked at what are some of"
+},
+{
+"start": 699,
+"text": "those factors that contribute to"
+},
+{
+"start": 700,
+"text": "burnout, high stress in the setting."
+},
+{
+"start": 703,
+"text": "And the um contributing factors are well"
+},
+{
+"start": 706,
+"text": "known. So"
+},
+{
+"start": 707,
+"text": "high workload, lack of supplies and"
+},
+{
+"start": 709,
+"text": "equipment were the um most frequently"
+},
+{
+"start": 712,
+"text": "cited source of um stress and burnout."
+},
+{
+"start": 715,
+"text": "But then other things like the poor"
+},
+{
+"start": 716,
+"text": "salary, the attitudes of patients'"
+},
+{
+"start": 718,
+"text": "family members. And one important one"
+},
+{
+"start": 720,
+"text": "was a preventable death. So the trauma"
+},
+{
+"start": 723,
+"text": "from constantly experiencing deaths that"
+},
+{
+"start": 726,
+"text": "you know could have been um prevented."
+},
+{
+"start": 729,
+"text": "And then also issues around staff"
+},
+{
+"start": 731,
+"text": "turnover, personal issues, um and then"
+},
+{
+"start": 734,
+"text": "mentioned the attitudes of colleagues"
+},
+{
+"start": 735,
+"text": "and superiors. And so just some"
+},
+{
+"start": 737,
+"text": "quotations to illustrate some of these."
+},
+{
+"start": 740,
+"text": "Providers often talked about being the"
+},
+{
+"start": 742,
+"text": "only person on duty on the antenatal"
+},
+{
+"start": 744,
+"text": "ward in the delivery and the postnatal"
+},
+{
+"start": 747,
+"text": "ward."
+},
+{
+"start": 748,
+"text": "So you find in a shift you can be one"
+},
+{
+"start": 751,
+"text": "nurse. You need to attend to MCH and ANC"
+},
+{
+"start": 753,
+"text": "mothers."
+},
+{
+"start": 755,
+"text": "Then probably there's a mother in labor."
+},
+{
+"start": 757,
+"text": "There are those mothers who are in the"
+},
+{
+"start": 758,
+"text": "postnatal ward requiring discharge and"
+},
+{
+"start": 761,
+"text": "you are one person."
+},
+{
+"start": 762,
+"text": "All these departments having one person"
+},
+{
+"start": 765,
+"text": "manning at times can lead to burnout and"
+},
+{
+"start": 767,
+"text": "you end up not giving somebody that"
+},
+{
+"start": 769,
+"text": "respectful care."
+},
+{
+"start": 771,
+"text": "And then they talked about sometimes the"
+},
+{
+"start": 773,
+"text": "problems are simple as reagents."
+},
+{
+"start": 775,
+"text": "Other times they are as big as lack of"
+},
+{
+"start": 778,
+"text": "oxygen."
+},
+{
+"start": 780,
+"text": "And then"
+},
+{
+"start": 781,
+"text": "they talk about experiences where they"
+},
+{
+"start": 783,
+"text": "know that certain deaths could have been"
+},
+{
+"start": 785,
+"text": "prevented."
+},
+{
+"start": 786,
+"text": "So sometimes electricity goes off when a"
+},
+{
+"start": 788,
+"text": "mother has delivered a preterm baby and"
+},
+{
+"start": 791,
+"text": "there is no source of heat. So the baby"
+},
+{
+"start": 793,
+"text": "ends up dying, a death that could have"
+},
+{
+"start": 795,
+"text": "been avoided."
+},
+{
+"start": 797,
+"text": "The sad thing was that despite all of"
+},
+{
+"start": 800,
+"text": "these experiences of stress and burnout,"
+},
+{
+"start": 802,
+"text": "providers had very little support to"
+},
+{
+"start": 805,
+"text": "deal with it."
+},
+{
+"start": 806,
+"text": "So something as basic as have you ever"
+},
+{
+"start": 809,
+"text": "had a stress management training? Over"
+},
+{
+"start": 812,
+"text": "80% of providers said they had never had"
+},
+{
+"start": 814,
+"text": "a stress management training. Over 80%"
+},
+{
+"start": 817,
+"text": "had no access to psychological emotional"
+},
+{
+"start": 819,
+"text": "support if they needed it. And similarly"
+},
+{
+"start": 822,
+"text": "over 80% had no access to peer support,"
+},
+{
+"start": 825,
+"text": "although almost all of them said they"
+},
+{
+"start": 826,
+"text": "would want this when we asked if they"
+},
+{
+"start": 828,
+"text": "were interested in that."
+},
+{
+"start": 830,
+"text": "We also had about two thirds um"
+},
+{
+"start": 833,
+"text": "mentioned they had no access to a mentor"
+},
+{
+"start": 835,
+"text": "in their accountancy. And even those who"
+},
+{
+"start": 838,
+"text": "said they had mentors, these were mostly"
+},
+{
+"start": 840,
+"text": "clinical mentors, not a mentor that you"
+},
+{
+"start": 842,
+"text": "could go and talk about other things"
+},
+{
+"start": 844,
+"text": "with."
+},
+{
+"start": 846,
+"text": "And then we did a deep dive into the"
+},
+{
+"start": 848,
+"text": "issue of bias and how this shows up."
+},
+{
+"start": 852,
+"text": "And we found that providers are"
+},
+{
+"start": 854,
+"text": "attracted to women based on their"
+},
+{
+"start": 855,
+"text": "appearance."
+},
+{
+"start": 857,
+"text": "So if you go to the facility and you're"
+},
+{
+"start": 859,
+"text": "dressed well, providers are more likely"
+},
+{
+"start": 861,
+"text": "to be attracted to you."
+},
+{
+"start": 863,
+"text": "And so one provider talked, maybe the"
+},
+{
+"start": 865,
+"text": "one who is dirty and carelessly dressed,"
+},
+{
+"start": 868,
+"text": "you would just look at her unlike the"
+},
+{
+"start": 870,
+"text": "one who is well kept,"
+},
+{
+"start": 872,
+"text": "clean and well dressed."
+},
+{
+"start": 874,
+"text": "Even if you don't know her but she's"
+},
+{
+"start": 875,
+"text": "well dressed, then you will treat her"
+},
+{
+"start": 878,
+"text": "well."
+},
+{
+"start": 879,
+"text": "Mostly you'll find yourself treating"
+},
+{
+"start": 881,
+"text": "them, not treating them equally. You see"
+},
+{
+"start": 883,
+"text": "the clean one to be special than the"
+},
+{
+"start": 885,
+"text": "other one."
+},
+{
+"start": 887,
+"text": "And then the assumptions of who is more"
+},
+{
+"start": 889,
+"text": "likely to understand and be cooperative."
+},
+{
+"start": 892,
+"text": "So one provider talked about there are"
+},
+{
+"start": 893,
+"text": "patients who are less likely to be"
+},
+{
+"start": 895,
+"text": "cooperative in the sense that"
+},
+{
+"start": 897,
+"text": "they have good understanding."
+},
+{
+"start": 900,
+"text": "And then goes on to talk about it"
+},
+{
+"start": 902,
+"text": "depends on the environment where the"
+},
+{
+"start": 904,
+"text": "client has come from."
+},
+{
+"start": 906,
+"text": "If a client is properly educated, the"
+},
+{
+"start": 908,
+"text": "understanding level is good."
+},
+{
+"start": 910,
+"text": "But the one from the village,"
+},
+{
+"start": 911,
+"text": "understanding level is low. It takes a"
+},
+{
+"start": 914,
+"text": "long time to understand so it will make"
+},
+{
+"start": 916,
+"text": "them not to cooperate well."
+},
+{
+"start": 918,
+"text": "And then finally they talked about"
+},
+{
+"start": 920,
+"text": "because you know that this person knows,"
+},
+{
+"start": 922,
+"text": "you want to try and do what is ideal."
+},
+{
+"start": 925,
+"text": "But when handling someone who doesn't"
+},
+{
+"start": 927,
+"text": "know, you seem not to care. So it does"
+},
+{
+"start": 930,
+"text": "contribute."
+},
+{
+"start": 932,
+"text": "And so these were we classify this as"
+},
+{
+"start": 934,
+"text": "explicit bias because these are things"
+},
+{
+"start": 935,
+"text": "that providers are aware of that it"
+},
+{
+"start": 938,
+"text": "affects their interactions with"
+},
+{
+"start": 940,
+"text": "patients."
+},
+{
+"start": 941,
+"text": "And then we decided to measure implicit"
+},
+{
+"start": 943,
+"text": "bias also."
+},
+{
+"start": 945,
+"text": "We developed an implicit association"
+},
+{
+"start": 947,
+"text": "test based on the one that I'm guessing"
+},
+{
+"start": 949,
+"text": "most of you are familiar with, but"
+},
+{
+"start": 951,
+"text": "really focused on associations between"
+},
+{
+"start": 955,
+"text": "characteristics that providers will"
+},
+{
+"start": 957,
+"text": "consider that of a good patient and a"
+},
+{
+"start": 959,
+"text": "difficult patient and SES"
+},
+{
+"start": 961,
+"text": "characteristics."
+},
+{
+"start": 962,
+"text": "And we found that providers were more"
+},
+{
+"start": 964,
+"text": "likely to associate good patient"
+},
+{
+"start": 967,
+"text": "characteristics with high SES"
+},
+{
+"start": 968,
+"text": "characteristics and difficult patient"
+},
+{
+"start": 970,
+"text": "characteristics with low SES"
+},
+{
+"start": 972,
+"text": "characteristics."
+},
+{
+"start": 974,
+"text": "The interesting thing however was that"
+},
+{
+"start": 976,
+"text": "it didn't mean that providers preferred"
+},
+{
+"start": 978,
+"text": "to care for high SCS patients. In fact,"
+},
+{
+"start": 981,
+"text": "even though they had these associations,"
+},
+{
+"start": 983,
+"text": "implicit associations, they preferred to"
+},
+{
+"start": 985,
+"text": "care for the low SCS patients because"
+},
+{
+"start": 988,
+"text": "they were more likely to do what they"
+},
+{
+"start": 990,
+"text": "were told, less likely to advocate for"
+},
+{
+"start": 992,
+"text": "themselves, and less likely to speak up"
+},
+{
+"start": 995,
+"text": "for themselves."
+},
+{
+"start": 998,
+"text": "So all of this put together, integrating"
+},
+{
+"start": 1001,
+"text": "with the literature, we know there is a"
+},
+{
+"start": 1003,
+"text": "large body of evidence on how burnout"
+},
+{
+"start": 1006,
+"text": "leads to certain patient provider"
+},
+{
+"start": 1007,
+"text": "interactions. Burnout leads to numbing,"
+},
+{
+"start": 1010,
+"text": "leads to reactivity, depersonalization,"
+},
+{
+"start": 1012,
+"text": "and all of that affects patient provider"
+},
+{
+"start": 1014,
+"text": "interactions."
+},
+{
+"start": 1016,
+"text": "Again, I talked about the fact that most"
+},
+{
+"start": 1018,
+"text": "of the disrespect and abuse is reactive"
+},
+{
+"start": 1020,
+"text": "and unconscious."
+},
+{
+"start": 1022,
+"text": "And social psychology literature also"
+},
+{
+"start": 1024,
+"text": "tells us that"
+},
+{
+"start": 1026,
+"text": "deeply felt biases are more likely to"
+},
+{
+"start": 1028,
+"text": "emerge when people are stressed out. So"
+},
+{
+"start": 1031,
+"text": "not surprising that in a stressful work"
+},
+{
+"start": 1033,
+"text": "environment, you see evidence of bias"
+},
+{
+"start": 1036,
+"text": "very strongly."
+},
+{
+"start": 1038,
+"text": "And despite that, um stress bias are"
+},
+{
+"start": 1043,
+"text": "hardly I mean discussed in quality"
+},
+{
+"start": 1045,
+"text": "improvement interventions in this"
+},
+{
+"start": 1047,
+"text": "context. So in the US increasingly"
+},
+{
+"start": 1050,
+"text": "there's a lot of discussion on implicit"
+},
+{
+"start": 1052,
+"text": "bias, um but this implicit bias is not"
+},
+{
+"start": 1055,
+"text": "something we think a lot about in this"
+},
+{
+"start": 1057,
+"text": "context."
+},
+{
+"start": 1060,
+"text": "And so our goal was to design this"
+},
+{
+"start": 1062,
+"text": "intervention to improve PCMC, really"
+},
+{
+"start": 1064,
+"text": "focusing on these two things. We"
+},
+{
+"start": 1066,
+"text": "combined the formative research we had"
+},
+{
+"start": 1068,
+"text": "done with the existing literature with"
+},
+{
+"start": 1070,
+"text": "theory, and then this work was done in"
+},
+{
+"start": 1073,
+"text": "consultation with um key stakeholders in"
+},
+{
+"start": 1075,
+"text": "the county. These were the three"
+},
+{
+"start": 1077,
+"text": "theories that informed the intervention."
+},
+{
+"start": 1080,
+"text": "Um I won't go into this. I'm sure you're"
+},
+{
+"start": 1082,
+"text": "all familiar with um social cognitive"
+},
+{
+"start": 1083,
+"text": "theory, ecological perspective, but"
+},
+{
+"start": 1086,
+"text": "trauma informed system framework also,"
+},
+{
+"start": 1088,
+"text": "which recognizes stress as a source of"
+},
+{
+"start": 1091,
+"text": "trauma to the system, which if not"
+},
+{
+"start": 1093,
+"text": "addressed leads to numbing, reactivity,"
+},
+{
+"start": 1095,
+"text": "and depersonalization."
+},
+{
+"start": 1097,
+"text": "So all of this work led us to the C-PIPE"
+},
+{
+"start": 1100,
+"text": "intervention."
+},
+{
+"start": 1102,
+"text": "Um, C-PIPE intervention has five"
+},
+{
+"start": 1104,
+"text": "strategies: training, peer support,"
+},
+{
+"start": 1106,
+"text": "mentorship, embedded champions, and"
+},
+{
+"start": 1108,
+"text": "leadership engagement."
+},
+{
+"start": 1110,
+"text": "The training delivers um content,"
+},
+{
+"start": 1113,
+"text": "initial content is delivered over two"
+},
+{
+"start": 1115,
+"text": "days. Um, it includes didactic, short"
+},
+{
+"start": 1118,
+"text": "didactic interactive content on"
+},
+{
+"start": 1120,
+"text": "person-centered maternity care, stress"
+},
+{
+"start": 1123,
+"text": "management, implicit bias awareness and"
+},
+{
+"start": 1125,
+"text": "mitigation, dealing with difficult"
+},
+{
+"start": 1128,
+"text": "situations."
+},
+{
+"start": 1129,
+"text": "And all of this integrated into a"
+},
+{
+"start": 1131,
+"text": "simulation, high fidelity simulation, um"
+},
+{
+"start": 1135,
+"text": "a clinical simulation. If you've heard"
+},
+{
+"start": 1137,
+"text": "of Pronto, the Pronto simulation. So"
+},
+{
+"start": 1139,
+"text": "this is integrated into the Pronto"
+},
+{
+"start": 1141,
+"text": "simulation so that as providers learn"
+},
+{
+"start": 1144,
+"text": "about this, they have the opportunity to"
+},
+{
+"start": 1146,
+"text": "practice it while managing a clinical"
+},
+{
+"start": 1149,
+"text": "situation."
+},
+{
+"start": 1150,
+"text": "Also, the two simulations we do here are"
+},
+{
+"start": 1153,
+"text": "on postpartum hemorrhage and neonatal"
+},
+{
+"start": 1155,
+"text": "resuscitation, which are actually"
+},
+{
+"start": 1157,
+"text": "sources of stress to providers also."
+},
+{
+"start": 1159,
+"text": "When identifying the things that stress"
+},
+{
+"start": 1161,
+"text": "them out, having a postpartum hemorrhage"
+},
+{
+"start": 1163,
+"text": "or having a baby come out floppy is"
+},
+{
+"start": 1165,
+"text": "usually a source of stress. So this is"
+},
+{
+"start": 1167,
+"text": "all integrated into that training. The"
+},
+{
+"start": 1170,
+"text": "initial training is followed by monthly"
+},
+{
+"start": 1172,
+"text": "refreshers over a period of five months."
+},
+{
+"start": 1174,
+"text": "And then also we have these"
+},
+{
+"start": 1176,
+"text": "cadre-specific peer groups. So in the"
+},
+{
+"start": 1179,
+"text": "formative work that I didn't go into in"
+},
+{
+"start": 1181,
+"text": "more detail, we asked providers what"
+},
+{
+"start": 1183,
+"text": "kind of peer groups they wanted. Would"
+},
+{
+"start": 1185,
+"text": "you want peer groups that included"
+},
+{
+"start": 1187,
+"text": "people from different cadres in your"
+},
+{
+"start": 1188,
+"text": "facility or people specific to your um"
+},
+{
+"start": 1192,
+"text": "cadre? And that was what they preferred."
+},
+{
+"start": 1194,
+"text": "So you have a group for nurses, you have"
+},
+{
+"start": 1195,
+"text": "a group for the clinical officers and"
+},
+{
+"start": 1197,
+"text": "the doctors, and a group for support"
+},
+{
+"start": 1199,
+"text": "staff."
+},
+{
+"start": 1200,
+"text": "And these peer support groups are an"
+},
+{
+"start": 1201,
+"text": "opportunity to debrief on what is"
+},
+{
+"start": 1203,
+"text": "happening in your unit, but also to"
+},
+{
+"start": 1206,
+"text": "think through some of the issues you're"
+},
+{
+"start": 1207,
+"text": "having and brainstorm solutions on it."
+},
+{
+"start": 1210,
+"text": "And then with the peer support groups,"
+},
+{
+"start": 1212,
+"text": "you are able to take minutes and then"
+},
+{
+"start": 1214,
+"text": "they're able to share that with"
+},
+{
+"start": 1215,
+"text": "leadership in their facility, who then"
+},
+{
+"start": 1217,
+"text": "take it after the next level of"
+},
+{
+"start": 1219,
+"text": "leadership to figure out a way to solve"
+},
+{
+"start": 1221,
+"text": "that. And if we have time, I'll come"
+},
+{
+"start": 1223,
+"text": "back to some of the ways these peer"
+},
+{
+"start": 1224,
+"text": "support groups led to improvements and"
+},
+{
+"start": 1226,
+"text": "addressing some of the sources of"
+},
+{
+"start": 1228,
+"text": "stress."
+},
+{
+"start": 1229,
+"text": "And then we have a one-on-one mentorship"
+},
+{
+"start": 1231,
+"text": "program. And so we asked providers since"
+},
+{
+"start": 1234,
+"text": "they needed mentorship on and since they"
+},
+{
+"start": 1237,
+"text": "could provide mentorship on and matched"
+},
+{
+"start": 1239,
+"text": "providers based on those needs. And this"
+},
+{
+"start": 1241,
+"text": "becomes an a mentee driven relationship"
+},
+{
+"start": 1244,
+"text": "after that. We encourage them to meet"
+},
+{
+"start": 1246,
+"text": "monthly, but really what they do after"
+},
+{
+"start": 1248,
+"text": "that depends on them."
+},
+{
+"start": 1250,
+"text": "And then what we have we have what we"
+},
+{
+"start": 1252,
+"text": "call embedded champions who are leaders"
+},
+{
+"start": 1255,
+"text": "identified within each of the facility"
+},
+{
+"start": 1258,
+"text": "to really drive all of these activities."
+},
+{
+"start": 1260,
+"text": "So the refreshes are delivered by the"
+},
+{
+"start": 1262,
+"text": "embedded champions. After the two-day"
+},
+{
+"start": 1264,
+"text": "training, we provide materials to them"
+},
+{
+"start": 1267,
+"text": "and they do the refreshes in their"
+},
+{
+"start": 1269,
+"text": "facility. They help organize the support"
+},
+{
+"start": 1272,
+"text": "activities in their facility."
+},
+{
+"start": 1274,
+"text": "The final component leadership"
+},
+{
+"start": 1276,
+"text": "engagement really is recognizing that"
+},
+{
+"start": 1279,
+"text": "most of what we do in intervention is"
+},
+{
+"start": 1281,
+"text": "really trying to help providers"
+},
+{
+"start": 1284,
+"text": "deal with stress and burnout"
+},
+{
+"start": 1287,
+"text": "without taking out the sources of stress"
+},
+{
+"start": 1290,
+"text": "and burnout."
+},
+{
+"start": 1291,
+"text": "And so a leadership component is our"
+},
+{
+"start": 1293,
+"text": "approach to deal with that. That we have"
+},
+{
+"start": 1295,
+"text": "a community advisory board that is made"
+},
+{
+"start": 1297,
+"text": "up of leadership across the system in"
+},
+{
+"start": 1299,
+"text": "the county. So it has the county"
+},
+{
+"start": 1301,
+"text": "executive committee member, the county"
+},
+{
+"start": 1303,
+"text": "health director, leadership at the"
+},
+{
+"start": 1304,
+"text": "health facilities who are supposed to"
+},
+{
+"start": 1307,
+"text": "guide on the discussion I mean on the"
+},
+{
+"start": 1308,
+"text": "intervention. But issues identified in"
+},
+{
+"start": 1311,
+"text": "the facility I brought to this meeting."
+},
+{
+"start": 1314,
+"text": "And then they find ways of addressing"
+},
+{
+"start": 1316,
+"text": "them. So an example would be for example"
+},
+{
+"start": 1320,
+"text": "they bring up issues like we don't have"
+},
+{
+"start": 1321,
+"text": "a blood pressure machine on the"
+},
+{
+"start": 1323,
+"text": "maternity ward. We have to go to the"
+},
+{
+"start": 1325,
+"text": "other ward to borrow when we are"
+},
+{
+"start": 1326,
+"text": "monitoring."
+},
+{
+"start": 1327,
+"text": "And things like that they're able to"
+},
+{
+"start": 1328,
+"text": "address. Even things like"
+},
+{
+"start": 1331,
+"text": "we need a"
+},
+{
+"start": 1333,
+"text": "in the maternity ward that the women"
+},
+{
+"start": 1335,
+"text": "should have to go to the unit to"
+},
+{
+"start": 1338,
+"text": "buy for privacy issues. All of those are"
+},
+{
+"start": 1340,
+"text": "brought to the leadership component and"
+},
+{
+"start": 1343,
+"text": "and were able to address many of the"
+},
+{
+"start": 1345,
+"text": "issues that were brought to them."
+},
+{
+"start": 1349,
+"text": "Anyway, so I piloted the intervention"
+},
+{
+"start": 1350,
+"text": "and this what a pilot I want to stress"
+},
+{
+"start": 1352,
+"text": "that really to assess first feasibility,"
+},
+{
+"start": 1356,
+"text": "can we do this? Is this acceptable to"
+},
+{
+"start": 1358,
+"text": "providers? And what are the preliminary"
+},
+{
+"start": 1361,
+"text": "effects?"
+},
+{
+"start": 1362,
+"text": "Um so for evaluating our pilots we used"
+},
+{
+"start": 1364,
+"text": "a pretest posttest non equivalent"
+},
+{
+"start": 1366,
+"text": "control group design. Um the diagram"
+},
+{
+"start": 1369,
+"text": "there is trying to show that we had a"
+},
+{
+"start": 1370,
+"text": "control group and intervention um group"
+},
+{
+"start": 1372,
+"text": "conducted baseline in both groups,"
+},
+{
+"start": 1375,
+"text": "implemented the intervention over a"
+},
+{
+"start": 1377,
+"text": "period of six months in the intervention"
+},
+{
+"start": 1380,
+"text": "um group, conducted our endline and then"
+},
+{
+"start": 1383,
+"text": "we did additional in depth interviews"
+},
+{
+"start": 1385,
+"text": "with providers in the intervention"
+},
+{
+"start": 1387,
+"text": "group. And after the endline we did"
+},
+{
+"start": 1390,
+"text": "provide the training and intervention to"
+},
+{
+"start": 1392,
+"text": "those who are in the control group but"
+},
+{
+"start": 1394,
+"text": "did not collect any additional data"
+},
+{
+"start": 1395,
+"text": "after that."
+},
+{
+"start": 1397,
+"text": "These were the measures we assessed in"
+},
+{
+"start": 1399,
+"text": "this um study um stress and this is bias"
+},
+{
+"start": 1402,
+"text": "knowledge. We measured perceived stress"
+},
+{
+"start": 1404,
+"text": "and burnout and self reported BCNC and"
+},
+{
+"start": 1408,
+"text": "then explicit and implicit bias."
+},
+{
+"start": 1411,
+"text": "For the in depth interviews we probed on"
+},
+{
+"start": 1413,
+"text": "their experiences with the intervention,"
+},
+{
+"start": 1415,
+"text": "how they were applying it and also"
+},
+{
+"start": 1418,
+"text": "things around um successes um"
+},
+{
+"start": 1420,
+"text": "challenges."
+},
+{
+"start": 1422,
+"text": "Visual analysis descriptive um we did"
+},
+{
+"start": 1425,
+"text": "some psychometric analysis I won't go"
+},
+{
+"start": 1426,
+"text": "into here um looked at bivariate"
+},
+{
+"start": 1429,
+"text": "multivariate and difference in"
+},
+{
+"start": 1430,
+"text": "difference analysis and then we used um"
+},
+{
+"start": 1433,
+"text": "a coding thematic analysis for the"
+},
+{
+"start": 1434,
+"text": "qualitative data."
+},
+{
+"start": 1436,
+"text": "Um just want to highlight most of the"
+},
+{
+"start": 1438,
+"text": "participants. So we had um"
+},
+{
+"start": 1442,
+"text": "so we we trained over 60 providers in"
+},
+{
+"start": 1444,
+"text": "the initial intervention but not"
+},
+{
+"start": 1446,
+"text": "everyone was part of the study. So for"
+},
+{
+"start": 1448,
+"text": "the study we had 42 providers. At the"
+},
+{
+"start": 1451,
+"text": "end we had complete data for 40"
+},
+{
+"start": 1453,
+"text": "providers that I'm describing here. Um"
+},
+{
+"start": 1455,
+"text": "and then we had data from 40 providers"
+},
+{
+"start": 1458,
+"text": "in the control group. Most of the"
+},
+{
+"start": 1460,
+"text": "providers here were female so um most"
+},
+{
+"start": 1463,
+"text": "were in the 31 to 40 year old group."
+},
+{
+"start": 1466,
+"text": "Most were married nurse midwives and had"
+},
+{
+"start": 1469,
+"text": "worked for less than 10 years. And there"
+},
+{
+"start": 1471,
+"text": "weren't very significant differences"
+},
+{
+"start": 1473,
+"text": "between the two groups at baseline,"
+},
+{
+"start": 1475,
+"text": "except for marital status that was"
+},
+{
+"start": 1477,
+"text": "different for the two groups."
+},
+{
+"start": 1479,
+"text": "And then just wanted to highlight the"
+},
+{
+"start": 1481,
+"text": "thing about training on stress, implicit"
+},
+{
+"start": 1484,
+"text": "bias, and unconscious bias. So less than"
+},
+{
+"start": 1487,
+"text": "3% in both groups, like those"
+},
+{
+"start": 1490,
+"text": "participating in the intervention,"
+},
+{
+"start": 1491,
+"text": "reported any formal training on stress"
+},
+{
+"start": 1493,
+"text": "management. You had 25% reporting in the"
+},
+{
+"start": 1496,
+"text": "control group reporting some training on"
+},
+{
+"start": 1498,
+"text": "unconscious bias, and then 15% training"
+},
+{
+"start": 1501,
+"text": "in the"
+},
+{
+"start": 1503,
+"text": "on both of these in the intervention"
+},
+{
+"start": 1506,
+"text": "group. So really from the onset, there"
+},
+{
+"start": 1508,
+"text": "was very little exposure to this type of"
+},
+{
+"start": 1510,
+"text": "training."
+},
+{
+"start": 1513,
+"text": "I'll summarize the quantitative results."
+},
+{
+"start": 1515,
+"text": "So at end line, we saw statistically"
+},
+{
+"start": 1517,
+"text": "significant changes from baseline in the"
+},
+{
+"start": 1519,
+"text": "intervention group."
+},
+{
+"start": 1520,
+"text": "So increases in stress and bias"
+},
+{
+"start": 1522,
+"text": "knowledge scores. There was a decrease"
+},
+{
+"start": 1524,
+"text": "in both perceived stress and burnout,"
+},
+{
+"start": 1527,
+"text": "decrease in explicit bias scores,"
+},
+{
+"start": 1529,
+"text": "increase in self-reported PCMC. And then"
+},
+{
+"start": 1532,
+"text": "for the control group, there were no"
+},
+{
+"start": 1533,
+"text": "significant differences or much smaller"
+},
+{
+"start": 1535,
+"text": "differences. One exception was for"
+},
+{
+"start": 1537,
+"text": "implicit bias that I'll talk to."
+},
+{
+"start": 1540,
+"text": "This is a busy slide, but just showing"
+},
+{
+"start": 1542,
+"text": "that in multivariate analysis when we"
+},
+{
+"start": 1544,
+"text": "controlled for baseline characteristics,"
+},
+{
+"start": 1546,
+"text": "the differences remained significant."
+},
+{
+"start": 1549,
+"text": "One interesting thing was for we used"
+},
+{
+"start": 1551,
+"text": "implicit association test, and one"
+},
+{
+"start": 1553,
+"text": "interesting thing we found was that"
+},
+{
+"start": 1554,
+"text": "there was no change in the implicit"
+},
+{
+"start": 1557,
+"text": "association test scores for the"
+},
+{
+"start": 1558,
+"text": "intervention group. But there was a"
+},
+{
+"start": 1560,
+"text": "change in the control group. And we have"
+},
+{
+"start": 1564,
+"text": "come to learn that"
+},
+{
+"start": 1566,
+"text": "the IAT has low test-retest reliability,"
+},
+{
+"start": 1569,
+"text": "and so it's not a good measure for"
+},
+{
+"start": 1571,
+"text": "evaluating interventions. So we're not"
+},
+{
+"start": 1574,
+"text": "using it going forward in the trial. But"
+},
+{
+"start": 1576,
+"text": "the other"
+},
+{
+"start": 1578,
+"text": "the other outcomes changed in the"
+},
+{
+"start": 1580,
+"text": "direction that we were expecting."
+},
+{
+"start": 1584,
+"text": "Difference in difference analysis."
+},
+{
+"start": 1587,
+"text": "So the intervention accounted for about"
+},
+{
+"start": 1589,
+"text": "a third up to 80%"
+},
+{
+"start": 1591,
+"text": "of many of the effects. Only the"
+},
+{
+"start": 1593,
+"text": "implicit knowledge"
+},
+{
+"start": 1595,
+"text": "changed right was statistically"
+},
+{
+"start": 1597,
+"text": "significant."
+},
+{
+"start": 1600,
+"text": "So this is the interesting part of it"
+},
+{
+"start": 1602,
+"text": "for me, the qualitative data."
+},
+{
+"start": 1605,
+"text": "So we analyzed the qualitative data. We"
+},
+{
+"start": 1607,
+"text": "identified teams that align with our"
+},
+{
+"start": 1609,
+"text": "theory of change, so the social"
+},
+{
+"start": 1611,
+"text": "cognitive theory, the ecological"
+},
+{
+"start": 1612,
+"text": "perspective."
+},
+{
+"start": 1614,
+"text": "So at the individual level, providers"
+},
+{
+"start": 1617,
+"text": "credited the intervention for increasing"
+},
+{
+"start": 1619,
+"text": "their knowledge"
+},
+{
+"start": 1620,
+"text": "and competency in stress management, in"
+},
+{
+"start": 1623,
+"text": "bias mitigation, and they talked about"
+},
+{
+"start": 1625,
+"text": "how that increased their confidence as"
+},
+{
+"start": 1627,
+"text": "well as their attitudes and behaviors,"
+},
+{
+"start": 1630,
+"text": "resulting in positive impacts on their"
+},
+{
+"start": 1633,
+"text": "own personal well-being experience of as"
+},
+{
+"start": 1635,
+"text": "providers, but also on their"
+},
+{
+"start": 1638,
+"text": "patients. So there was improved"
+},
+{
+"start": 1640,
+"text": "provider-provider interactions leading"
+},
+{
+"start": 1642,
+"text": "to supportive work environments, but"
+},
+{
+"start": 1644,
+"text": "also improved patient-provider"
+},
+{
+"start": 1646,
+"text": "interactions leading to improved PCMC."
+},
+{
+"start": 1649,
+"text": "And then there was increased"
+},
+{
+"start": 1650,
+"text": "accountability at the institutional"
+},
+{
+"start": 1651,
+"text": "level leading to a culture change. And"
+},
+{
+"start": 1654,
+"text": "finally, there was collective action and"
+},
+{
+"start": 1656,
+"text": "advocacy among providers to advocate to"
+},
+{
+"start": 1659,
+"text": "address the sources of change. So just"
+},
+{
+"start": 1661,
+"text": "some quotations to highlight some of"
+},
+{
+"start": 1663,
+"text": "that. One provider noted,"
+},
+{
+"start": 1665,
+"text": "I now know how to calm down."
+},
+{
+"start": 1668,
+"text": "I'm not the bitter nurse I was before."
+},
+{
+"start": 1671,
+"text": "I know how to cope with the stresses"
+},
+{
+"start": 1672,
+"text": "that we are going through in the"
+},
+{
+"start": 1673,
+"text": "maternity. I can handle difficult cases."
+},
+{
+"start": 1677,
+"text": "The way I used to freeze when I got"
+},
+{
+"start": 1679,
+"text": "emergencies, I no longer freeze. I"
+},
+{
+"start": 1682,
+"text": "breathe in and out, then I quickly do"
+},
+{
+"start": 1684,
+"text": "what is expected of me."
+},
+{
+"start": 1686,
+"text": "Another one talked about, before we"
+},
+{
+"start": 1688,
+"text": "attended this training, we had"
+},
+{
+"start": 1689,
+"text": "discrimination."
+},
+{
+"start": 1691,
+"text": "When we looked at an individual, like"
+},
+{
+"start": 1692,
+"text": "maybe this is a nurse or even a doctor,"
+},
+{
+"start": 1695,
+"text": "we want to give them the best attention"
+},
+{
+"start": 1697,
+"text": "compared to the other class of mothers"
+},
+{
+"start": 1699,
+"text": "who are dirty without anything."
+},
+{
+"start": 1701,
+"text": "At least now we can give them equal"
+},
+{
+"start": 1703,
+"text": "service with no discrimination."
+},
+{
+"start": 1705,
+"text": "If everybody can debt to the seminar, we"
+},
+{
+"start": 1707,
+"text": "can change like me."
+},
+{
+"start": 1709,
+"text": "Ever since I went for the training, I I"
+},
+{
+"start": 1713,
+"text": "And another talked sharing my stresses"
+},
+{
+"start": 1715,
+"text": "with my colleagues now made me to enjoy"
+},
+{
+"start": 1718,
+"text": "coming to work."
+},
+{
+"start": 1719,
+"text": "And my anger towards patients was also"
+},
+{
+"start": 1721,
+"text": "dealt with."
+},
+{
+"start": 1723,
+"text": "Before I could shout at the mothers so"
+},
+{
+"start": 1724,
+"text": "much in the maternity without bothering"
+},
+{
+"start": 1727,
+"text": "that the mothers are in pain and that is"
+},
+{
+"start": 1729,
+"text": "why maybe they are not cooperating."
+},
+{
+"start": 1732,
+"text": "Nowadays it's not easy to find me"
+},
+{
+"start": 1733,
+"text": "shouting at them. I no longer insult the"
+},
+{
+"start": 1736,
+"text": "mothers."
+},
+{
+"start": 1738,
+"text": "And then some quotes on the"
+},
+{
+"start": 1739,
+"text": "interpersonal level on how it improved"
+},
+{
+"start": 1741,
+"text": "their interactions. Providers talked"
+},
+{
+"start": 1743,
+"text": "about how the change in their facility"
+},
+{
+"start": 1745,
+"text": "has been noticed in the community around"
+},
+{
+"start": 1747,
+"text": "them. So it said that's come to a point"
+},
+{
+"start": 1749,
+"text": "where community are starting to say that"
+},
+{
+"start": 1751,
+"text": "Kihancha is good. So they no longer go"
+},
+{
+"start": 1754,
+"text": "to private facilities. They are saying"
+},
+{
+"start": 1756,
+"text": "that here we are treated well. Nobody is"
+},
+{
+"start": 1758,
+"text": "becoming rough with you."
+},
+{
+"start": 1760,
+"text": "And then another one talked about"
+},
+{
+"start": 1762,
+"text": "previously we the providers never had"
+},
+{
+"start": 1764,
+"text": "time to laugh."
+},
+{
+"start": 1766,
+"text": "But after the training when we were"
+},
+{
+"start": 1767,
+"text": "going on with our refresher we vent our"
+},
+{
+"start": 1770,
+"text": "stresses and share our experiences and"
+},
+{
+"start": 1773,
+"text": "you feel good about your work. It's made"
+},
+{
+"start": 1775,
+"text": "me more open to my colleagues."
+},
+{
+"start": 1778,
+"text": "And then finally on increased"
+},
+{
+"start": 1780,
+"text": "accountability providers talked about"
+},
+{
+"start": 1782,
+"text": "how they were reminding themselves when"
+},
+{
+"start": 1785,
+"text": "they saw that another provider was"
+},
+{
+"start": 1786,
+"text": "treating a patient in a biased way."
+},
+{
+"start": 1789,
+"text": "So the training on conscious bias, the"
+},
+{
+"start": 1790,
+"text": "way somebody appeared, you could tell"
+},
+{
+"start": 1792,
+"text": "somebody based on um how they look. But"
+},
+{
+"start": 1795,
+"text": "now that everybody is trained when"
+},
+{
+"start": 1797,
+"text": "unconscious bias comes up your"
+},
+{
+"start": 1799,
+"text": "colleagues are able to remind you of the"
+},
+{
+"start": 1801,
+"text": "unconscious bias training and then you"
+},
+{
+"start": 1804,
+"text": "get back to your conscious self. You"
+},
+{
+"start": 1805,
+"text": "think that I should treat everybody the"
+},
+{
+"start": 1807,
+"text": "same. The training has really helped."
+},
+{
+"start": 1811,
+"text": "And finally on advocacy that if it was"
+},
+{
+"start": 1812,
+"text": "not for us setting with the peer support"
+},
+{
+"start": 1814,
+"text": "meetings, putting pressure on our"
+},
+{
+"start": 1816,
+"text": "nursing officers as a team, this is also"
+},
+{
+"start": 1818,
+"text": "putting pressure on the top leadership,"
+},
+{
+"start": 1820,
+"text": "we saw miracles happen. Essential"
+},
+{
+"start": 1822,
+"text": "commodities we have complained about"
+},
+{
+"start": 1824,
+"text": "them for a long time. Nothing was done"
+},
+{
+"start": 1827,
+"text": "until you came in."
+},
+{
+"start": 1829,
+"text": "So really to summarize this um we think"
+},
+{
+"start": 1833,
+"text": "that the intervention had an effect as a"
+},
+{
+"start": 1835,
+"text": "result of a synergistic effect of the"
+},
+{
+"start": 1837,
+"text": "different components of the"
+},
+{
+"start": 1839,
+"text": "intervention."
+},
+{
+"start": 1840,
+"text": "The findings were what we expected. It"
+},
+{
+"start": 1842,
+"text": "aligned with our theory of change except"
+},
+{
+"start": 1844,
+"text": "for the implicit bias which we"
+},
+{
+"start": 1846,
+"text": "acknowledge was more of a measurement um"
+},
+{
+"start": 1848,
+"text": "problem."
+},
+{
+"start": 1849,
+"text": "There are limitations. These are all"
+},
+{
+"start": 1851,
+"text": "self-reported from the providers"
+},
+{
+"start": 1853,
+"text": "themselves. We did not include patients"
+},
+{
+"start": 1856,
+"text": "in this um study. But really this is the"
+},
+{
+"start": 1858,
+"text": "first study to show the effect of such"
+},
+{
+"start": 1860,
+"text": "an integrated provider training um"
+},
+{
+"start": 1862,
+"text": "integrating stress, bias, also and"
+},
+{
+"start": 1865,
+"text": "person-centered care, quality of care."
+},
+{
+"start": 1869,
+"text": "And we found that it's acceptable, it's"
+},
+{
+"start": 1871,
+"text": "effective, but there are limitations."
+},
+{
+"start": 1873,
+"text": "And so we need to generate more robust"
+},
+{
+"start": 1875,
+"text": "effectiveness measure I mean data in a"
+},
+{
+"start": 1878,
+"text": "larger sample. And because we're"
+},
+{
+"start": 1880,
+"text": "interested in person-centered maternity"
+},
+{
+"start": 1882,
+"text": "care, we need to hear from the women"
+},
+{
+"start": 1883,
+"text": "themselves to see how things change in"
+},
+{
+"start": 1886,
+"text": "the facility. And that brings us to the"
+},
+{
+"start": 1889,
+"text": "C PIPE trial. And how am I doing on"
+},
+{
+"start": 1891,
+"text": "time? I can use 5 minutes to finish on"
+},
+{
+"start": 1894,
+"text": "this or we can take questions on"
+},
+{
+"start": 1897,
+"text": "the first part to find that general"
+},
+{
+"start": 1898,
+"text": "trial."
+},
+{
+"start": 1899,
+"text": "Yeah, another 5 minutes is fine."
+},
+{
+"start": 1900,
+"text": "Okay."
+},
+{
+"start": 1902,
+"text": "So in the C PIPE study we are really"
+},
+{
+"start": 1904,
+"text": "focused on assessing the effectiveness"
+},
+{
+"start": 1906,
+"text": "of the intervention on person-centered"
+},
+{
+"start": 1908,
+"text": "maternity care measured from the"
+},
+{
+"start": 1911,
+"text": "perspective of mothers who received care"
+},
+{
+"start": 1913,
+"text": "in the facility. And our second aim is"
+},
+{
+"start": 1915,
+"text": "looking at mechanism of I mean impact"
+},
+{
+"start": 1918,
+"text": "where we're measuring the same outcome"
+},
+{
+"start": 1919,
+"text": "we measured in the initial trial."
+},
+{
+"start": 1922,
+"text": "And this time we'll be looking at some"
+},
+{
+"start": 1924,
+"text": "distal effects also, some of the things"
+},
+{
+"start": 1926,
+"text": "we expect to change if you have improved"
+},
+{
+"start": 1928,
+"text": "person-centered maternity care. I'll"
+},
+{
+"start": 1930,
+"text": "show some of that."
+},
+{
+"start": 1932,
+"text": "We are now expanding to an adjacent"
+},
+{
+"start": 1935,
+"text": "county in Kenya which is Homa Bay"
+},
+{
+"start": 1937,
+"text": "County, but also to Ghana. So the trial"
+},
+{
+"start": 1941,
+"text": "will be done in Kenya and Ghana in two"
+},
+{
+"start": 1943,
+"text": "regions in Ghana, two regions in uh I"
+},
+{
+"start": 1945,
+"text": "mean two counties in Kenya."
+},
+{
+"start": 1947,
+"text": "Our investigator team has also expanded."
+},
+{
+"start": 1950,
+"text": "You might see some names that you are uh"
+},
+{
+"start": 1953,
+"text": "familiar with appear this in in addition"
+},
+{
+"start": 1956,
+"text": "to our um staff who are the same group"
+},
+{
+"start": 1959,
+"text": "of people continuing with us."
+},
+{
+"start": 1961,
+"text": "It's going to be a cluster randomized"
+},
+{
+"start": 1963,
+"text": "control trial in 40 facilities across"
+},
+{
+"start": 1966,
+"text": "the two counties. And the design is very"
+},
+{
+"start": 1969,
+"text": "similar to what we had except that this"
+},
+{
+"start": 1971,
+"text": "time we are randomizing the facilities"
+},
+{
+"start": 1974,
+"text": "to start off. And then we have"
+},
+{
+"start": 1977,
+"text": "a gap between the what we had as end"
+},
+{
+"start": 1980,
+"text": "line before is now a midline. And then"
+},
+{
+"start": 1983,
+"text": "we'll have a period where we're trying"
+},
+{
+"start": 1984,
+"text": "to assess some sustainability and"
+},
+{
+"start": 1986,
+"text": "collecting data 12 months following."
+},
+{
+"start": 1990,
+"text": "We'll be following 412 workers"
+},
+{
+"start": 1992,
+"text": "longitudinally so across a year"
+},
+{
+"start": 1995,
+"text": "collecting data at three time points."
+},
+{
+"start": 1997,
+"text": "We'll be conducting interviews with"
+},
+{
+"start": 1999,
+"text": "6,000 women across the two countries and"
+},
+{
+"start": 2002,
+"text": "this will be data collected from"
+},
+{
+"start": 2003,
+"text": "multiple cross sections of women at each"
+},
+{
+"start": 2006,
+"text": "of the three time points."
+},
+{
+"start": 2008,
+"text": "It is the same intervention with some"
+},
+{
+"start": 2010,
+"text": "tweaks based on lessons we learned from"
+},
+{
+"start": 2013,
+"text": "the pilot."
+},
+{
+"start": 2016,
+"text": "More detail I can come to if we have"
+},
+{
+"start": 2017,
+"text": "time. And this is the primary outcome"
+},
+{
+"start": 2019,
+"text": "now. We're using the person-centered"
+},
+{
+"start": 2021,
+"text": "maternity care scale that we developed"
+},
+{
+"start": 2023,
+"text": "in the county and we are collecting data"
+},
+{
+"start": 2025,
+"text": "from mothers. Intermediate outcomes the"
+},
+{
+"start": 2028,
+"text": "same as what we used previously."
+},
+{
+"start": 2031,
+"text": "And we'll be measuring postnatal care"
+},
+{
+"start": 2033,
+"text": "timing and breastfeeding as the start"
+},
+{
+"start": 2034,
+"text": "outcomes and also postnatal depression."
+},
+{
+"start": 2037,
+"text": "So some emerging studies showing that"
+},
+{
+"start": 2039,
+"text": "improvements in person-centered care"
+},
+{
+"start": 2041,
+"text": "leads to improvements in these outcomes."
+},
+{
+"start": 2043,
+"text": "So we're measuring that and also other"
+},
+{
+"start": 2044,
+"text": "outcomes here."
+},
+{
+"start": 2046,
+"text": "We are in the pre-launch phase so we"
+},
+{
+"start": 2048,
+"text": "just completed some stakeholder meetings"
+},
+{
+"start": 2050,
+"text": "in Kenya in the last month. We are"
+},
+{
+"start": 2053,
+"text": "getting all the approvals we need and we"
+},
+{
+"start": 2057,
+"text": "are hoping to launch fully with baseline"
+},
+{
+"start": 2060,
+"text": "in January."
+},
+{
+"start": 2063,
+"text": "The intervention development paper I"
+},
+{
+"start": 2065,
+"text": "mean process is published if you want to"
+},
+{
+"start": 2067,
+"text": "read more about that. The evaluation is"
+},
+{
+"start": 2070,
+"text": "still under review. We'll have a"
+},
+{
+"start": 2072,
+"text": "preference app also if you are"
+},
+{
+"start": 2074,
+"text": "interested. And both trials are"
+},
+{
+"start": 2076,
+"text": "registered and you can find more"
+},
+{
+"start": 2078,
+"text": "information on our website."
+},
+{
+"start": 2082,
+"text": "This has been teamwork with several"
+},
+{
+"start": 2084,
+"text": "people involved, and I'd like to"
+},
+{
+"start": 2085,
+"text": "acknowledge funding from NICHD. They"
+},
+{
+"start": 2088,
+"text": "funded both the K99 R00 and the RO1."
+},
+{
+"start": 2093,
+"text": "And I will stop here and take questions."
+},
+{
+"start": 2114,
+"text": "Hello."
+},
+{
+"start": 2118,
+"text": "Hi everyone. Is this working? Okay."
+},
+{
+"start": 2125,
+"text": "Thank you, Doctor, for that incredible"
+},
+{
+"start": 2127,
+"text": "presentation."
+},
+{
+"start": 2129,
+"text": "Um, I'm Sarah Solomon. I'm a Global"
+},
+{
+"start": 2132,
+"text": "Health Master's student here, and I'm"
+},
+{
+"start": 2134,
+"text": "going to begin the Q&A portion. I'll"
+},
+{
+"start": 2136,
+"text": "just get the ball rolling, and then"
+},
+{
+"start": 2138,
+"text": "um if you have questions, you can join"
+},
+{
+"start": 2139,
+"text": "in."
+},
+{
+"start": 2141,
+"text": "So I read the article recently, and as"
+},
+{
+"start": 2143,
+"text": "stated in the limitations, um the"
+},
+{
+"start": 2145,
+"text": "interventions didn't take into account"
+},
+{
+"start": 2147,
+"text": "structural factors."
+},
+{
+"start": 2149,
+"text": "And I found it I see that you deemed it"
+},
+{
+"start": 2151,
+"text": "important to take an an individualized"
+},
+{
+"start": 2154,
+"text": "approach, and so I'm wondering why you"
+},
+{
+"start": 2156,
+"text": "deemed that to be important. And it"
+},
+{
+"start": 2158,
+"text": "seems that you kept the provider's"
+},
+{
+"start": 2160,
+"text": "well-being at the center of it all,"
+},
+{
+"start": 2162,
+"text": "which is why you took into account the"
+},
+{
+"start": 2164,
+"text": "cognitive properties. So I was wondering"
+},
+{
+"start": 2166,
+"text": "why you deemed it important to take"
+},
+{
+"start": 2169,
+"text": "and theory, specifically social"
+},
+{
+"start": 2171,
+"text": "cognitive theory based approach."
+},
+{
+"start": 2174,
+"text": "Great questions."
+},
+{
+"start": 2176,
+"text": "Um, so"
+},
+{
+"start": 2178,
+"text": "the ideal situation is that we remove"
+},
+{
+"start": 2180,
+"text": "all of these sources of stress, right?"
+},
+{
+"start": 2182,
+"text": "That they don't have to deal with them."
+},
+{
+"start": 2185,
+"text": "Um, that is something that is hard to do"
+},
+{
+"start": 2188,
+"text": "from an individual project."
+},
+{
+"start": 2190,
+"text": "And so really we"
+},
+{
+"start": 2194,
+"text": "So really we started this project"
+},
+{
+"start": 2196,
+"text": "thinking about"
+},
+{
+"start": 2197,
+"text": "how can we help providers"
+},
+{
+"start": 2200,
+"text": "deal with the situation they have to"
+},
+{
+"start": 2202,
+"text": "deal with anyway."
+},
+{
+"start": 2203,
+"text": "How can we help them be"
+},
+{
+"start": 2205,
+"text": "uh more sort of resilient? So it's"
+},
+{
+"start": 2208,
+"text": "interesting. This morning I was"
+},
+{
+"start": 2210,
+"text": "listening to a podcast where they talked"
+},
+{
+"start": 2211,
+"text": "about external and internal, I mean"
+},
+{
+"start": 2213,
+"text": "primary and secondary control."
+},
+{
+"start": 2215,
+"text": "The ideal situation is primary control"
+},
+{
+"start": 2217,
+"text": "where you take away the stress or you"
+},
+{
+"start": 2218,
+"text": "take away the"
+},
+{
+"start": 2220,
+"text": "But also sometimes we underestimate the"
+},
+{
+"start": 2222,
+"text": "value of a secondary control where"
+},
+{
+"start": 2225,
+"text": "people are able to"
+},
+{
+"start": 2228,
+"text": "reassess the situation differently and"
+},
+{
+"start": 2231,
+"text": "think of how they are responding to the"
+},
+{
+"start": 2232,
+"text": "situation."
+},
+{
+"start": 2234,
+"text": "And so we have took this approach from a"
+},
+{
+"start": 2236,
+"text": "feasibility point, what we can do. We"
+},
+{
+"start": 2239,
+"text": "can't increase the number of providers"
+},
+{
+"start": 2241,
+"text": "in Kenya. We can't go and provide all of"
+},
+{
+"start": 2243,
+"text": "the supplies they have there."
+},
+{
+"start": 2245,
+"text": "But our leadership engagement component"
+},
+{
+"start": 2247,
+"text": "was our attempt to address that. How can"
+},
+{
+"start": 2250,
+"text": "we mobilize leadership to think about"
+},
+{
+"start": 2252,
+"text": "these issues and think about how they"
+},
+{
+"start": 2253,
+"text": "can address the sources? And so that was"
+},
+{
+"start": 2256,
+"text": "why we ended up with this intervention."
+},
+{
+"start": 2258,
+"text": "Very individual focused. There is some"
+},
+{
+"start": 2260,
+"text": "organizational focus to it but not as"
+},
+{
+"start": 2264,
+"text": "big as I mean you could if it was a big"
+},
+{
+"start": 2266,
+"text": "program. Remember this was K 99"
+},
+{
+"start": 2270,
+"text": "with $50,000. So it wasn't a lot of"
+},
+{
+"start": 2272,
+"text": "money."
+},
+{
+"start": 2275,
+"text": "Thank you for that answer."
+},
+{
+"start": 2277,
+"text": "I'll go into the next question and after"
+},
+{
+"start": 2278,
+"text": "that we can take audience questions. So"
+},
+{
+"start": 2281,
+"text": "something that's came to mind now that"
+},
+{
+"start": 2283,
+"text": "I'm kind of curious about"
+},
+{
+"start": 2285,
+"text": "so we learned in social determinants of"
+},
+{
+"start": 2286,
+"text": "health a lot about the metrics of"
+},
+{
+"start": 2288,
+"text": "certain interventions and are they"
+},
+{
+"start": 2289,
+"text": "measuring what they're supposed to"
+},
+{
+"start": 2291,
+"text": "measure in certain geopolitical context?"
+},
+{
+"start": 2293,
+"text": "So I'm just wondering with this"
+},
+{
+"start": 2295,
+"text": "intervention be applicable maybe here in"
+},
+{
+"start": 2297,
+"text": "the US where biases are kind of"
+},
+{
+"start": 2299,
+"text": "different. It's more so racially based."
+},
+{
+"start": 2301,
+"text": "Could it be like the biases in Kenya are"
+},
+{
+"start": 2303,
+"text": "more so based on economic standing? So"
+},
+{
+"start": 2305,
+"text": "I'm just wondering if it"
+},
+{
+"start": 2307,
+"text": "applicable across geopolitical context?"
+},
+{
+"start": 2310,
+"text": "Good question."
+},
+{
+"start": 2312,
+"text": "So what I think is the strategies will"
+},
+{
+"start": 2315,
+"text": "be applicable, not the specific content"
+},
+{
+"start": 2318,
+"text": "of what went into each of those. So if"
+},
+{
+"start": 2321,
+"text": "you think about some of the work that's"
+},
+{
+"start": 2323,
+"text": "actually"
+},
+{
+"start": 2324,
+"text": "the critique of the implicit bias work"
+},
+{
+"start": 2326,
+"text": "that it's all training so far."
+},
+{
+"start": 2328,
+"text": "Um, so training is definitely"
+},
+{
+"start": 2331,
+"text": "applicable. Um, but then the other"
+},
+{
+"start": 2333,
+"text": "strategies so actually interestingly a"
+},
+{
+"start": 2336,
+"text": "lot of facilities here maybe can speak"
+},
+{
+"start": 2338,
+"text": "to that have the briefing sessions,"
+},
+{
+"start": 2340,
+"text": "right? So there's some form of that peer"
+},
+{
+"start": 2343,
+"text": "support going on maybe not exactly what"
+},
+{
+"start": 2345,
+"text": "we're doing. People here have more"
+},
+{
+"start": 2347,
+"text": "access to mentorship than in those"
+},
+{
+"start": 2350,
+"text": "settings. So it might not be um the need"
+},
+{
+"start": 2354,
+"text": "is different. I think the need is"
+},
+{
+"start": 2356,
+"text": "different here, but the strategies could"
+},
+{
+"start": 2358,
+"text": "be applied. You would need to think more"
+},
+{
+"start": 2360,
+"text": "carefully about the content of what you"
+},
+{
+"start": 2362,
+"text": "are doing."
+},
+{
+"start": 2364,
+"text": "Thank you very much. Um, audience"
+},
+{
+"start": 2366,
+"text": "question?"
+},
+{
+"start": 2375,
+"text": "Hi, thank you so much."
+},
+{
+"start": 2377,
+"text": "Um,"
+},
+{
+"start": 2378,
+"text": "I was interested in the infographic for"
+},
+{
+"start": 2381,
+"text": "the C pipe"
+},
+{
+"start": 2382,
+"text": "um"
+},
+{
+"start": 2384,
+"text": "study and noticed that with the control"
+},
+{
+"start": 2387,
+"text": "after the six month and then the kind of"
+},
+{
+"start": 2390,
+"text": "um"
+},
+{
+"start": 2392,
+"text": "the re-entry into data collection there"
+},
+{
+"start": 2395,
+"text": "is an intervention after that. Um, I was"
+},
+{
+"start": 2398,
+"text": "curious to hear more about the rationale"
+},
+{
+"start": 2400,
+"text": "behind that and what that will look"
+},
+{
+"start": 2403,
+"text": "like."
+},
+{
+"start": 2404,
+"text": "Yeah."
+},
+{
+"start": 2404,
+"text": "Thank you."
+},
+{
+"start": 2407,
+"text": "So um the intervention at the end of"
+},
+{
+"start": 2411,
+"text": "the end line was part of our"
+},
+{
+"start": 2414,
+"text": "our engagement strategy. Um, so when we"
+},
+{
+"start": 2418,
+"text": "started engaging the county was like"
+},
+{
+"start": 2421,
+"text": "how can you collect all of this data"
+},
+{
+"start": 2423,
+"text": "from us and not do anything for us at"
+},
+{
+"start": 2425,
+"text": "the end of the period?"
+},
+{
+"start": 2427,
+"text": "So it's really not part of the study."
+},
+{
+"start": 2429,
+"text": "It's just that after we're done with our"
+},
+{
+"start": 2431,
+"text": "study we present the same intervention"
+},
+{
+"start": 2434,
+"text": "to them"
+},
+{
+"start": 2435,
+"text": "and we started this assuming that it"
+},
+{
+"start": 2437,
+"text": "would work."
+},
+{
+"start": 2438,
+"text": "And so because it would work sort of we"
+},
+{
+"start": 2441,
+"text": "are ethically obliged to"
+},
+{
+"start": 2445,
+"text": "implement the intervention with the"
+},
+{
+"start": 2446,
+"text": "control group. And so that's why we're"
+},
+{
+"start": 2448,
+"text": "not collecting any data after that. It's"
+},
+{
+"start": 2450,
+"text": "just for us to be able to offer them"
+},
+{
+"start": 2451,
+"text": "that. You have we've collected so much"
+},
+{
+"start": 2454,
+"text": "data from you over a period of a year."
+},
+{
+"start": 2456,
+"text": "If you are interested, here's the"
+},
+{
+"start": 2458,
+"text": "intervention that is available to you."
+},
+{
+"start": 2464,
+"text": "Next we have a question."
+},
+{
+"start": 2467,
+"text": "Thank you so much. You know I'm a big"
+},
+{
+"start": 2468,
+"text": "fan of your work and we we work in"
+},
+{
+"start": 2471,
+"text": "somewhat similar spaces."
+},
+{
+"start": 2473,
+"text": "Um we've we've gone in our studies to"
+},
+{
+"start": 2477,
+"text": "looking at quality of care. So in the"
+},
+{
+"start": 2479,
+"text": "patient chart, in other words, if a"
+},
+{
+"start": 2481,
+"text": "nurse or midwife is less stressed and"
+},
+{
+"start": 2484,
+"text": "has peer support, do they actually"
+},
+{
+"start": 2487,
+"text": "perform better in those tasks that keep"
+},
+{
+"start": 2490,
+"text": "patients safe?"
+},
+{
+"start": 2492,
+"text": "And I know you have some patient"
+},
+{
+"start": 2493,
+"text": "outcomes in the CPAP trial coming, but"
+},
+{
+"start": 2496,
+"text": "will you look at quality of care because"
+},
+{
+"start": 2498,
+"text": "ultimately this is to have better"
+},
+{
+"start": 2500,
+"text": "patient outcomes. So I'm just wondering"
+},
+{
+"start": 2502,
+"text": "a little bit about that."
+},
+{
+"start": 2504,
+"text": "Yeah, thank you. That's a good question"
+},
+{
+"start": 2505,
+"text": "and something we have talked about."
+},
+{
+"start": 2508,
+"text": "Um so we are collecting some"
+},
+{
+"start": 2511,
+"text": "facility data. Um"
+},
+{
+"start": 2514,
+"text": "but it's mostly focused on utilization."
+},
+{
+"start": 2517,
+"text": "So we're looking at sort of mortality,"
+},
+{
+"start": 2518,
+"text": "morbidity data at the facility."
+},
+{
+"start": 2521,
+"text": "Recognizing that I mean so we say these"
+},
+{
+"start": 2524,
+"text": "are the outcomes. In our proposal we"
+},
+{
+"start": 2526,
+"text": "said these were exploratory because that"
+},
+{
+"start": 2528,
+"text": "the timeline might not be enough for us"
+},
+{
+"start": 2530,
+"text": "to see morbidity, mortality changes, but"
+},
+{
+"start": 2532,
+"text": "we'll collect data on them anyway."
+},
+{
+"start": 2535,
+"text": "We didn't include"
+},
+{
+"start": 2537,
+"text": "sort of assessing quality of care from"
+},
+{
+"start": 2540,
+"text": "charts and observations because it cost"
+},
+{
+"start": 2542,
+"text": "us too much for us being able to collect"
+},
+{
+"start": 2545,
+"text": "that that I mean that level of data. So"
+},
+{
+"start": 2547,
+"text": "we're skipping that and looking at the"
+},
+{
+"start": 2549,
+"text": "outcomes, assuming that"
+},
+{
+"start": 2551,
+"text": "quality of care improves, then mortality"
+},
+{
+"start": 2553,
+"text": "should decrease in that facility. Yeah,"
+},
+{
+"start": 2556,
+"text": "but it will be interesting to do if we"
+},
+{
+"start": 2559,
+"text": "could actually measure the quality of"
+},
+{
+"start": 2561,
+"text": "the processes. It tends to be very labor"
+},
+{
+"start": 2563,
+"text": "intensive as you know"
+},
+{
+"start": 2570,
+"text": "Thank you so much for very excellent"
+},
+{
+"start": 2572,
+"text": "presentation."
+},
+{
+"start": 2574,
+"text": "Um I saw that in the upcoming trials"
+},
+{
+"start": 2576,
+"text": "they were talking about a considering or"
+},
+{
+"start": 2578,
+"text": "exploring both potential sustainability"
+},
+{
+"start": 2583,
+"text": "approach it and I was wondering"
+},
+{
+"start": 2585,
+"text": "because we always do go with the"
+},
+{
+"start": 2586,
+"text": "intervention and do it and then after"
+},
+{
+"start": 2588,
+"text": "the project finished we failed to"
+},
+{
+"start": 2591,
+"text": "sustain."
+},
+{
+"start": 2592,
+"text": "Yeah, great question. Thanks for asking"
+},
+{
+"start": 2594,
+"text": "that."
+},
+{
+"start": 2595,
+"text": "So in the pilot study"
+},
+{
+"start": 2599,
+"text": "one of our sort of sustainability"
+},
+{
+"start": 2602,
+"text": "approaches was the champions, right?"
+},
+{
+"start": 2604,
+"text": "That we have these champions that we"
+},
+{
+"start": 2606,
+"text": "have"
+},
+{
+"start": 2607,
+"text": "provided information have trained."
+},
+{
+"start": 2610,
+"text": "They actually did the training for the"
+},
+{
+"start": 2611,
+"text": "control group. So when we went to do the"
+},
+{
+"start": 2613,
+"text": "training for our control group the"
+},
+{
+"start": 2614,
+"text": "champions were the ones who came to do"
+},
+{
+"start": 2616,
+"text": "that training and then they provided"
+},
+{
+"start": 2619,
+"text": "mentorship to the champions from the"
+},
+{
+"start": 2621,
+"text": "control group. So we tested that out in"
+},
+{
+"start": 2623,
+"text": "the pilot."
+},
+{
+"start": 2625,
+"text": "And so in this phase what we're doing is"
+},
+{
+"start": 2627,
+"text": "that we have this six months intensive"
+},
+{
+"start": 2629,
+"text": "period that we are working with them"
+},
+{
+"start": 2631,
+"text": "continuously over six months and then we"
+},
+{
+"start": 2633,
+"text": "collect the data."
+},
+{
+"start": 2635,
+"text": "After that we leave them and encourage"
+},
+{
+"start": 2637,
+"text": "them to continue the activities"
+},
+{
+"start": 2638,
+"text": "themselves and then we come six months"
+},
+{
+"start": 2641,
+"text": "later to see what has happened since we"
+},
+{
+"start": 2643,
+"text": "left. And our sort of hypothesis is that"
+},
+{
+"start": 2646,
+"text": "having these champions in the facilities"
+},
+{
+"start": 2649,
+"text": "they would continue with activities"
+},
+{
+"start": 2651,
+"text": "after the intervention is over. Six"
+},
+{
+"start": 2654,
+"text": "months is really still short but at"
+},
+{
+"start": 2656,
+"text": "least we think that that gives us some"
+},
+{
+"start": 2659,
+"text": "some evidence of what happens after the"
+},
+{
+"start": 2661,
+"text": "intervention is done and no longer"
+},
+{
+"start": 2663,
+"text": "actively involved there."
+},
+{
+"start": 2666,
+"text": "I have a patient question. Thank you"
+},
+{
+"start": 2668,
+"text": "Patience. Fantastic presentation and and"
+},
+{
+"start": 2671,
+"text": "really impressive body of work."
+},
+{
+"start": 2674,
+"text": "I had a question about a small thing but"
+},
+{
+"start": 2675,
+"text": "I saw on a few slides you referred to"
+},
+{
+"start": 2677,
+"text": "working with a CAB, a Community Advisory"
+},
+{
+"start": 2679,
+"text": "Board, and I was just wondering if you"
+},
+{
+"start": 2681,
+"text": "could share a little bit about your"
+},
+{
+"start": 2682,
+"text": "experience in how you chose them,"
+},
+{
+"start": 2684,
+"text": "recruiting them, how you engaged with"
+},
+{
+"start": 2686,
+"text": "them because you know I think we see"
+},
+{
+"start": 2688,
+"text": "this more and more as a standard in"
+},
+{
+"start": 2691,
+"text": "working"
+},
+{
+"start": 2692,
+"text": "especially in global health. So I love"
+},
+{
+"start": 2694,
+"text": "to hear your experience."
+},
+{
+"start": 2696,
+"text": "Yeah, happy to speak to that. And we"
+},
+{
+"start": 2698,
+"text": "went back and forth and whether we"
+},
+{
+"start": 2699,
+"text": "should call it a community advisory"
+},
+{
+"start": 2701,
+"text": "board, a county advisory board. Now"
+},
+{
+"start": 2703,
+"text": "we're thanking committee advisory group."
+},
+{
+"start": 2704,
+"text": "So, the name that's not much as much."
+},
+{
+"start": 2707,
+"text": "Except that what we did was starting"
+},
+{
+"start": 2709,
+"text": "from the very beginning, we approached"
+},
+{
+"start": 2711,
+"text": "the county leadership, let them know"
+},
+{
+"start": 2713,
+"text": "about this intervention and invite them"
+},
+{
+"start": 2715,
+"text": "to provide feedback on the initial"
+},
+{
+"start": 2717,
+"text": "strategies even before we did the"
+},
+{
+"start": 2719,
+"text": "implementation."
+},
+{
+"start": 2721,
+"text": "And we asked for representatives from"
+},
+{
+"start": 2722,
+"text": "all the levels. So, at the county level,"
+},
+{
+"start": 2726,
+"text": "we had the county executive committee"
+},
+{
+"start": 2727,
+"text": "member who is like the minister of"
+},
+{
+"start": 2729,
+"text": "health at the county, actually being the"
+},
+{
+"start": 2731,
+"text": "chair of our community advisory board."
+},
+{
+"start": 2734,
+"text": "And then we had the director for"
+},
+{
+"start": 2738,
+"text": "health services."
+},
+{
+"start": 2739,
+"text": "And then we had representatives from"
+},
+{
+"start": 2742,
+"text": "each of the facilities. So, the medical"
+},
+{
+"start": 2744,
+"text": "superintendent officer from each of the"
+},
+{
+"start": 2746,
+"text": "facilities involved."
+},
+{
+"start": 2747,
+"text": "We had a"
+},
+{
+"start": 2750,
+"text": "doctor representative, a clinical"
+},
+{
+"start": 2752,
+"text": "officer representative, a representative"
+},
+{
+"start": 2754,
+"text": "for the nurses. We had a community"
+},
+{
+"start": 2756,
+"text": "health volunteer representative. And we"
+},
+{
+"start": 2758,
+"text": "brought these together. We organized"
+},
+{
+"start": 2761,
+"text": "quarterly meetings with them. During the"
+},
+{
+"start": 2763,
+"text": "meetings, we shared what we have done,"
+},
+{
+"start": 2765,
+"text": "asked for feedback. And then during"
+},
+{
+"start": 2767,
+"text": "those meetings also, the champions"
+},
+{
+"start": 2770,
+"text": "reported what has happened in their"
+},
+{
+"start": 2772,
+"text": "facilities and some of the challenges"
+},
+{
+"start": 2773,
+"text": "that they were dealing"
+},
+{
+"start": 2775,
+"text": "with. And so it provided an opportunity"
+},
+{
+"start": 2777,
+"text": "to think through and address them. And"
+},
+{
+"start": 2780,
+"text": "so we're hoping to continue with that in"
+},
+{
+"start": 2782,
+"text": "the trial also. We hope I that was a"
+},
+{
+"start": 2784,
+"text": "very important part of the study, being"
+},
+{
+"start": 2787,
+"text": "able to bring these people together."
+},
+{
+"start": 2789,
+"text": "There are some challenges I can talk"
+},
+{
+"start": 2790,
+"text": "about that when you have somebody like"
+},
+{
+"start": 2793,
+"text": "the county executive committee member,"
+},
+{
+"start": 2795,
+"text": "that's a political position. So, they"
+},
+{
+"start": 2797,
+"text": "may change and new people will come. So,"
+},
+{
+"start": 2799,
+"text": "there was some constant sort of"
+},
+{
+"start": 2801,
+"text": "re-engaging as new leaders came into the"
+},
+{
+"start": 2804,
+"text": "system. Yeah."
+},
+{
+"start": 2806,
+"text": "Okay, thank you."
+},
+{
+"start": 2823,
+"text": "Thank you again for coming."
+},
+{
+"start": 2824,
+"text": "So I've been following C Care, the"
+},
+{
+"start": 2826,
+"text": "centers for compassion"
+},
+{
+"start": 2828,
+"text": "altruism research and education at"
+},
+{
+"start": 2830,
+"text": "Stanford, and they've had a lot of"
+},
+{
+"start": 2832,
+"text": "success with teaching"
+},
+{
+"start": 2835,
+"text": "teaching"
+},
+{
+"start": 2837,
+"text": "like"
+},
+{
+"start": 2839,
+"text": "compassion fatigue and like mechanisms"
+},
+{
+"start": 2841,
+"text": "to deal with compassion fatigue. And I"
+},
+{
+"start": 2843,
+"text": "was curious if you think compassion is"
+},
+{
+"start": 2845,
+"text": "an issue"
+},
+{
+"start": 2846,
+"text": "and if you've considered teaching"
+},
+{
+"start": 2848,
+"text": "compassion fatigue."
+},
+{
+"start": 2850,
+"text": "That's a good question. Thanks for"
+},
+{
+"start": 2851,
+"text": "asking that. So we have taught about"
+},
+{
+"start": 2854,
+"text": "compassion, compassion fatigue. I"
+},
+{
+"start": 2856,
+"text": "haven't considered teaching it"
+},
+{
+"start": 2859,
+"text": "not because it's not"
+},
+{
+"start": 2861,
+"text": "it's not good."
+},
+{
+"start": 2863,
+"text": "But in terms of how we taught you"
+},
+{
+"start": 2865,
+"text": "developing this intervention,"
+},
+{
+"start": 2868,
+"text": "we're really trying to focus on not just"
+},
+{
+"start": 2871,
+"text": "the"
+},
+{
+"start": 2872,
+"text": "so not just compassion, that there were"
+},
+{
+"start": 2874,
+"text": "several things that happened around an"
+},
+{
+"start": 2876,
+"text": "individual that led to how they"
+},
+{
+"start": 2878,
+"text": "interacted with the patients. And we're"
+},
+{
+"start": 2880,
+"text": "trying to deal with all of these"
+},
+{
+"start": 2882,
+"text": "simultaneously."
+},
+{
+"start": 2884,
+"text": "It could be a good approach in this"
+},
+{
+"start": 2886,
+"text": "setting. I haven't tried it out. I don't"
+},
+{
+"start": 2888,
+"text": "know how to work."
+},
+{
+"start": 2890,
+"text": "But I think it's a potentially useful"
+},
+{
+"start": 2892,
+"text": "approach. I wouldn't do it in isolation"
+},
+{
+"start": 2894,
+"text": "though, just teaching that."
+},
+{
+"start": 2896,
+"text": "Thank you."
+},
+{
+"start": 2911,
+"text": "Thank you so much, Doc. And"
+},
+{
+"start": 2914,
+"text": "on behalf of the people of Migori, I"
+},
+{
+"start": 2916,
+"text": "would like to say thank you so much for"
+},
+{
+"start": 2918,
+"text": "the work you're doing down there. I"
+},
+{
+"start": 2919,
+"text": "happen to come from that place and the"
+},
+{
+"start": 2922,
+"text": "issue of health systems and"
+},
+{
+"start": 2924,
+"text": "strengthening is very dear to my heart."
+},
+{
+"start": 2926,
+"text": "So"
+},
+{
+"start": 2928,
+"text": "my ancestors would be shocked that I"
+},
+{
+"start": 2929,
+"text": "didn't say thank you for what you're"
+},
+{
+"start": 2931,
+"text": "doing there. But"
+},
+{
+"start": 2932,
+"text": "moving on to the core of the study, I"
+},
+{
+"start": 2934,
+"text": "wanted to know if there was any reason"
+},
+{
+"start": 2936,
+"text": "why you excluded non-government"
+},
+{
+"start": 2939,
+"text": "facilities."
+},
+{
+"start": 2940,
+"text": "There are quite a number of"
+},
+{
+"start": 2942,
+"text": "religious and community based and"
+},
+{
+"start": 2944,
+"text": "private institutions that are there and"
+},
+{
+"start": 2947,
+"text": "I think from my experience uh"
+},
+{
+"start": 2950,
+"text": "occasionally they"
+},
+{
+"start": 2951,
+"text": "they they inequities spaces where they"
+},
+{
+"start": 2954,
+"text": "don't have government"
+},
+{
+"start": 2955,
+"text": "regulations or"
+},
+{
+"start": 2957,
+"text": "a mainstream"
+},
+{
+"start": 2959,
+"text": "guidance on what should be happening."
+},
+{
+"start": 2960,
+"text": "There's a there's tendency to to deviate"
+},
+{
+"start": 2963,
+"text": "and sometimes especially for the area of"
+},
+{
+"start": 2967,
+"text": "pregnancy and childbirth. These are"
+},
+{
+"start": 2970,
+"text": "normally sometimes the parts"
+},
+{
+"start": 2971,
+"text": "interventions and things like TBS. I"
+},
+{
+"start": 2973,
+"text": "don't know if you have any thoughts of"
+},
+{
+"start": 2976,
+"text": "trying to look at that space. Thank you."
+},
+{
+"start": 2979,
+"text": "Yeah, thank you. That's a great"
+},
+{
+"start": 2980,
+"text": "question. So in the PQCC study we"
+},
+{
+"start": 2982,
+"text": "actually included private facilities,"
+},
+{
+"start": 2984,
+"text": "non-government facilities in the initial"
+},
+{
+"start": 2986,
+"text": "study."
+},
+{
+"start": 2987,
+"text": "And when we came to the C pipe trial, as"
+},
+{
+"start": 2990,
+"text": "you can see I think I don't know if I"
+},
+{
+"start": 2992,
+"text": "mentioned. So we had two facilities that"
+},
+{
+"start": 2993,
+"text": "were involved like intervention"
+},
+{
+"start": 2995,
+"text": "facilities and four control facilities."
+},
+{
+"start": 2998,
+"text": "And we selected those facilities"
+},
+{
+"start": 3000,
+"text": "together with the county and in terms of"
+},
+{
+"start": 3002,
+"text": "where they thought the need"
+},
+{
+"start": 3004,
+"text": "was."
+},
+{
+"start": 3005,
+"text": "Um"
+},
+{
+"start": 3006,
+"text": "when we just moved to home our initial"
+},
+{
+"start": 3008,
+"text": "list included private facilities and"
+},
+{
+"start": 3010,
+"text": "then when we met with the county um the"
+},
+{
+"start": 3012,
+"text": "county director mentioned he didn't have"
+},
+{
+"start": 3014,
+"text": "as much control about private facilities"
+},
+{
+"start": 3017,
+"text": "because one of the things we were asking"
+},
+{
+"start": 3019,
+"text": "during our meeting was can they not"
+},
+{
+"start": 3021,
+"text": "transfer providers within those six"
+},
+{
+"start": 3023,
+"text": "months that they are actively engaged in"
+},
+{
+"start": 3026,
+"text": "the intervention. And they said they had"
+},
+{
+"start": 3029,
+"text": "no control over the private facilities."
+},
+{
+"start": 3031,
+"text": "And so we recommended that we stick to I"
+},
+{
+"start": 3034,
+"text": "mean public facilities for the trial"
+},
+{
+"start": 3036,
+"text": "also. So unfortunately we don't have any"
+},
+{
+"start": 3039,
+"text": "private facilities not because we don't"
+},
+{
+"start": 3041,
+"text": "want to but it's more of a logistical"
+},
+{
+"start": 3044,
+"text": "issue. But should say that in the PQCC"
+},
+{
+"start": 3047,
+"text": "study um PCMC scores tend to be higher"
+},
+{
+"start": 3050,
+"text": "in the private facilities compared to"
+},
+{
+"start": 3052,
+"text": "the public facilities. So from a need"
+},
+{
+"start": 3055,
+"text": "perspective also it seems that there are"
+},
+{
+"start": 3058,
+"text": "more problems with providing"
+},
+{
+"start": 3059,
+"text": "person-centered care in the public than"
+},
+{
+"start": 3062,
+"text": "the private facilities there."
+},
+{
+"start": 3064,
+"text": "Hopefully we'll get money to do in all"
+},
+{
+"start": 3066,
+"text": "the facilities and then we can expand to"
+},
+{
+"start": 3068,
+"text": "private facilities."
+},
+{
+"start": 3071,
+"text": "Um I know there are some questions"
+},
+{
+"start": 3073,
+"text": "online, but I'm afraid that we're out of"
+},
+{
+"start": 3075,
+"text": "time. But thank you so much, Patience,"
+},
+{
+"start": 3078,
+"text": "for uh your presentation and for sharing"
+},
+{
+"start": 3081,
+"text": "your work with us and"
+},
+{
+"start": 3082,
+"text": "we look forward to hearing more about it"
+},
+{
+"start": 3084,
+"text": "as you move forward. And thank you,"
+},
+{
+"start": 3086,
+"text": "Sarah, for MCing."
+},
+{
+"start": 3088,
+"text": "And everybody"
+},
+{
+"start": 3090,
+"text": "Yeah, have a have a great rest of your"
+},
+{
+"start": 3092,
+"text": "day. And um Dr."
+},
+{
+"start": 3094,
+"text": "if people have additional questions,"
+},
+{
+"start": 3096,
+"text": "okay to contact you directly?"
+},
+{
+"start": 3097,
+"text": "Yes, please."
+},
+{
+"start": 3098,
+"text": "Okay, great."
+},
+{
+"start": 3099,
+"text": "All right, thank you so much."
+}
+]
+}

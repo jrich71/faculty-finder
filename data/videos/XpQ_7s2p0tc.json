@@ -1,0 +1,4339 @@
+{
+"id": "XpQ_7s2p0tc",
+"title": "Data science for global health security in Africa",
+"captions": "auto-generated",
+"segments": [
+{
+"start": 7,
+"text": "okay"
+},
+{
+"start": 9,
+"text": "um welcome everyone thank you for"
+},
+{
+"start": 11,
+"text": "joining for those online and for those"
+},
+{
+"start": 14,
+"text": "here at Mission hall it uh it's my"
+},
+{
+"start": 17,
+"text": "pleasure to welcome you my name is"
+},
+{
+"start": 19,
+"text": "Jeremy alberga from the in super Global"
+},
+{
+"start": 21,
+"text": "Health Sciences I'm the director of"
+},
+{
+"start": 23,
+"text": "strategy and program development and uh"
+},
+{
+"start": 26,
+"text": "one of the hosts of our visitors over"
+},
+{
+"start": 29,
+"text": "the last couple of days"
+},
+{
+"start": 30,
+"text": "um we're delighted to have you here I'll"
+},
+{
+"start": 32,
+"text": "do a couple of brief introductions of"
+},
+{
+"start": 34,
+"text": "our our speakers and then um we'll get"
+},
+{
+"start": 37,
+"text": "into some slides presentations and of"
+},
+{
+"start": 39,
+"text": "course"
+},
+{
+"start": 40,
+"text": "um welcome to you are welcome to ask"
+},
+{
+"start": 42,
+"text": "questions for those of you here we'll"
+},
+{
+"start": 44,
+"text": "we'll do a q a verbally if you have any"
+},
+{
+"start": 46,
+"text": "questions please feel free to add them"
+},
+{
+"start": 48,
+"text": "in the chat"
+},
+{
+"start": 49,
+"text": "um so just a very brief overview of our"
+},
+{
+"start": 53,
+"text": "introduction of our two speakers uh to"
+},
+{
+"start": 55,
+"text": "my left here is Francisco and he's the"
+},
+{
+"start": 58,
+"text": "deputy Global uh the deputy head of"
+},
+{
+"start": 60,
+"text": "global Health security department at the"
+},
+{
+"start": 63,
+"text": "Infectious Disease Institute in uh"
+},
+{
+"start": 65,
+"text": "Kampala"
+},
+{
+"start": 67,
+"text": "University"
+},
+{
+"start": 68,
+"text": "he is also a PhD candidate in molecular"
+},
+{
+"start": 71,
+"text": "Epi at McCrary in the background"
+},
+{
+"start": 73,
+"text": "training in biomedical laboratory"
+},
+{
+"start": 75,
+"text": "science and international at the at the"
+},
+{
+"start": 78,
+"text": "IDI"
+},
+{
+"start": 79,
+"text": "um in Kampala and uh two to my left is"
+},
+{
+"start": 83,
+"text": "uh Agnes kiraga who's the head did the"
+},
+{
+"start": 86,
+"text": "head of the data science program at the"
+},
+{
+"start": 88,
+"text": "Africa population health research center"
+},
+{
+"start": 90,
+"text": "which sits in Nairobi Kenya and she"
+},
+{
+"start": 92,
+"text": "previously worked as the head of"
+},
+{
+"start": 94,
+"text": "statistics and data management at the"
+},
+{
+"start": 96,
+"text": "Infectious Disease Institute in Kampala"
+},
+{
+"start": 98,
+"text": "welcomed you both it's been wonderful to"
+},
+{
+"start": 100,
+"text": "uh to get to know you over the last"
+},
+{
+"start": 102,
+"text": "couple of days and one of the things"
+},
+{
+"start": 103,
+"text": "that has been"
+},
+{
+"start": 105,
+"text": "um actually a bit of a surprise to me or"
+},
+{
+"start": 106,
+"text": "or something that I didn't know was that"
+},
+{
+"start": 109,
+"text": "the University of California San"
+},
+{
+"start": 111,
+"text": "Francisco has had quite an important"
+},
+{
+"start": 113,
+"text": "role in setting up the Infectious"
+},
+{
+"start": 115,
+"text": "Disease Institute in Kampala navasca"
+},
+{
+"start": 117,
+"text": "Francis to to say a couple words about"
+},
+{
+"start": 120,
+"text": "that so um welcome everyone and without"
+},
+{
+"start": 122,
+"text": "further Ado over to you Francis"
+},
+{
+"start": 125,
+"text": "thank you for joining us"
+},
+{
+"start": 128,
+"text": "so thank you so much Jeremy and uh it's"
+},
+{
+"start": 130,
+"text": "it's a pleasure that myself and Agnes"
+},
+{
+"start": 134,
+"text": "can"
+},
+{
+"start": 135,
+"text": "share with you"
+},
+{
+"start": 138,
+"text": "know how to leverage Partnerships"
+},
+{
+"start": 139,
+"text": "Innovations"
+},
+{
+"start": 141,
+"text": "another sense to strengthen our home"
+},
+{
+"start": 143,
+"text": "security in Africa"
+},
+{
+"start": 144,
+"text": "but before I go into my presentation I"
+},
+{
+"start": 149,
+"text": "have a short story to share if you look"
+},
+{
+"start": 152,
+"text": "at the slides well"
+},
+{
+"start": 153,
+"text": "the infectious diseases Institute just"
+},
+{
+"start": 156,
+"text": "celebrated 20 years of existence"
+},
+{
+"start": 158,
+"text": "and it was 2002 to 2022"
+},
+{
+"start": 162,
+"text": "and then we have aspiring for the next"
+},
+{
+"start": 165,
+"text": "years"
+},
+{
+"start": 166,
+"text": "and when you look at"
+},
+{
+"start": 169,
+"text": "the slide there are two images"
+},
+{
+"start": 173,
+"text": "which are you know are very captivating"
+},
+{
+"start": 175,
+"text": "to myself and I hope they will be to you"
+},
+{
+"start": 178,
+"text": "so to the left is our latest um"
+},
+{
+"start": 180,
+"text": "headquarters at Kerry University"
+},
+{
+"start": 184,
+"text": "your main campus"
+},
+{
+"start": 185,
+"text": "but when you look at the right"
+},
+{
+"start": 187,
+"text": "it is actually our research"
+},
+{
+"start": 191,
+"text": "which are the celebration of 10 years"
+},
+{
+"start": 192,
+"text": "they"
+},
+{
+"start": 196,
+"text": "from the finding of the renovations to"
+},
+{
+"start": 199,
+"text": "the equipment"
+},
+{
+"start": 201,
+"text": "to uh you know"
+},
+{
+"start": 205,
+"text": "science scientific placements"
+},
+{
+"start": 208,
+"text": "and it has generated a lot of research"
+},
+{
+"start": 211,
+"text": "Immunology"
+},
+{
+"start": 213,
+"text": "pharmacokinetics"
+},
+{
+"start": 214,
+"text": "a lot of phds Channel now that now serve"
+},
+{
+"start": 218,
+"text": "as the senior centers and the"
+},
+{
+"start": 219,
+"text": "organization"
+},
+{
+"start": 221,
+"text": "with myself you know seven of the city"
+},
+{
+"start": 223,
+"text": "leadership"
+},
+{
+"start": 225,
+"text": "so I think the the"
+},
+{
+"start": 228,
+"text": "message here is that part of our visit"
+},
+{
+"start": 231,
+"text": "is a thank you"
+},
+{
+"start": 234,
+"text": "because the idea everything really has"
+},
+{
+"start": 237,
+"text": "the initials in funding that came"
+},
+{
+"start": 239,
+"text": "through Pfizer ucsfather a lot of work"
+},
+{
+"start": 242,
+"text": "so"
+},
+{
+"start": 249,
+"text": "thank you so much to CSM and let me"
+},
+{
+"start": 252,
+"text": "share with you how The Institute has"
+},
+{
+"start": 254,
+"text": "really grown for looking at HIV"
+},
+{
+"start": 256,
+"text": "primarily"
+},
+{
+"start": 258,
+"text": "expanding on that platform consolidating"
+},
+{
+"start": 260,
+"text": "it but now going into Global Health"
+},
+{
+"start": 262,
+"text": "security not only in Uganda but after"
+},
+{
+"start": 267,
+"text": "Wards so the global Health security"
+},
+{
+"start": 268,
+"text": "program is to support Health Systems in"
+},
+{
+"start": 271,
+"text": "Africa to build their capabilities to"
+},
+{
+"start": 273,
+"text": "prevent"
+},
+{
+"start": 274,
+"text": "this is a program that has been in"
+},
+{
+"start": 276,
+"text": "existence from 2016 way before"
+},
+{
+"start": 280,
+"text": "you know the coffee dynamic"
+},
+{
+"start": 282,
+"text": "and our"
+},
+{
+"start": 283,
+"text": "three Focus areas"
+},
+{
+"start": 285,
+"text": "where laboratory by safety and"
+},
+{
+"start": 289,
+"text": "idea"
+},
+{
+"start": 290,
+"text": "and informatics"
+},
+{
+"start": 294,
+"text": "management and medical contributions"
+},
+{
+"start": 295,
+"text": "including infection prevention control"
+},
+{
+"start": 299,
+"text": "so I'll dive quickly into sharing with"
+},
+{
+"start": 302,
+"text": "you the story of"
+},
+{
+"start": 305,
+"text": "contribute to the health security space"
+},
+{
+"start": 307,
+"text": "on the African continent mainly through"
+},
+{
+"start": 310,
+"text": "the different Partnerships that we have"
+},
+{
+"start": 314,
+"text": "an understood the different Innovations"
+},
+{
+"start": 316,
+"text": "I might call it government"
+},
+{
+"start": 320,
+"text": "so as part of our initial setup was"
+},
+{
+"start": 323,
+"text": "mainly working through"
+},
+{
+"start": 326,
+"text": "through the image there is"
+},
+{
+"start": 329,
+"text": "together with the US ambassador"
+},
+{
+"start": 331,
+"text": "launching the national"
+},
+{
+"start": 335,
+"text": "and I think the plan here was as we"
+},
+{
+"start": 338,
+"text": "start setting up health"
+},
+{
+"start": 340,
+"text": "Y and we have nuclear production"
+},
+{
+"start": 343,
+"text": "that will guide or what should be done"
+},
+{
+"start": 345,
+"text": "in the country to inform their health"
+},
+{
+"start": 348,
+"text": "security programming so this is now"
+},
+{
+"start": 350,
+"text": "approved it fits into the joint external"
+},
+{
+"start": 352,
+"text": "evaluation"
+},
+{
+"start": 356,
+"text": "you know you know the benchmark"
+},
+{
+"start": 363,
+"text": "so furthermore we're also partnered with"
+},
+{
+"start": 365,
+"text": "the resolve to save lives and the seven"
+},
+{
+"start": 367,
+"text": "one seven Alliance and this is mainly"
+},
+{
+"start": 369,
+"text": "Tom trade another team who have you know"
+},
+{
+"start": 372,
+"text": "set up the"
+},
+{
+"start": 373,
+"text": "717 Alliance Uganda"
+},
+{
+"start": 376,
+"text": "and this is the alliance that really"
+},
+{
+"start": 377,
+"text": "helps with time and framework for"
+},
+{
+"start": 379,
+"text": "preparedness and response"
+},
+{
+"start": 381,
+"text": "this is a filmography of rolled out in"
+},
+{
+"start": 383,
+"text": "the different"
+},
+{
+"start": 387,
+"text": "well"
+},
+{
+"start": 388,
+"text": "and we have managed to use it as"
+},
+{
+"start": 392,
+"text": "a benchmark but how countries of Africa"
+},
+{
+"start": 397,
+"text": "are able you know to"
+},
+{
+"start": 398,
+"text": "be able to identify"
+},
+{
+"start": 401,
+"text": "you know afraid in seven days five"
+},
+{
+"start": 403,
+"text": "minutes and until Friday one day and set"
+},
+{
+"start": 406,
+"text": "up a responsible"
+},
+{
+"start": 409,
+"text": "so this has been piloted in Uganda all"
+},
+{
+"start": 412,
+"text": "out on the continent"
+},
+{
+"start": 413,
+"text": "and now we have been able to start right"
+},
+{
+"start": 415,
+"text": "understands you know across the"
+},
+{
+"start": 418,
+"text": "continent"
+},
+{
+"start": 421,
+"text": "um the next is on um"
+},
+{
+"start": 432,
+"text": "yeah so that is mainly the story around"
+},
+{
+"start": 434,
+"text": "our health policy legislation and"
+},
+{
+"start": 438,
+"text": "setting up the National Action Plan"
+},
+{
+"start": 441,
+"text": "now once you're finished setting up"
+},
+{
+"start": 443,
+"text": "those policies and the plans we've moved"
+},
+{
+"start": 446,
+"text": "into now the real had called the work"
+},
+{
+"start": 448,
+"text": "and part of the initial efforts have"
+},
+{
+"start": 450,
+"text": "been on antimicrobial resistance and"
+},
+{
+"start": 452,
+"text": "here through you know Partnerships with"
+},
+{
+"start": 454,
+"text": "the"
+},
+{
+"start": 455,
+"text": "UK flaming fund country Grant they've"
+},
+{
+"start": 458,
+"text": "managed to set up the National Action"
+},
+{
+"start": 459,
+"text": "Plan"
+},
+{
+"start": 461,
+"text": "and this action plan is mainly to"
+},
+{
+"start": 463,
+"text": "facilitate stewardship structures and"
+},
+{
+"start": 465,
+"text": "also surveillance systems"
+},
+{
+"start": 467,
+"text": "and here we know a part of the one that"
+},
+{
+"start": 470,
+"text": "we"
+},
+{
+"start": 472,
+"text": "tools roll out the who"
+},
+{
+"start": 476,
+"text": "the surveillance system and Uganda is a"
+},
+{
+"start": 479,
+"text": "country has been the past"
+},
+{
+"start": 481,
+"text": "African to have a fully structured AMR"
+},
+{
+"start": 483,
+"text": "surveillance program that can be able to"
+},
+{
+"start": 485,
+"text": "systematically collect the samples to"
+},
+{
+"start": 487,
+"text": "the"
+},
+{
+"start": 489,
+"text": "student and inform someone resistance"
+},
+{
+"start": 490,
+"text": "button"
+},
+{
+"start": 491,
+"text": "and also have a huge biorepository"
+},
+{
+"start": 494,
+"text": "python"
+},
+{
+"start": 496,
+"text": "is"
+},
+{
+"start": 501,
+"text": "sues that contributed to a lot of"
+},
+{
+"start": 504,
+"text": "resistance that we see it specialized"
+},
+{
+"start": 506,
+"text": "for the care units"
+},
+{
+"start": 507,
+"text": "[Music]"
+},
+{
+"start": 509,
+"text": "so on top of the huge biobank for some"
+},
+{
+"start": 512,
+"text": "of this resistance isolated metadata we"
+},
+{
+"start": 515,
+"text": "have also managed to set up at that time"
+},
+{
+"start": 519,
+"text": "and this is a system that is housed at"
+},
+{
+"start": 521,
+"text": "the Public Health Emergency Operations"
+},
+{
+"start": 524,
+"text": "so what is spiritual mode resistance"
+},
+{
+"start": 526,
+"text": "brings together data from three line"
+},
+{
+"start": 529,
+"text": "Ministries"
+},
+{
+"start": 531,
+"text": "so we have the water environment through"
+},
+{
+"start": 533,
+"text": "the environmental working service"
+},
+{
+"start": 535,
+"text": "to active and passive surveillance"
+},
+{
+"start": 538,
+"text": "poetry"
+},
+{
+"start": 539,
+"text": "and then through most of the ministry"
+},
+{
+"start": 541,
+"text": "mainly through the surveillance and some"
+},
+{
+"start": 545,
+"text": "respiration from the human population"
+},
+{
+"start": 547,
+"text": "so it is both the surveillance for the"
+},
+{
+"start": 549,
+"text": "resistance but also submittance"
+},
+{
+"start": 554,
+"text": "and all this data comes together in one"
+},
+{
+"start": 556,
+"text": "central point where you can"
+},
+{
+"start": 557,
+"text": "evaluate"
+},
+{
+"start": 564,
+"text": "in this sector"
+},
+{
+"start": 565,
+"text": "so that is the story around our"
+},
+{
+"start": 567,
+"text": "experience"
+},
+{
+"start": 570,
+"text": "so then the other area that we are"
+},
+{
+"start": 572,
+"text": "mostly invested in is"
+},
+{
+"start": 580,
+"text": "management curriculum and this is mainly"
+},
+{
+"start": 583,
+"text": "looking at and ensuring the healthcare"
+},
+{
+"start": 585,
+"text": "workers are capacity"
+},
+{
+"start": 587,
+"text": "you know"
+},
+{
+"start": 591,
+"text": "and also supporting"
+},
+{
+"start": 595,
+"text": "Uganda"
+},
+{
+"start": 596,
+"text": "education event"
+},
+{
+"start": 601,
+"text": "ually especially the years"
+},
+{
+"start": 603,
+"text": "but as it lead us to channel arts and"
+},
+{
+"start": 605,
+"text": "material on how to establish a national"
+},
+{
+"start": 607,
+"text": "inventory with database and also the"
+},
+{
+"start": 611,
+"text": "training program on various countries"
+},
+{
+"start": 616,
+"text": "um recently we have moved into a vaccine"
+},
+{
+"start": 618,
+"text": "preventable diseases program and this"
+},
+{
+"start": 621,
+"text": "was mainly at the people of the pandemic"
+},
+{
+"start": 623,
+"text": "where we see funding make history"
+},
+{
+"start": 629,
+"text": "and uh what here was to increase"
+},
+{
+"start": 631,
+"text": "covid-19 vaccination"
+},
+{
+"start": 635,
+"text": "so we are the lead implementing"
+},
+{
+"start": 637,
+"text": "background"
+},
+{
+"start": 640,
+"text": "and ensuring that all key populations"
+},
+{
+"start": 646,
+"text": "the second was to work with our national"
+},
+{
+"start": 648,
+"text": "problem Authority vigilance"
+},
+{
+"start": 651,
+"text": "and here we set up and programming the"
+},
+{
+"start": 653,
+"text": "national"
+},
+{
+"start": 654,
+"text": "entrepreneur was a mechanism how"
+},
+{
+"start": 658,
+"text": "history could be"
+},
+{
+"start": 659,
+"text": "foreign"
+},
+{
+"start": 666,
+"text": "but also through this work we have"
+},
+{
+"start": 668,
+"text": "managed to receive more funding"
+},
+{
+"start": 672,
+"text": "which is going to expand the commit"
+},
+{
+"start": 675,
+"text": "vaccination"
+},
+{
+"start": 676,
+"text": "other you know"
+},
+{
+"start": 678,
+"text": "platforms for resource"
+},
+{
+"start": 682,
+"text": "so through that work we managed to go"
+},
+{
+"start": 685,
+"text": "into a very competitive Branch through"
+},
+{
+"start": 687,
+"text": "the MasterCard Foundation"
+},
+{
+"start": 689,
+"text": "here we are partnering with Africa Union"
+},
+{
+"start": 694,
+"text": "program"
+},
+{
+"start": 698,
+"text": "so this program uh"
+},
+{
+"start": 706,
+"text": "but also I really wanted to highlight"
+},
+{
+"start": 708,
+"text": "that the UCSF is part of the Consortium"
+},
+{
+"start": 711,
+"text": "where they are coming you know the"
+},
+{
+"start": 712,
+"text": "implementation science program to ensure"
+},
+{
+"start": 715,
+"text": "that"
+},
+{
+"start": 719,
+"text": "15 Africa"
+},
+{
+"start": 726,
+"text": "so broadly under this work where we're"
+},
+{
+"start": 729,
+"text": "now in Africa"
+},
+{
+"start": 730,
+"text": "partner we have been able to develop"
+},
+{
+"start": 733,
+"text": "engineering protocol for them"
+},
+{
+"start": 735,
+"text": "and this protocol is being rolled out"
+},
+{
+"start": 737,
+"text": "now"
+},
+{
+"start": 739,
+"text": "who are different"
+},
+{
+"start": 742,
+"text": "to look at the you know you know the"
+},
+{
+"start": 743,
+"text": "Copic vaccine Effectiveness to assess"
+},
+{
+"start": 746,
+"text": "the impact of these academic one"
+},
+{
+"start": 749,
+"text": "Healthcare Systems looking at the key"
+},
+{
+"start": 751,
+"text": "performance in the cases and also the"
+},
+{
+"start": 753,
+"text": "countries well without supporting them"
+},
+{
+"start": 755,
+"text": "to set up a National Fire repository so"
+},
+{
+"start": 757,
+"text": "this is"
+},
+{
+"start": 760,
+"text": "examples which can inform the future"
+},
+{
+"start": 763,
+"text": "trials and programs and also service"
+},
+{
+"start": 766,
+"text": "Advantage management"
+},
+{
+"start": 767,
+"text": "towards an academic Consulting"
+},
+{
+"start": 770,
+"text": "for health Security in Africa which is"
+},
+{
+"start": 772,
+"text": "part of the"
+},
+{
+"start": 774,
+"text": "bigger visions"
+},
+{
+"start": 775,
+"text": "you see yourself"
+},
+{
+"start": 786,
+"text": "um that is about the vaccine preventable"
+},
+{
+"start": 788,
+"text": "disease disease now when we go into the"
+},
+{
+"start": 790,
+"text": "laboratory systems"
+},
+{
+"start": 792,
+"text": "here the work has been mainly around"
+},
+{
+"start": 794,
+"text": "accreditation but also having facilities"
+},
+{
+"start": 797,
+"text": "that can be"
+},
+{
+"start": 800,
+"text": "can be used during"
+},
+{
+"start": 801,
+"text": "and here we have brought to the National"
+},
+{
+"start": 810,
+"text": "and this is really helped because in the"
+},
+{
+"start": 812,
+"text": "recent Ebola outbreak from the first"
+},
+{
+"start": 813,
+"text": "time in Uganda we had two Labs that had"
+},
+{
+"start": 815,
+"text": "capacity"
+},
+{
+"start": 817,
+"text": "testing and the confirmation virus which"
+},
+{
+"start": 820,
+"text": "was"
+},
+{
+"start": 824,
+"text": "but also we have managed to work with"
+},
+{
+"start": 827,
+"text": "the joint mobile and Magic this is"
+},
+{
+"start": 829,
+"text": "clinical capability this is the Henry"
+},
+{
+"start": 830,
+"text": "Jackson Foundation"
+},
+{
+"start": 832,
+"text": "to set up laboratory capacity for"
+},
+{
+"start": 835,
+"text": "High qualities pathogens how can"
+},
+{
+"start": 839,
+"text": "foreign"
+},
+{
+"start": 874,
+"text": "we're doing in up to 85 percent of the"
+},
+{
+"start": 878,
+"text": "healthcare facility"
+},
+{
+"start": 879,
+"text": "facility"
+},
+{
+"start": 880,
+"text": "and here we are working a different"
+},
+{
+"start": 884,
+"text": "positions"
+},
+{
+"start": 886,
+"text": "or"
+},
+{
+"start": 888,
+"text": "CDC you know to look at these cells"
+},
+{
+"start": 892,
+"text": "and what has been the special ask for"
+},
+{
+"start": 895,
+"text": "the ministries of Health has been how do"
+},
+{
+"start": 898,
+"text": "we develop ideas"
+},
+{
+"start": 901,
+"text": "because a lot of the data is being"
+},
+{
+"start": 902,
+"text": "generated through these patient data"
+},
+{
+"start": 906,
+"text": "that is"
+},
+{
+"start": 907,
+"text": "together"
+},
+{
+"start": 910,
+"text": "and start profiling and predicting some"
+},
+{
+"start": 913,
+"text": "of the outbreaks"
+},
+{
+"start": 915,
+"text": "considering the Marine airport support"
+},
+{
+"start": 917,
+"text": "for imagine"
+},
+{
+"start": 918,
+"text": "you know this is not"
+},
+{
+"start": 921,
+"text": "um as I come to I think the end of my"
+},
+{
+"start": 924,
+"text": "slides"
+},
+{
+"start": 925,
+"text": "you have also moved into a"
+},
+{
+"start": 928,
+"text": "on medical content"
+},
+{
+"start": 930,
+"text": "and yes to establish"
+},
+{
+"start": 936,
+"text": "and part of the work here is mainly"
+},
+{
+"start": 939,
+"text": "around"
+},
+{
+"start": 941,
+"text": "what are the best models apply"
+},
+{
+"start": 946,
+"text": "to the best"
+},
+{
+"start": 953,
+"text": "you know week in week out to prepare"
+},
+{
+"start": 956,
+"text": "and also you know looking at some of"
+},
+{
+"start": 958,
+"text": "like the part the versions We have many"
+},
+{
+"start": 960,
+"text": "people will be validations of the human"
+},
+{
+"start": 962,
+"text": "Irish system"
+},
+{
+"start": 969,
+"text": "of"
+},
+{
+"start": 971,
+"text": "opportunity just a few"
+},
+{
+"start": 974,
+"text": "you might get your results in less than"
+},
+{
+"start": 975,
+"text": "that"
+},
+{
+"start": 976,
+"text": "is progressing to the fdm"
+},
+{
+"start": 983,
+"text": "so I thank you so much for listening to"
+},
+{
+"start": 985,
+"text": "me and I'll hand over to my colleague"
+},
+{
+"start": 987,
+"text": "partners share with us the data science"
+},
+{
+"start": 994,
+"text": "message about"
+},
+{
+"start": 997,
+"text": "okay thank you Francis"
+},
+{
+"start": 999,
+"text": "so I'll tell you briefly about the"
+},
+{
+"start": 1002,
+"text": "academic center of excellence in"
+},
+{
+"start": 1005,
+"text": "bioinformatics and data intensities"
+},
+{
+"start": 1009,
+"text": "sciences and the IDI"
+},
+{
+"start": 1011,
+"text": "OT and this is an NIH funded"
+},
+{
+"start": 1015,
+"text": "um"
+},
+{
+"start": 1015,
+"text": "any expanded partnership that was"
+},
+{
+"start": 1017,
+"text": "founded in 2019"
+},
+{
+"start": 1019,
+"text": "and the center is aimed at creating"
+},
+{
+"start": 1023,
+"text": "capacity in the use of high performing"
+},
+{
+"start": 1026,
+"text": "high performance Computing strengthening"
+},
+{
+"start": 1028,
+"text": "capacity around by informatics data"
+},
+{
+"start": 1031,
+"text": "science which enhanced visualization"
+},
+{
+"start": 1033,
+"text": "capacities"
+},
+{
+"start": 1034,
+"text": "to support our research and training"
+},
+{
+"start": 1036,
+"text": "that will really inform our health in"
+},
+{
+"start": 1039,
+"text": "Africa so the ace as I refer to it they"
+},
+{
+"start": 1042,
+"text": "are on top really focuses on going for"
+},
+{
+"start": 1044,
+"text": "markets that are science modeling hpcs"
+},
+{
+"start": 1047,
+"text": "virtual reality and really conductive"
+},
+{
+"start": 1050,
+"text": "workarounds research and training"
+},
+{
+"start": 1053,
+"text": "University and the different partners"
+},
+{
+"start": 1056,
+"text": "that work with the idea"
+},
+{
+"start": 1059,
+"text": "so the ace has been successful in"
+},
+{
+"start": 1062,
+"text": "training to date uh it has accredited"
+},
+{
+"start": 1065,
+"text": "Masters and PhD training program with"
+},
+{
+"start": 1069,
+"text": "macaron University that was accredited"
+},
+{
+"start": 1071,
+"text": "in 2019"
+},
+{
+"start": 1073,
+"text": "and about close to 70 Masters Master"
+},
+{
+"start": 1076,
+"text": "students and 15 PhD students have been"
+},
+{
+"start": 1079,
+"text": "trained by this"
+},
+{
+"start": 1081,
+"text": "and we are doing a lot of work around"
+},
+{
+"start": 1082,
+"text": "African genomic medical training the"
+},
+{
+"start": 1086,
+"text": "aces Affiliated to the H3 bionics"
+},
+{
+"start": 1088,
+"text": "bioinformatics center that is in South"
+},
+{
+"start": 1090,
+"text": "Africa and there's a lot of capacity"
+},
+{
+"start": 1093,
+"text": "building through this partnership with"
+},
+{
+"start": 1095,
+"text": "different African countries in some"
+},
+{
+"start": 1097,
+"text": "Africa and recently the ace has been"
+},
+{
+"start": 1101,
+"text": "accredited by the Africa CDC as a host"
+},
+{
+"start": 1104,
+"text": "Institution for pathogenic genomics"
+},
+{
+"start": 1106,
+"text": "training and fellowship that is caused a"
+},
+{
+"start": 1109,
+"text": "couple of companies at McClure"
+},
+{
+"start": 1111,
+"text": "University so there's a lot of capacity"
+},
+{
+"start": 1113,
+"text": "building going on particularly around"
+},
+{
+"start": 1115,
+"text": "the African students and just trying to"
+},
+{
+"start": 1118,
+"text": "see how we can increase capacity on the"
+},
+{
+"start": 1120,
+"text": "continent"
+},
+{
+"start": 1122,
+"text": "with regards to infrastructure based on"
+},
+{
+"start": 1125,
+"text": "compute power"
+},
+{
+"start": 1126,
+"text": "uh about 40 and as you see with 40 nodes"
+},
+{
+"start": 1130,
+"text": "quite a big space according to gigabytes"
+},
+{
+"start": 1133,
+"text": "and a lot of capacity that remains under"
+},
+{
+"start": 1135,
+"text": "utilized because of the um you know the"
+},
+{
+"start": 1138,
+"text": "Intensive the need to use these"
+},
+{
+"start": 1141,
+"text": "facilities and capacity"
+},
+{
+"start": 1144,
+"text": "available so"
+},
+{
+"start": 1146,
+"text": "IL level watching we do have an"
+},
+{
+"start": 1148,
+"text": "inventure that helps with the power"
+},
+{
+"start": 1150,
+"text": "scientists as it's a very common"
+},
+{
+"start": 1152,
+"text": "currency with mics"
+},
+{
+"start": 1154,
+"text": "and most importantly the ace actually"
+},
+{
+"start": 1156,
+"text": "Partners in the data science Africa"
+},
+{
+"start": 1159,
+"text": "initiative through the open data science"
+},
+{
+"start": 1161,
+"text": "platform which is called erazi that is"
+},
+{
+"start": 1164,
+"text": "providing a space for high level"
+},
+{
+"start": 1166,
+"text": "modeling"
+},
+{
+"start": 1170,
+"text": "in regards to visualization"
+},
+{
+"start": 1173,
+"text": "we are privileged to have one of few"
+},
+{
+"start": 1175,
+"text": "virtual reality labs in Africa and this"
+},
+{
+"start": 1179,
+"text": "is just one of two other centers in the"
+},
+{
+"start": 1181,
+"text": "continent and the ace has really been uh"
+},
+{
+"start": 1184,
+"text": "at the Forefront of you know making 3D a"
+},
+{
+"start": 1186,
+"text": "reality VR and using these facilities in"
+},
+{
+"start": 1190,
+"text": "training African Scholars around virtual"
+},
+{
+"start": 1193,
+"text": "training in covid-19 infection"
+},
+{
+"start": 1195,
+"text": "prevention using VR looking at how we"
+},
+{
+"start": 1198,
+"text": "can recruit resources for training"
+},
+{
+"start": 1200,
+"text": "medical students around surgical"
+},
+{
+"start": 1202,
+"text": "procedures in trauma and"
+},
+{
+"start": 1205,
+"text": "so it's increasingly a very good"
+},
+{
+"start": 1207,
+"text": "resource between the Mercury University"
+},
+{
+"start": 1209,
+"text": "ecosystem and other universities in the"
+},
+{
+"start": 1212,
+"text": "continent"
+},
+{
+"start": 1215,
+"text": "with regards to genomics research we do"
+},
+{
+"start": 1218,
+"text": "have a lot of Partnerships with our"
+},
+{
+"start": 1220,
+"text": "researchers going on in the African CDC"
+},
+{
+"start": 1222,
+"text": "through the PGI this is a paper and"
+},
+{
+"start": 1225,
+"text": "genomic initiative and we have one of"
+},
+{
+"start": 1228,
+"text": "our Representatives Dr Gerald Cora who"
+},
+{
+"start": 1230,
+"text": "is doing work around pathogen detection"
+},
+{
+"start": 1233,
+"text": "in children within the HIV and"
+},
+{
+"start": 1235,
+"text": "presenting plant malaria February"
+},
+{
+"start": 1237,
+"text": "illnesses looking at how to leverage"
+},
+{
+"start": 1240,
+"text": "adverts around metagenomics so we're"
+},
+{
+"start": 1242,
+"text": "excited to be in this space where we can"
+},
+{
+"start": 1245,
+"text": "learn and Leverage The advances in"
+},
+{
+"start": 1247,
+"text": "metagenomics"
+},
+{
+"start": 1251,
+"text": "with regards to funding and preparedness"
+},
+{
+"start": 1255,
+"text": "so at the Forefront we're getting its"
+},
+{
+"start": 1258,
+"text": "way around the pandemic preparedness and"
+},
+{
+"start": 1261,
+"text": "using early warning signs to look at how"
+},
+{
+"start": 1263,
+"text": "we can leverage african-led data sources"
+},
+{
+"start": 1266,
+"text": "if you look to the left that is the"
+},
+{
+"start": 1268,
+"text": "poster that was using"
+},
+{
+"start": 1270,
+"text": "data from the community these are"
+},
+{
+"start": 1272,
+"text": "Community radio data using natural"
+},
+{
+"start": 1274,
+"text": "language processing to look at what the"
+},
+{
+"start": 1276,
+"text": "community was talking about covid-19 and"
+},
+{
+"start": 1279,
+"text": "the misinformation we combined that with"
+},
+{
+"start": 1281,
+"text": "air quality data in Kampala use Mobility"
+},
+{
+"start": 1285,
+"text": "data in uh in the city and merge those"
+},
+{
+"start": 1288,
+"text": "to see if we can predict and forecast"
+},
+{
+"start": 1291,
+"text": "covid-19 during the pandemic at the end"
+},
+{
+"start": 1294,
+"text": "with regards to modeling the monkey"
+},
+{
+"start": 1296,
+"text": "folks we also are starting to look at"
+},
+{
+"start": 1298,
+"text": "what uh how this can be"
+},
+{
+"start": 1301,
+"text": "predicted during pandemics and then use"
+},
+{
+"start": 1303,
+"text": "the data that is available in the in the"
+},
+{
+"start": 1306,
+"text": "research environment"
+},
+{
+"start": 1309,
+"text": "and then these are some of our key"
+},
+{
+"start": 1310,
+"text": "Publications that continue to grow work"
+},
+{
+"start": 1313,
+"text": "around building capacity in"
+},
+{
+"start": 1314,
+"text": "bioinformatics and mentorship in lmics"
+},
+{
+"start": 1317,
+"text": "using VR for Kodi 19 hand washing and"
+},
+{
+"start": 1321,
+"text": "best training in Uganda air pollution"
+},
+{
+"start": 1325,
+"text": "and Mobility patterns in Uganda and the"
+},
+{
+"start": 1328,
+"text": "cities and how this affects transmission"
+},
+{
+"start": 1331,
+"text": "of equipment 19 and other respiratory"
+},
+{
+"start": 1335,
+"text": "infections and again one other use where"
+},
+{
+"start": 1337,
+"text": "we are looking at Community practices or"
+},
+{
+"start": 1340,
+"text": "by entire microbial and antimicrobials"
+},
+{
+"start": 1343,
+"text": "and how these were affected by the"
+},
+{
+"start": 1345,
+"text": "pandemic"
+},
+{
+"start": 1346,
+"text": "so this is kind of the evidence that"
+},
+{
+"start": 1348,
+"text": "we're generating through this"
+},
+{
+"start": 1350,
+"text": "under to contribute to a pandemic"
+},
+{
+"start": 1354,
+"text": "and then I'll now switch to my heart of"
+},
+{
+"start": 1356,
+"text": "the African population health research"
+},
+{
+"start": 1358,
+"text": "center"
+},
+{
+"start": 1359,
+"text": "is best in Nairobi Kenya where I helped"
+},
+{
+"start": 1362,
+"text": "you did a science program"
+},
+{
+"start": 1364,
+"text": "Nairobi in kidsuro and it's an African"
+},
+{
+"start": 1368,
+"text": "think that's registered in the U.S"
+},
+{
+"start": 1370,
+"text": "but headquartered in Nairobi Kenya with"
+},
+{
+"start": 1374,
+"text": "a West African office in Senegal today's"
+},
+{
+"start": 1377,
+"text": "nhrc has um"
+},
+{
+"start": 1380,
+"text": "a footprint in close to 35 of the"
+},
+{
+"start": 1383,
+"text": "African countries doing work around"
+},
+{
+"start": 1385,
+"text": "research and research related capacity"
+},
+{
+"start": 1388,
+"text": "strengthening initiatives the staff base"
+},
+{
+"start": 1391,
+"text": "is mainly postdoc and PhD Scholars about"
+},
+{
+"start": 1395,
+"text": "200 and most of these are coming from 15"
+},
+{
+"start": 1398,
+"text": "African countries with a few from the"
+},
+{
+"start": 1400,
+"text": "U.S and Spain so the mission is really"
+},
+{
+"start": 1403,
+"text": "generate evidence and strengthen"
+},
+{
+"start": 1405,
+"text": "research and capacity in Africa strong"
+},
+{
+"start": 1408,
+"text": "in the r d and engage policy to inform"
+},
+{
+"start": 1411,
+"text": "action on health and development and"
+},
+{
+"start": 1414,
+"text": "this is through a partnership model with"
+},
+{
+"start": 1415,
+"text": "a different uh Scholars and different"
+},
+{
+"start": 1418,
+"text": "projects in the Africa and the other in"
+},
+{
+"start": 1420,
+"text": "the rest of Africa looking at interacts"
+},
+{
+"start": 1422,
+"text": "tracking Knowledge Management and most"
+},
+{
+"start": 1424,
+"text": "importantly policy engagement and"
+},
+{
+"start": 1426,
+"text": "communication as research is being"
+},
+{
+"start": 1428,
+"text": "conducted as the last mile to the"
+},
+{
+"start": 1430,
+"text": "research like to start going in the"
+},
+{
+"start": 1432,
+"text": "center"
+},
+{
+"start": 1434,
+"text": "just take you through the four program"
+},
+{
+"start": 1436,
+"text": "priorities for apachrc the past is the"
+},
+{
+"start": 1439,
+"text": "health and well-being where we're doing"
+},
+{
+"start": 1441,
+"text": "work around nutrition and Food Systems"
+},
+{
+"start": 1443,
+"text": "sexual reproductive health and"
+},
+{
+"start": 1445,
+"text": "Adolescent health and child health"
+},
+{
+"start": 1447,
+"text": "looking at chronic disease management"
+},
+{
+"start": 1449,
+"text": "Health System strengthening of recent"
+},
+{
+"start": 1453,
+"text": "emerging and reimagining factions they"
+},
+{
+"start": 1455,
+"text": "may also doing work around human"
+},
+{
+"start": 1457,
+"text": "development this is early childhood"
+},
+{
+"start": 1459,
+"text": "development youth transition to work"
+},
+{
+"start": 1461,
+"text": "gender education and higher research"
+},
+{
+"start": 1463,
+"text": "high education research and then the"
+},
+{
+"start": 1466,
+"text": "third is population Dynamics where we"
+},
+{
+"start": 1468,
+"text": "are looking really at migration and"
+},
+{
+"start": 1470,
+"text": "urbanization in the Africa Africa in"
+},
+{
+"start": 1472,
+"text": "Africa organizational sustainability"
+},
+{
+"start": 1474,
+"text": "water and sanitation aging examinants of"
+},
+{
+"start": 1478,
+"text": "fertility and uh host the Nairobi Urban"
+},
+{
+"start": 1483,
+"text": "Health demographic surveillance which is"
+},
+{
+"start": 1485,
+"text": "a slum one of the biggest slum"
+},
+{
+"start": 1487,
+"text": "surveillance sites in Nairobi and then"
+},
+{
+"start": 1490,
+"text": "to the list to the right is the data"
+},
+{
+"start": 1492,
+"text": "science program which I lead and for"
+},
+{
+"start": 1494,
+"text": "this we are trying to build Federated"
+},
+{
+"start": 1496,
+"text": "platforms and systems that are going to"
+},
+{
+"start": 1498,
+"text": "support research if you're looking at"
+},
+{
+"start": 1500,
+"text": "the whole data governance in Africa how"
+},
+{
+"start": 1503,
+"text": "are the Frameworks what what is"
+},
+{
+"start": 1505,
+"text": "available there's a lot of uh data data"
+},
+{
+"start": 1508,
+"text": "protection Frameworks and some countries"
+},
+{
+"start": 1510,
+"text": "have something how so looking at trying"
+},
+{
+"start": 1512,
+"text": "to harmonize some of these and working"
+},
+{
+"start": 1513,
+"text": "things with African CDC looking at their"
+},
+{
+"start": 1516,
+"text": "application of ml machine learning and"
+},
+{
+"start": 1519,
+"text": "social intelligence and mathematic"
+},
+{
+"start": 1521,
+"text": "modeling and of course building capacity"
+},
+{
+"start": 1523,
+"text": "in Africa around making data Fair"
+},
+{
+"start": 1526,
+"text": "harmonizing this data and how we can use"
+},
+{
+"start": 1529,
+"text": "this to inform our population Health in"
+},
+{
+"start": 1531,
+"text": "Africa and then I'll talk about the"
+},
+{
+"start": 1534,
+"text": "Inspire Network which is house under the"
+},
+{
+"start": 1536,
+"text": "data science program"
+},
+{
+"start": 1538,
+"text": "so Inspire stands for implementation"
+},
+{
+"start": 1540,
+"text": "research for sharing population"
+},
+{
+"start": 1542,
+"text": "information from research entities in"
+},
+{
+"start": 1545,
+"text": "Africa it's it's a Espino from the"
+},
+{
+"start": 1548,
+"text": "in-depth Network which was looking at"
+},
+{
+"start": 1550,
+"text": "data from surveillance sites health"
+},
+{
+"start": 1553,
+"text": "demographical"
+},
+{
+"start": 1554,
+"text": "sites in Africa today since Arab has"
+},
+{
+"start": 1558,
+"text": "partners with a close to 15 htss sites"
+},
+{
+"start": 1561,
+"text": "in seven countries and three of the"
+},
+{
+"start": 1564,
+"text": "African Union regions so for this we"
+},
+{
+"start": 1566,
+"text": "have representatives of community data"
+},
+{
+"start": 1568,
+"text": "coming in from francophone and agrofund"
+},
+{
+"start": 1570,
+"text": "countries you can aim to build different"
+},
+{
+"start": 1573,
+"text": "inspired nodes to coordinate work in the"
+},
+{
+"start": 1575,
+"text": "different Au regions so the goal of"
+},
+{
+"start": 1578,
+"text": "inspire is to build a platform where we"
+},
+{
+"start": 1581,
+"text": "can use community health research to"
+},
+{
+"start": 1582,
+"text": "inform population health"
+},
+{
+"start": 1584,
+"text": "make sure that we can create standards"
+},
+{
+"start": 1587,
+"text": "where these data findable accessible"
+},
+{
+"start": 1590,
+"text": "interoperable and reusable"
+},
+{
+"start": 1592,
+"text": "Leverage The advances around data"
+},
+{
+"start": 1594,
+"text": "analytics and what is coming out of this"
+},
+{
+"start": 1597,
+"text": "interview the needs to customize some of"
+},
+{
+"start": 1599,
+"text": "the data standards for African data"
+},
+{
+"start": 1602,
+"text": "there are lots of Standards out there"
+},
+{
+"start": 1603,
+"text": "but if you look at if you're to"
+},
+{
+"start": 1605,
+"text": "harmonize this data for collaborative"
+},
+{
+"start": 1607,
+"text": "and full research it's some of the data"
+},
+{
+"start": 1610,
+"text": "do not fix the international recognized"
+},
+{
+"start": 1612,
+"text": "standards so we're taking the lead to"
+},
+{
+"start": 1615,
+"text": "customize this and create new"
+},
+{
+"start": 1616,
+"text": "vocabularies that will match the data"
+},
+{
+"start": 1619,
+"text": "that is generated in Africa so the hdst"
+},
+{
+"start": 1621,
+"text": "sites are contributing to"
+},
+{
+"start": 1623,
+"text": "estimates or looking at how we can"
+},
+{
+"start": 1626,
+"text": "quickly get estimate of a sustainable"
+},
+{
+"start": 1628,
+"text": "development goals estimate and Global"
+},
+{
+"start": 1630,
+"text": "burden of disease and of course increase"
+},
+{
+"start": 1632,
+"text": "health literacy from whatever data are"
+},
+{
+"start": 1635,
+"text": "limited in the African communities"
+},
+{
+"start": 1639,
+"text": "so I currently lead the Inspire Network"
+},
+{
+"start": 1641,
+"text": "and will be happy to to talk more about"
+},
+{
+"start": 1644,
+"text": "this"
+},
+{
+"start": 1645,
+"text": "in terms of"
+},
+{
+"start": 1658,
+"text": "sorry"
+},
+{
+"start": 1670,
+"text": "okay"
+},
+{
+"start": 1673,
+"text": "all right so this is the slide again"
+},
+{
+"start": 1675,
+"text": "just talking more about how we can"
+},
+{
+"start": 1678,
+"text": "Leverage The Inspire Network as a"
+},
+{
+"start": 1680,
+"text": "platform for"
+},
+{
+"start": 1681,
+"text": "conducting a new and targeted by Azure"
+},
+{
+"start": 1684,
+"text": "surveys that can collect targeted"
+},
+{
+"start": 1686,
+"text": "information around and communicable"
+},
+{
+"start": 1689,
+"text": "diseases merging this with available"
+},
+{
+"start": 1691,
+"text": "health and demographic surveillance data"
+},
+{
+"start": 1694,
+"text": "to quickly merge with big data and"
+},
+{
+"start": 1697,
+"text": "machine learning combining these with"
+},
+{
+"start": 1699,
+"text": "climates are already existing Ministry"
+},
+{
+"start": 1702,
+"text": "of Health Data and dhis2 looking at"
+},
+{
+"start": 1705,
+"text": "different original data sets that are"
+},
+{
+"start": 1708,
+"text": "coming through coming out through large"
+},
+{
+"start": 1710,
+"text": "sexual productive health programs like"
+},
+{
+"start": 1712,
+"text": "the countdown 2030 so we want to use"
+},
+{
+"start": 1714,
+"text": "these platforms to be our Revenue as"
+},
+{
+"start": 1717,
+"text": "sorry to be a platform where we can use"
+},
+{
+"start": 1720,
+"text": "big data analytics to inform the"
+},
+{
+"start": 1722,
+"text": "continental and Global indicators that"
+},
+{
+"start": 1724,
+"text": "fit into the Africa 2063 agenda and most"
+},
+{
+"start": 1728,
+"text": "importantly get quick insights around"
+},
+{
+"start": 1730,
+"text": "the sustainable development goals and"
+},
+{
+"start": 1732,
+"text": "human rights indicators in Africa so"
+},
+{
+"start": 1735,
+"text": "that is the power of the inspire and um"
+},
+{
+"start": 1737,
+"text": "I'll just increase the talk with a few"
+},
+{
+"start": 1740,
+"text": "of this ongoing projects foreign"
+},
+{
+"start": 1744,
+"text": "projects"
+},
+{
+"start": 1750,
+"text": "that we are working one exercise"
+},
+{
+"start": 1754,
+"text": "features so our initial funding came in"
+},
+{
+"start": 1756,
+"text": "through welcome trust that was looking"
+},
+{
+"start": 1758,
+"text": "at uh creating an Inspire platform an"
+},
+{
+"start": 1761,
+"text": "African LED platform where researchers"
+},
+{
+"start": 1763,
+"text": "can upload their data but with the"
+},
+{
+"start": 1765,
+"text": "blueprints of this platform look like"
+},
+{
+"start": 1767,
+"text": "and then we moved on to getting a grant"
+},
+{
+"start": 1770,
+"text": "from the ivrc in Canada to look at"
+},
+{
+"start": 1774,
+"text": "excess mortality in Africa"
+},
+{
+"start": 1776,
+"text": "Africa covet and this data were"
+},
+{
+"start": 1778,
+"text": "harmonized from Kenya Malawi and Uganda"
+},
+{
+"start": 1780,
+"text": "and seeing the impact of covid-19 in"
+},
+{
+"start": 1783,
+"text": "Africa and then the last moving forward"
+},
+{
+"start": 1786,
+"text": "we then continue to develop this"
+},
+{
+"start": 1789,
+"text": "platform and seeing how best we can"
+},
+{
+"start": 1791,
+"text": "leverage technology different aspects"
+},
+{
+"start": 1794,
+"text": "the infrastructure is out there to"
+},
+{
+"start": 1797,
+"text": "create a platform where we can use this"
+},
+{
+"start": 1799,
+"text": "for a lot of population health research"
+},
+{
+"start": 1802,
+"text": "then in 2021 we received a pitch project"
+},
+{
+"start": 1804,
+"text": "that is again harmonized in copy 19 data"
+},
+{
+"start": 1807,
+"text": "in three or four African countries again"
+},
+{
+"start": 1810,
+"text": "looking at modeling the impacts of"
+},
+{
+"start": 1812,
+"text": "bakobi 19 of your outcome we also do"
+},
+{
+"start": 1816,
+"text": "have a currently doing work around"
+},
+{
+"start": 1818,
+"text": "climate and health"
+},
+{
+"start": 1820,
+"text": "[Music]"
+},
+{
+"start": 1822,
+"text": "data with this"
+},
+{
+"start": 1824,
+"text": "is to look at local no outcomes of"
+},
+{
+"start": 1827,
+"text": "severe on extreme weather and climate"
+},
+{
+"start": 1830,
+"text": "events on health outcomes in Africa and"
+},
+{
+"start": 1833,
+"text": "then again we have the approved project"
+},
+{
+"start": 1834,
+"text": "that joins our efficiency and IDI to"
+},
+{
+"start": 1838,
+"text": "look at the impact of covid-19 in the"
+},
+{
+"start": 1840,
+"text": "real world setting and how this is using"
+},
+{
+"start": 1843,
+"text": "the healthcare outcomes in"
+},
+{
+"start": 1850,
+"text": "plenary data teams to support data"
+},
+{
+"start": 1852,
+"text": "science in Africa capacity"
+},
+{
+"start": 1856,
+"text": "data"
+},
+{
+"start": 1860,
+"text": "we need to adapt to existing"
+},
+{
+"start": 1862,
+"text": "vocabularies but also to be wary of the"
+},
+{
+"start": 1864,
+"text": "fact that some of these data and"
+},
+{
+"start": 1866,
+"text": "vocabularies need to be tweaked to uh to"
+},
+{
+"start": 1869,
+"text": "to to to contain the database coming in"
+},
+{
+"start": 1871,
+"text": "Africa"
+},
+{
+"start": 1872,
+"text": "then leverage our advantage around"
+},
+{
+"start": 1874,
+"text": "creation of platforms that are"
+},
+{
+"start": 1875,
+"text": "interoperable that will be able to"
+},
+{
+"start": 1877,
+"text": "support data analytics in the African"
+},
+{
+"start": 1880,
+"text": "ecosystem"
+},
+{
+"start": 1881,
+"text": "so I'll end with that slide and we'll be"
+},
+{
+"start": 1884,
+"text": "happy to take questions"
+},
+{
+"start": 1885,
+"text": "thank you so much"
+},
+{
+"start": 1888,
+"text": "wow"
+},
+{
+"start": 1894,
+"text": "remarkable remarkable amount of work and"
+},
+{
+"start": 1897,
+"text": "thank you so much for for the excellent"
+},
+{
+"start": 1900,
+"text": "presentation results of you I think we"
+},
+{
+"start": 1902,
+"text": "have a small enough group I believe we"
+},
+{
+"start": 1905,
+"text": "have about 25 folks online and then we"
+},
+{
+"start": 1907,
+"text": "have about 10 or 12 of us here in the"
+},
+{
+"start": 1908,
+"text": "room that we can"
+},
+{
+"start": 1910,
+"text": "um if folks online want to ask questions"
+},
+{
+"start": 1912,
+"text": "uh please unmute uh you're welcome to"
+},
+{
+"start": 1915,
+"text": "put those in the chat too if he's here"
+},
+{
+"start": 1917,
+"text": "and I would ask anyone who asks a"
+},
+{
+"start": 1920,
+"text": "question to just identify themselves and"
+},
+{
+"start": 1923,
+"text": "uh maybe we could jump in with some q a"
+},
+{
+"start": 1928,
+"text": "one here in the room or online"
+},
+{
+"start": 1939,
+"text": "um I'm fascinated by the hdss and this"
+},
+{
+"start": 1941,
+"text": "linkage across information"
+},
+{
+"start": 1944,
+"text": "it's amazing and um I was curious about"
+},
+{
+"start": 1948,
+"text": "sort of the status of linking that data"
+},
+{
+"start": 1951,
+"text": "to health outcome data"
+},
+{
+"start": 1953,
+"text": "in general like I'm sure you know I have"
+},
+{
+"start": 1956,
+"text": "a niche interest in HIV someone else I"
+},
+{
+"start": 1958,
+"text": "decided Mental Health on there and I'm"
+},
+{
+"start": 1960,
+"text": "sure there's other"
+},
+{
+"start": 1962,
+"text": "s"
+},
+{
+"start": 1965,
+"text": "how that how that works and how it's"
+},
+{
+"start": 1967,
+"text": "going and yeah yes I think most of this"
+},
+{
+"start": 1971,
+"text": "has been the different questions that we"
+},
+{
+"start": 1974,
+"text": "attempt to address with the https"
+},
+{
+"start": 1977,
+"text": "to society inspired are largely driven"
+},
+{
+"start": 1979,
+"text": "by"
+},
+{
+"start": 1980,
+"text": "the centers"
+},
+{
+"start": 1982,
+"text": "so in some HTC sites you'll find"
+},
+{
+"start": 1984,
+"text": "particular ones in Western Africa are"
+},
+{
+"start": 1987,
+"text": "Keen to look at the impact of climate on"
+},
+{
+"start": 1990,
+"text": "mental health so for those centers then"
+},
+{
+"start": 1994,
+"text": "end up with them"
+},
+{
+"start": 1998,
+"text": "look at the coming in from the hmis"
+},
+{
+"start": 2001,
+"text": "platform like dhis2 we then again use"
+},
+{
+"start": 2004,
+"text": "that and seeing you can come up with"
+},
+{
+"start": 2006,
+"text": "estimates and this is all work that is"
+},
+{
+"start": 2008,
+"text": "ongoing but I think it's more of um how"
+},
+{
+"start": 2012,
+"text": "do you generate the questions that"
+},
+{
+"start": 2014,
+"text": "benefits the HTC sites because many of"
+},
+{
+"start": 2016,
+"text": "The Times They Are looked at as um you"
+},
+{
+"start": 2019,
+"text": "know annual surveys the data remain"
+},
+{
+"start": 2020,
+"text": "unused but you're trying to change that"
+},
+{
+"start": 2023,
+"text": "narrative and say you can use your data"
+},
+{
+"start": 2025,
+"text": "for evidence generation get the results"
+},
+{
+"start": 2027,
+"text": "and quickly make any impact within our"
+},
+{
+"start": 2030,
+"text": "communities"
+},
+{
+"start": 2031,
+"text": "foreign"
+},
+{
+"start": 2045,
+"text": "I'll jump in with a question just around"
+},
+{
+"start": 2048,
+"text": "data harmonization"
+},
+{
+"start": 2050,
+"text": "that's not an expertise of mine but I'm"
+},
+{
+"start": 2053,
+"text": "just curious"
+},
+{
+"start": 2055,
+"text": "who's leading on this is this something"
+},
+{
+"start": 2057,
+"text": "that you I I heard that you both"
+},
+{
+"start": 2059,
+"text": "represent two different institutions"
+},
+{
+"start": 2062,
+"text": "um in Kenya and in Uganda are you"
+},
+{
+"start": 2065,
+"text": "respective organizations leading this or"
+},
+{
+"start": 2068,
+"text": "are you expecting or or seeing the"
+},
+{
+"start": 2072,
+"text": "African CDC leading on this or is there"
+},
+{
+"start": 2074,
+"text": "a party that that is um that you're"
+},
+{
+"start": 2076,
+"text": "expecting or hopeful for leaving in this"
+},
+{
+"start": 2079,
+"text": "uh in data organization"
+},
+{
+"start": 2081,
+"text": "so um"
+},
+{
+"start": 2083,
+"text": "one of the things we've seen is"
+},
+{
+"start": 2086,
+"text": "the whole utilization of standard for"
+},
+{
+"start": 2089,
+"text": "data and really sub-optimal in Africa if"
+},
+{
+"start": 2093,
+"text": "you quickly go down to a Google Search"
+},
+{
+"start": 2095,
+"text": "and look at the application of um common"
+},
+{
+"start": 2098,
+"text": "data standards that some of which have"
+},
+{
+"start": 2101,
+"text": "been developed in the US for medical"
+},
+{
+"start": 2102,
+"text": "outcomes data and how to fix this with"
+},
+{
+"start": 2105,
+"text": "the available data probably just a"
+},
+{
+"start": 2109,
+"text": "couple of countries that have adopted"
+},
+{
+"start": 2110,
+"text": "standards so"
+},
+{
+"start": 2113,
+"text": "we are leading a work but working very"
+},
+{
+"start": 2116,
+"text": "closely with um communities that have"
+},
+{
+"start": 2119,
+"text": "already embraced a lot of harmonization"
+},
+{
+"start": 2121,
+"text": "in the U.S in Europe and learning from"
+},
+{
+"start": 2124,
+"text": "the experiences to adapt to the African"
+},
+{
+"start": 2127,
+"text": "data and in doing this realizing okay if"
+},
+{
+"start": 2129,
+"text": "you're looking at causes of death in"
+},
+{
+"start": 2132,
+"text": "Uganda there's some causes of death that"
+},
+{
+"start": 2134,
+"text": "will not be available in international"
+},
+{
+"start": 2135,
+"text": "recognized standards so you need to work"
+},
+{
+"start": 2138,
+"text": "and adapt some of these"
+},
+{
+"start": 2143,
+"text": "we have a lot of support from Africa CDC"
+},
+{
+"start": 2146,
+"text": "in terms of"
+},
+{
+"start": 2148,
+"text": "when we change some of the standards to"
+},
+{
+"start": 2150,
+"text": "fix the data that that is coming in the"
+},
+{
+"start": 2152,
+"text": "continent so we are taking the leads but"
+},
+{
+"start": 2155,
+"text": "but um the other partners design African"
+},
+{
+"start": 2158,
+"text": "chapter or harmonization so we log into"
+},
+{
+"start": 2162,
+"text": "that and it's the whole community of"
+},
+{
+"start": 2163,
+"text": "practice so it sits within the African"
+},
+{
+"start": 2165,
+"text": "CDC I think it's within us so I know"
+},
+{
+"start": 2168,
+"text": "because it is we have an African chapter"
+},
+{
+"start": 2170,
+"text": "that leverages the difference"
+},
+{
+"start": 2173,
+"text": "European chapters"
+},
+{
+"start": 2178,
+"text": "in harmonization so we just started is"
+},
+{
+"start": 2182,
+"text": "great thank you"
+},
+{
+"start": 2185,
+"text": "other questions Robert are there folks"
+},
+{
+"start": 2187,
+"text": "online that any questions in the chat"
+},
+{
+"start": 2190,
+"text": "okay"
+},
+{
+"start": 2192,
+"text": "I have a question about your the data"
+},
+{
+"start": 2193,
+"text": "you're generating who who so far are the"
+},
+{
+"start": 2196,
+"text": "users of the data that you're"
+},
+{
+"start": 2199,
+"text": "so do you have uh"
+},
+{
+"start": 2202,
+"text": "either in the European Union or users in"
+},
+{
+"start": 2205,
+"text": "Europe but you'd have Americans that are"
+},
+{
+"start": 2206,
+"text": "tapping into the data and finding it"
+},
+{
+"start": 2209,
+"text": "um useful for their research purposes at"
+},
+{
+"start": 2211,
+"text": "this point or not yet or who are the"
+},
+{
+"start": 2213,
+"text": "users"
+},
+{
+"start": 2215,
+"text": "secondly if you um working with Global"
+},
+{
+"start": 2217,
+"text": "Partners it's uh it's um our evening"
+},
+{
+"start": 2221,
+"text": "because some of the projects are funded"
+},
+{
+"start": 2223,
+"text": "by Global Partners and um there's"
+},
+{
+"start": 2226,
+"text": "interest from those the fund us but what"
+},
+{
+"start": 2231,
+"text": "we're doing a lot is to co-design the"
+},
+{
+"start": 2233,
+"text": "projects in a manner that the data is"
+},
+{
+"start": 2235,
+"text": "best used and"
+},
+{
+"start": 2238,
+"text": "and the findings are adapted where the"
+},
+{
+"start": 2240,
+"text": "data collected so I would say it's 50 50"
+},
+{
+"start": 2243,
+"text": "but you're trying to get back to 60 40"
+},
+{
+"start": 2246,
+"text": "so that's you get the the outputs that"
+},
+{
+"start": 2249,
+"text": "best benefit the community from where"
+},
+{
+"start": 2251,
+"text": "the data reduced and with a lot of"
+},
+{
+"start": 2252,
+"text": "direct a lot of um literature out there"
+},
+{
+"start": 2255,
+"text": "around the whole Iceberg of data sharing"
+},
+{
+"start": 2258,
+"text": "in Africa where I find"
+},
+{
+"start": 2261,
+"text": "some you know researchers from the"
+},
+{
+"start": 2264,
+"text": "global North will find the data and have"
+},
+{
+"start": 2267,
+"text": "it analyzed in the global North but we"
+},
+{
+"start": 2270,
+"text": "are trying to change the narrative and"
+},
+{
+"start": 2271,
+"text": "say there's a lot of capacity through"
+},
+{
+"start": 2273,
+"text": "Partnerships with ucsa of"
+},
+{
+"start": 2276,
+"text": "czid qbi to help us build that capacity"
+},
+{
+"start": 2280,
+"text": "on the continent so the users are really"
+},
+{
+"start": 2282,
+"text": "should be the data that is produced but"
+},
+{
+"start": 2284,
+"text": "again both local health research It's"
+},
+{
+"start": 2287,
+"text": "probably hard to work with them right"
+},
+{
+"start": 2290,
+"text": "thank you I can maybe add something to"
+},
+{
+"start": 2293,
+"text": "to talk to us is just share"
+},
+{
+"start": 2296,
+"text": "I think broadly the the agenda is led by"
+},
+{
+"start": 2299,
+"text": "Africa"
+},
+{
+"start": 2301,
+"text": "that is it's Africa citizens"
+},
+{
+"start": 2305,
+"text": "and in this sense what we have done has"
+},
+{
+"start": 2311,
+"text": "been in different phases"
+},
+{
+"start": 2314,
+"text": "so the first thing"
+},
+{
+"start": 2316,
+"text": "because if you look at the whole data"
+},
+{
+"start": 2321,
+"text": "[Music]"
+},
+{
+"start": 2322,
+"text": "where you started"
+},
+{
+"start": 2324,
+"text": "how do you make it structure"
+},
+{
+"start": 2326,
+"text": "because there will be so many"
+},
+{
+"start": 2329,
+"text": "sharing"
+},
+{
+"start": 2332,
+"text": "is only what we"
+},
+{
+"start": 2334,
+"text": "done"
+},
+{
+"start": 2336,
+"text": "that is to look at it from generic"
+},
+{
+"start": 2342,
+"text": "I think this is something that has not"
+},
+{
+"start": 2344,
+"text": "previously"
+},
+{
+"start": 2346,
+"text": "especially during Public Health"
+},
+{
+"start": 2348,
+"text": "Emergency"
+},
+{
+"start": 2349,
+"text": "so what now we have is that"
+},
+{
+"start": 2352,
+"text": "a generic research protocol which which"
+},
+{
+"start": 2354,
+"text": "has been developed"
+},
+{
+"start": 2358,
+"text": "approved by Africa CDC you know that is"
+},
+{
+"start": 2362,
+"text": "this intelligence as surveillance"
+},
+{
+"start": 2364,
+"text": "division"
+},
+{
+"start": 2365,
+"text": "and then it has been sent to this"
+},
+{
+"start": 2367,
+"text": "rational messages"
+},
+{
+"start": 2369,
+"text": "I think that's a positively sure that"
+},
+{
+"start": 2372,
+"text": "there is standardization because the"
+},
+{
+"start": 2373,
+"text": "biggest problem we have at Main"
+},
+{
+"start": 2377,
+"text": "event is that"
+},
+{
+"start": 2379,
+"text": "parameters that"
+},
+{
+"start": 2382,
+"text": "if you want to look at it as a"
+},
+{
+"start": 2383,
+"text": "continental level to measure like impact"
+},
+{
+"start": 2386,
+"text": "or to understand you can't"
+},
+{
+"start": 2388,
+"text": "because one person is picking up this"
+},
+{
+"start": 2390,
+"text": "information"
+},
+{
+"start": 2395,
+"text": "so I think that has been"
+},
+{
+"start": 2398,
+"text": "engineering protocol"
+},
+{
+"start": 2400,
+"text": "that is approved by Africa City"
+},
+{
+"start": 2402,
+"text": "and it is employed in the countries and"
+},
+{
+"start": 2405,
+"text": "in the country is all they have to reach"
+},
+{
+"start": 2406,
+"text": "customize it for the particular"
+},
+{
+"start": 2410,
+"text": "that's one"
+},
+{
+"start": 2411,
+"text": "then in practically"
+},
+{
+"start": 2416,
+"text": "that's the thing or"
+},
+{
+"start": 2419,
+"text": "but I think the the the biggest"
+},
+{
+"start": 2424,
+"text": "who he uses"
+},
+{
+"start": 2426,
+"text": "because it can be owned by anybody"
+},
+{
+"start": 2430,
+"text": "for the use"
+},
+{
+"start": 2432,
+"text": "and here is that we have also"
+},
+{
+"start": 2436,
+"text": "designed a model"
+},
+{
+"start": 2438,
+"text": "of where"
+},
+{
+"start": 2439,
+"text": "the ministries of Health"
+},
+{
+"start": 2444,
+"text": "and it does not really been the"
+},
+{
+"start": 2446,
+"text": "narrative for research because usually"
+},
+{
+"start": 2447,
+"text": "you have like"
+},
+{
+"start": 2449,
+"text": "capacity"
+},
+{
+"start": 2452,
+"text": "challenge we have like"
+},
+{
+"start": 2454,
+"text": "we wrote this many other companies"
+},
+{
+"start": 2456,
+"text": "there is the knowledge generators are"
+},
+{
+"start": 2460,
+"text": "very far off from that no users"
+},
+{
+"start": 2463,
+"text": "and what we have done is that"
+},
+{
+"start": 2466,
+"text": "data Ministry like the director of the"
+},
+{
+"start": 2469,
+"text": "institution so that they can own the"
+},
+{
+"start": 2471,
+"text": "data but most importantly use the data"
+},
+{
+"start": 2474,
+"text": "because that's the one responsible"
+},
+{
+"start": 2475,
+"text": "because you can own it but if you don't"
+},
+{
+"start": 2477,
+"text": "use it"
+},
+{
+"start": 2478,
+"text": "it doesn't make sense it doesn't you"
+},
+{
+"start": 2480,
+"text": "know you can have the data you're rich"
+},
+{
+"start": 2481,
+"text": "with data"
+},
+{
+"start": 2485,
+"text": "four bushes that"
+},
+{
+"start": 2486,
+"text": "he is"
+},
+{
+"start": 2491,
+"text": "the university is only coming into"
+},
+{
+"start": 2495,
+"text": "support"
+},
+{
+"start": 2497,
+"text": "so that is now the other part"
+},
+{
+"start": 2500,
+"text": "Pi is a Ministry"
+},
+{
+"start": 2502,
+"text": "University those countries"
+},
+{
+"start": 2505,
+"text": "so an idea together with UCSF"
+},
+{
+"start": 2508,
+"text": "and becoming a significant core systems"
+},
+{
+"start": 2514,
+"text": "data idea consumer or research"
+},
+{
+"start": 2517,
+"text": "management"
+},
+{
+"start": 2518,
+"text": "UCS"
+},
+{
+"start": 2523,
+"text": "in the third part of this one"
+},
+{
+"start": 2525,
+"text": "the data harmonization and systems"
+},
+{
+"start": 2528,
+"text": "so again what we have done in this"
+},
+{
+"start": 2534,
+"text": "is two other theories"
+},
+{
+"start": 2540,
+"text": "this is"
+},
+{
+"start": 2543,
+"text": "and it's hosted at Africa CDC but each"
+},
+{
+"start": 2546,
+"text": "of these countries have access to yeah"
+},
+{
+"start": 2551,
+"text": "because at the end of the day Africa CDC"
+},
+{
+"start": 2553,
+"text": "now with its autonomy"
+},
+{
+"start": 2557,
+"text": "public you can't do much"
+},
+{
+"start": 2560,
+"text": "like a typical inform the decisions"
+},
+{
+"start": 2564,
+"text": "so that way it builds capacity"
+},
+{
+"start": 2567,
+"text": "but also countries out there"
+},
+{
+"start": 2571,
+"text": "on their own local decisions right but"
+},
+{
+"start": 2575,
+"text": "also disability"
+},
+{
+"start": 2579,
+"text": "these example things around like the"
+},
+{
+"start": 2581,
+"text": "impact"
+},
+{
+"start": 2582,
+"text": "systems you know maternal health"
+},
+{
+"start": 2587,
+"text": "community"
+},
+{
+"start": 2588,
+"text": "so I I think with this Africa White"
+},
+{
+"start": 2597,
+"text": "wife Asia as you're walking it's mainly"
+},
+{
+"start": 2599,
+"text": "to ensure that quantity"
+},
+{
+"start": 2607,
+"text": "because ownership can be"
+},
+{
+"start": 2608,
+"text": "if you're not using the data I don't"
+},
+{
+"start": 2610,
+"text": "think you're very good owner yeah it's"
+},
+{
+"start": 2613,
+"text": "it's understood to the translation of"
+},
+{
+"start": 2615,
+"text": "the data into its information"
+},
+{
+"start": 2620,
+"text": "now"
+},
+{
+"start": 2621,
+"text": "the the other part that he talked about"
+},
+{
+"start": 2624,
+"text": "they use"
+},
+{
+"start": 2628,
+"text": "all"
+},
+{
+"start": 2631,
+"text": "it's also to look at it from what I"
+},
+{
+"start": 2633,
+"text": "mentioned academic or sodium so whatever"
+},
+{
+"start": 2636,
+"text": "because it is a"
+},
+{
+"start": 2637,
+"text": "you know we're starting to"
+},
+{
+"start": 2640,
+"text": "think"
+},
+{
+"start": 2645,
+"text": "so this is mainly through the initial"
+},
+{
+"start": 2646,
+"text": "party"
+},
+{
+"start": 2652,
+"text": "so I think the last minute then given us"
+},
+{
+"start": 2654,
+"text": "at least it was"
+},
+{
+"start": 2656,
+"text": "trying to respond to that moment to see"
+},
+{
+"start": 2658,
+"text": "how it's aligned to part of the volume"
+},
+{
+"start": 2661,
+"text": "by why I tell these students is"
+},
+{
+"start": 2666,
+"text": "eager vision of"
+},
+{
+"start": 2670,
+"text": "how"
+},
+{
+"start": 2671,
+"text": "can Partners work together"
+},
+{
+"start": 2675,
+"text": "to have research during public"
+},
+{
+"start": 2677,
+"text": "universities"
+},
+{
+"start": 2680,
+"text": "two how can we be able to have"
+},
+{
+"start": 2682,
+"text": "preposition protocols"
+},
+{
+"start": 2684,
+"text": "you know I keep telling I give you an"
+},
+{
+"start": 2686,
+"text": "example"
+},
+{
+"start": 2691,
+"text": "for some of the you know the the C mark"
+},
+{
+"start": 2695,
+"text": "for"
+},
+{
+"start": 2696,
+"text": "the album"
+},
+{
+"start": 2703,
+"text": "follow-up of the Ebola survivors you"
+},
+{
+"start": 2706,
+"text": "know to look at the outcomes"
+},
+{
+"start": 2707,
+"text": "you know the"
+},
+{
+"start": 2709,
+"text": "follow-up period was literally like"
+},
+{
+"start": 2712,
+"text": "like 30 to"
+},
+{
+"start": 2715,
+"text": "so one is"
+},
+{
+"start": 2717,
+"text": "composition"
+},
+{
+"start": 2719,
+"text": "no research protocols that I developed"
+},
+{
+"start": 2722,
+"text": "which we can work on idea"
+},
+{
+"start": 2724,
+"text": "CC"
+},
+{
+"start": 2725,
+"text": "and the UCS sales"
+},
+{
+"start": 2727,
+"text": "and these are approved by countries"
+},
+{
+"start": 2730,
+"text": "and then once there is enough because"
+},
+{
+"start": 2732,
+"text": "they really help them in place to hold"
+},
+{
+"start": 2734,
+"text": "on because you already know what is"
+},
+{
+"start": 2737,
+"text": "expectations"
+},
+{
+"start": 2739,
+"text": "so these one can think they'll be"
+},
+{
+"start": 2741,
+"text": "perfect"
+},
+{
+"start": 2741,
+"text": "data use but I think that is a"
+},
+{
+"start": 2744,
+"text": "practicality"
+},
+{
+"start": 2746,
+"text": "because again if you are rich with data"
+},
+{
+"start": 2752,
+"text": "there were so many ideas on how to you"
+},
+{
+"start": 2755,
+"text": "know make the best years of data access"
+},
+{
+"start": 2757,
+"text": "to data"
+},
+{
+"start": 2763,
+"text": "foreign"
+},
+{
+"start": 2787,
+"text": "things like that how uh this may be I"
+},
+{
+"start": 2791,
+"text": "and it's okay if there's no answer to"
+},
+{
+"start": 2793,
+"text": "this question because having a physical"
+},
+{
+"start": 2795,
+"text": "Center has its challenges given all the"
+},
+{
+"start": 2798,
+"text": "things with power"
+},
+{
+"start": 2800,
+"text": "is there any planned people that cloud"
+},
+{
+"start": 2803,
+"text": "what does that look like or are they or"
+},
+{
+"start": 2806,
+"text": "is that a plan for the future"
+},
+{
+"start": 2808,
+"text": "I think there is uh yeah you raised very"
+},
+{
+"start": 2810,
+"text": "important"
+},
+{
+"start": 2811,
+"text": "as you know power outages"
+},
+{
+"start": 2816,
+"text": "and challenge but at the case there is a"
+},
+{
+"start": 2820,
+"text": "standby inverter that has an alarm"
+},
+{
+"start": 2822,
+"text": "system that will inform the"
+},
+{
+"start": 2825,
+"text": "administrator of any Sages"
+},
+{
+"start": 2827,
+"text": "and they need to back up frequently is"
+},
+{
+"start": 2830,
+"text": "one of the things that we are Keen to do"
+},
+{
+"start": 2832,
+"text": "but I agree that"
+},
+{
+"start": 2834,
+"text": "at some point you need both an in person"
+},
+{
+"start": 2836,
+"text": "a physical and a cloudy storage largely"
+},
+{
+"start": 2840,
+"text": "because the larger as you know Cloud"
+},
+{
+"start": 2842,
+"text": "storages"
+},
+{
+"start": 2843,
+"text": "costly and you know all these virtual"
+},
+{
+"start": 2846,
+"text": "machines and it needs a lot of resources"
+},
+{
+"start": 2850,
+"text": "so the NIH offered the hard hardware and"
+},
+{
+"start": 2855,
+"text": "I"
+},
+{
+"start": 2856,
+"text": "and as we build capacity and get more"
+},
+{
+"start": 2859,
+"text": "resources through Partnerships and"
+},
+{
+"start": 2860,
+"text": "grants we can really have a hybrid where"
+},
+{
+"start": 2863,
+"text": "some services are true about this"
+},
+{
+"start": 2867,
+"text": "leveraging the advances from ccid we can"
+},
+{
+"start": 2871,
+"text": "see how to set this up in in-house and"
+},
+{
+"start": 2894,
+"text": "foreign"
+},
+{
+"start": 2914,
+"text": "so I think broadly how do we establish"
+},
+{
+"start": 2917,
+"text": "that"
+},
+{
+"start": 2926,
+"text": "that come down to you can"
+},
+{
+"start": 2928,
+"text": "you know set up these systems and where"
+},
+{
+"start": 2930,
+"text": "the technology will transfer knowledge"
+},
+{
+"start": 2933,
+"text": "to be part of"
+},
+{
+"start": 2936,
+"text": "the universe we can have you know a"
+},
+{
+"start": 2938,
+"text": "similar thing whereas"
+},
+{
+"start": 2942,
+"text": "I think for me"
+},
+{
+"start": 2952,
+"text": "some of it"
+},
+{
+"start": 2954,
+"text": "I think you came to the right place even"
+},
+{
+"start": 2957,
+"text": "some of the people are on this table"
+},
+{
+"start": 2960,
+"text": "um but this has been what a wonderful"
+},
+{
+"start": 2962,
+"text": "presentation and I um actually one of my"
+},
+{
+"start": 2964,
+"text": "questions was going to be to you you"
+},
+{
+"start": 2966,
+"text": "know how can how can we help um but I"
+},
+{
+"start": 2968,
+"text": "mean I think you've laid out an answer"
+},
+{
+"start": 2970,
+"text": "to that last to Jacqueline's question"
+},
+{
+"start": 2971,
+"text": "and to this question um some of the ways"
+},
+{
+"start": 2973,
+"text": "that we could partner with you um I do"
+},
+{
+"start": 2975,
+"text": "want to um well thank you first of all"
+},
+{
+"start": 2977,
+"text": "to those online if you have questions or"
+},
+{
+"start": 2980,
+"text": "would like to talk further with uh with"
+},
+{
+"start": 2983,
+"text": "Francis and Agnes this week or in the"
+},
+{
+"start": 2985,
+"text": "future please reach out to me"
+},
+{
+"start": 2987,
+"text": "um yeah they're here till Friday please"
+},
+{
+"start": 2989,
+"text": "reach out to me Jeremy alberga or Susie"
+},
+{
+"start": 2992,
+"text": "Welty um we can connect you"
+},
+{
+"start": 2995,
+"text": "um for folks here in the room I think"
+},
+{
+"start": 2996,
+"text": "you can stick around for a few minutes"
+},
+{
+"start": 2997,
+"text": "and answer any further questions"
+},
+{
+"start": 3000,
+"text": "um classes please join me in thanking"
+},
+{
+"start": 3003,
+"text": "again Francis and Agnes for their"
+},
+{
+"start": 3006,
+"text": "presentation"
+},
+{
+"start": 3011,
+"text": "thank you for having us"
+}
+]
+}

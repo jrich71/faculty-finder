@@ -1,0 +1,2036 @@
+Source: https://profiles.ucsf.edu/hannah.leslie
+Saved: 2026-12-29
+
+University of California, San Francisco
+About UCSF
+Search UCSF
+UCSF Medical Center
+Return to Top
+Hannah Leslie, PhD, MPH
+Title(s)
+Assistant Professor, Medicine
+School
+School of Medicine
+Address
+550 16th Street
+San Francisco CA 94158
+ORCID
+0000-0002-7464-3645
+vCard
+Download vCard
+Overview
+overview
+In my research, I work to understand how health systems can improve implementation to meet users’ needs and preferences. I apply my expertise as an epidemiologist towards this goal in multiple ways, including:
+-	Understanding user preferences for primary care services. Studies include discrete choice experiments on hypertension services in Karnataka, India and on reproductive health needs in Mississippi, USA.
+-	Characterizing and improving program implementation within primary care systems. Studies include development and testing of measures of organizational readiness to provide HIV prevention and treatment programs in rural South Africa and a time-motion assessment within clinics in Lima, Peru.
+-	Quantifying patient-reported experience, outcomes, and priorities for health services. Studies include assessments of self-reported measures of mistreatment during childbirth, cross-national surveys on population priorities for health service delivery in multiple countries in Latin America, and a pilot study of electronic patient-reported outcome (PRO) reporting for women receiving breast cancer treatment in Mexico City.
+I also draw on my experience in study design, quantitative analyses, and complex measurement challenges to collaborate on projects both domestically and internationally. I have worked with the World Bank and the World Health Organization on health system quality and effective coverage measurement. I am interested in extending my research to include implementation trials of health service innovations.
+Biography
+education and training
+Stanford University
+BA
+06/2005
+Human biology
+University of California, Berkeley
+MPH
+05/2009
+Health and social behavior
+University of California, Berkeley
+PhD
+08/2015
+Epidemiology
+Harvard TH Chan School of Public Health
+Postdoctoral fellowship
+09/2018
+Health systems
+University of California, San Francisco, CA
+10/2022
+Diversity, Equity, and Inclusion Champion Training
+awards and honors
+UCSF
+2025
+CFAR Early Career Award for Excellence in Socio-Behavioral Science
+UCSF
+2025
+Society of Hellman Fellows Faculty Research Fellowship
+Research
+keywords
+Health system quality
+,
+Health facility assessments
+,
+Patient-reported experience measurement
+,
+Implementation science
+,
+Social epidemiology
+,
+HIV prevention and treatment
+,
+Multi-level intervention programs
+,
+Discrete choice experiments
+research activities and funding
+Susceptibility to contraceptive mis- and dis-information in Mississippi: A community-based survey experiment
+Society of Family Planning
+SFP19-MDI9
+Jan 1, 2026 - Jun 30, 2027
+Role: Co-PI
+Description: We aim to: 1) Test the role of source (peer, family member, preacher/pastor, or social media influencer) in shaping susceptibility to believing inaccurate information via a survey experiment and 2) Explore factors associated with capacity to identify contraceptive misinformation via a misinformation identification exercise.
+Elective induction to mitigate geographic risk: A study of shared decision-making
+Health Resources and Services Administration (HRSA)
+HRSA25-021 240663
+Sep 1, 2025 - Aug 31, 2028
+Role: Co-Investigator
+Description: Understand the use of elective induction for low-risk pregnancies in rural areas within the US, examine facilitators and barriers to elective induction implementation, and develop and pilot a decision aid to support elective induction in rural areas.
+Testing co-produced solutions for service delivery redesign of primary care for people with diabetes
+National Institutes of Health Research (NIHR)
+NIHR158215
+Nov 1, 2024 - Oct 31, 2027
+Role: Co-Investigator
+Description: Conduct a cluster randomized clinical trial of implementation strategies to support improved use of clinical guidelines for diabetes care within primary care facilities in Mendoza, Argentina
+Preferences for self-managed medication abortion among individuals in the Southeastern US
+Society of Family Planning
+SFP-SMA5
+Nov 1, 2023 - Oct 31, 2025
+Description: In this study, we aim to quantify preferences for self-managed abortion access in four Southeastern states: Alabama, Georgia, Louisiana, and Mississippi.
+Identifying novel implementation strategies to increase PrEP uptake among South African men: a discrete choice experiment on delivery preferences
+Gilead Sciences Inc.
+IN-US-412-6866
+Oct 13, 2023 - Dec 31, 2025
+Description: The primary objective of this work is to define feasible and acceptable PrEP delivery models that meet the preferences of young men in rural South Africa. We will assess the feasibility of novel delivery settings for PrEP based on qualitative engagement with policymakers, care providers, and young men themselves. We will engage young men in participatory co-design of the DCE and then conduct DCE with 300 men aged 18 - 30 to define acceptable model(s) of PrEP delivery in this setting.
+Preferences for self-managed abortion in Mississippi: a discrete choice experiment
+Society of Family Planning
+SFPRF16-TO1
+Mar 1, 2023 - Jan 31, 2026
+Role: Co-PI
+Description: In this study, we aim to quantify preferences for self-managed abortion and how best to design services to meet the needs of people in Mississippi
+Identifying clinic factors that shape population health outcomes in times of crisis
+CAPS Resource Allocation Program (Mentored Scientist Award)
+P30AI027763, A129590
+Mar 1, 2022 - Feb 28, 2023
+Role: PI
+Description: To conduct secondary analysis of clinic factors and health outcomes for patients with HIV and/or with hypertension in the 12 months before and the first 12 months of the Covid-19 pandemic.
+Making the People's Voice Heard on Health System Quality
+Inter-American Development Bank
+RG-T3768-P004
+Jan 6, 2022 - Dec 1, 2023
+Role: PI
+Description: Develop and implement two instruments for health system quality assessment in Colombia, Peru, and Uruguay. The People's Voice Survey is a population-representative phone survey designed to capture population preferences for health service use, patient-reported experience of care, and confidence in the health system, particularly during the Covid pandemic. The e-cohort is a longitudinal assessment of health service quality for non-communicable disease based on repeated mobile assessments of respondents. This project is a collaboration among UCSF, the Universidad Peruana Cayetano Heredia (UPCH) and the Institute for Clinical Effectiveness and Health Policy (IECS) in Argentina.
+Featured Content
+Global Health Equity
+Bibliographic
+publications
+Publications listed below are automatically derived from MEDLINE/PubMed and other sources, which might result in incorrect or missing publications. 
+		Researchers can
+login
+to make corrections and additions, or
+contact us for help
+.  
+        to make corrections and additions.
+Newest
+|
+Oldest
+|
+Most Cited
+|
+Most Discussed
+|
+Timeline
+|
+Field Summary
+|
+Plain Text
+Altmetrics Details
+PMC Citations
+indicate the number of times the publication was cited by articles in PubMed Central, and the
+Altmetric
+score represents citations in news articles and social media.
+        (Note that publications are often cited in additional ways that are not shown here.)
+Fields
+are based on how the National Library of Medicine (NLM) classifies the publication's journal and might not represent the specific topic of the publication.
+Translation
+tags are based on the publication type and the MeSH terms NLM assigns to the publication.
+        Some publications (especially newer ones and publications not in PubMed) might not yet be assigned Field or Translation tags.)
+        Click a Field or Translation tag to filter the publications.
+Preferences for PrEP Initiation and Continuation Services among Young Men in Rural South Africa: a Discrete Choice Experiment Study. J Acquir Immune Defic Syndr. 2026 Dec 10.
+Leslie HH
+, Griffith M, Mabetha D,
+Lippman SA
+, Kahn K, Mullick S, Montgomery ET.  PMID: 43162327.
+View in:
+PubMed
+Mentions:
+Preferred Medication Abortion Support in the Southeastern United States, 2024-2025: A Discrete Choice Experiment. Perspect Sex Reprod Health. 2026 Aug 26.
+Leslie HH
+, Nelson D, Robinson V, Griffith M,
+Holt K
+.  PMID: 42643050.
+View in:
+PubMed
+Mentions:
+Health system competence and care continuity in patients with hypertension: electronic cohort in Uruguay. Blood Press. 2026 Dec; 35(1):2702689.
+Guglielmino M, Roberti J, Mazzoni A, Prado C, Gutiérrez L, Stella C, Vitar E, Ponzo J, Cristoforone N,
+Leslie H
+, Irazola V, García-Elorrio E.  PMID: 42560143.
+View in:
+PubMed
+Mentions:
+Fields:
+Vas
+Vascular Diseases
+Quality and performance of primary care for chronic conditions in Mendoza: population-based findings. Int J Qual Health Care. 2026 Apr 13; 38(2).
+Roberti J, Mazzoni A, Guglielmino M, Nadal AM, Mazzaresi Y, Falaschi A,
+Leslie HH
+, Gómez-Portillo JM, Masier MG, García-Elorrio E.  PMID: 42178224.
+View in:
+PubMed
+Mentions:
+Fields:
+Hea
+Health Services
+Hea
+Health Services Research
+Translation:
+Humans
+Cluster randomised controlled trial for service delivery redesign of primary care for people with diabetes: study protocol. BMJ Open. 2026 Mar 18; 16(3):e111459.
+Mazzoni A, Roberti J, Guglielmino M, Jorro-Baron F, Mazzaresi Y, Falaschi A, Alvarez J, Gibbons L,
+Leslie HH
+, Silva C, Garcia PJ, Garcia-Elorrio E.  PMID: 41857847; PMCID:
+PMC13007129
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Effectiveness of a digital health intervention on the supportive care needs and quality of life in Mexican patients with breast cancer: a randomized clinical trial. BMC Cancer. 2026 Feb 16; 26(1).
+Contreras-Sánchez SE, Doubova SV, Grajales-Álvarez R, Villalobos-Valencia R, Dip-Borunda AK, Nuñez-Cerrillo JG, Huerta-López AD, Montiel-Jarquín ÁJ, García-Galicia A, Talamantes-Gómez EI, Sánchez-Reyes RI, Aguirre-Gómez J, González-Santiesteban S, Molina-Pérez CJ,
+Leslie HH
+.  PMID: 41692765; PMCID:
+PMC13014979
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Neo
+Neoplasms
+Translation:
+Humans
+Health system and social determinants influencing potential PrEP access among young men in rural Mpumalanga, South Africa: a qualitative analysis. AIDS Care. 2026 Jul; 38(7):1542-1557.
+Leslie HH
+, Griffith M, Mabetha D, Kahn K, Mullick S,
+Montgomery ET
+,
+Lippman SA
+.  PMID: 41191522.
+View in:
+PubMed
+Mentions:
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+PH
+Public Health
+Psychometric Validation of Trust, Commitment, and Satisfaction Scales to Measure Marital Relationship Quality Among Newly Married Women in Nepal. Int J Environ Res Public Health. 2025 09 20; 22(9).
+Gopalakrishnan L
+,
+Diamond-Smith N
+,
+Leslie HH
+.  PMID: 41007600; PMCID:
+PMC12469632
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Env
+Environmental Health
+Pub
+Public Health
+Translation:
+Humans
+The Mexican Version of the Interactive mHealth App Usability Questionnaire (Mx-MAUQ) in Women With Breast Cancer: Instrument Validation Study. J Med Internet Res. 2025 Aug 29; 27:e72215.
+Contreras-Sánchez SE, Doubova SV, Romero-Espinal I, González-Garnica MF,
+Leslie HH
+.  PMID: 40882212; PMCID:
+PMC12396799
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Med
+Medical Informatics
+Translation:
+Humans
+The non-communicable disease e-Cohort for hypertension in Latin America: concept, survey development and study protocol. Glob Health Action. 2025 12; 18(1):2541987.
+Garcia PJ, Espinoza-Pajuelo L,
+Leslie HH
+, Kruk ME, Arsenault C, Mazzoni A, Medina-Ranilla J, Roberti J, Guglielmino M, Garcia-Elorrio E.  PMID: 40855834; PMCID:
+PMC12381982
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Antenatal corticosteroids for pregnant women at risk of preterm labour in low- and middle-income countries: utilisation and facility readiness. J Glob Health. 2025 May 23; 15:04149.
+Yang WC, Arsenault C, Fan VY,
+Leslie HH
+, Farooq F, Pembe AB, Getachew T, Smith ER.  PMID: 40406986; PMCID:
+PMC12100574
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Hea
+Health Services
+Pub
+Public Health
+Translation:
+Humans
+Assessing Hypertension Management in Peru's Peri-Urban Community in the Wake of the COVID-19 Pandemic. Arch Med Res. 2025 06; 56(4):103156.
+Espinoza-Pajuelo L, García PJ, Medina-Ranilla J, Bernabé-Ortiz A, García-Elorrio E,
+Leslie HH
+.  PMID: 39854923.
+View in:
+PubMed
+Mentions:
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Cells
+PH
+Public Health
+Recommendations for Using Health Service Coverage Cascades to Measure Effective Coverage for Maternal, Newborn, Child, and Adolescent Health Services or Interventions. Glob Health Sci Pract. 2024 Dec 20; 12(6).
+Strong K, Konstantinou G, Agweyu A, Diaz T, Jackson D, Kim M, Kubota S,
+Leslie H
+, Lazzerini M, Marchant T, Munos M, Muzigaba M, Quach A, Sheffel A, Yaqub N, Life Stages Quality of Care Metrics Technical Working Group for Maternal, Newborn, Child and Adolesc.  PMID: 39500591; PMCID:
+PMC11666092
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Pub
+Public Health
+Service Delivery Redesign for Noncommunicable Disease Management: Assessment of Needs and Solutions Through a Co-Creation Process in Argentina. Glob Health Sci Pract. 2024 Dec 20; 12(6).
+Mazzoni A, Roberti J, Guglielmino M, Nadal AM, Mazzaresi Y, Falaschi A, García PJ, Espinoza-Pajuelo L, Medina-Ranilla J,
+Leslie HH
+, Portillo JMG, Masier MG, García-Elorrio E.  PMID: 39662975; PMCID:
+PMC11666083
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Leadership, cohesion, and stress in primary care facilities and retention in chronic care in rural northeast South Africa before and during the COVID-19 pandemic: A longitudinal study. J Glob Health. 2024 Dec 09; 14:05035.
+Leslie HH
+, Sibanda M, Kahn K, Tollman SM, Masilela N, Gómez-Olivé FX,
+Lippman SA
+, Kabudula CW.  PMID: 39652086; PMCID:
+PMC11627195
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Hea
+Health Services
+Pub
+Public Health
+Translation:
+Humans
+Cells
+PH
+Public Health
+Bypassing Sources of Care by Level and Coverage: Access to Essential Services in Peru and Uruguay in the Post-Pandemic Era. Arch Med Res. 2025 01; 56(1):103087.
+Medina-Ranilla J,
+Leslie HH
+, Roberti J, Espinoza-Pajuelo L, Guglielmino M, Mazzoni A, García-Elorrio E, García PJ.  PMID: 39369668.
+View in:
+PubMed
+Mentions:
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+PH
+Public Health
+Applying CFIR to assess multi-level barriers to PrEP delivery in rural South Africa: Processes, gaps and opportunities for service delivery of current and future PrEP modalities. Soc Sci Med. 2024 11; 361:117370.
+Baron D,
+Leslie HH
+, Mabetha D, Becker N, Kahn K,
+Lippman SA
+.  PMID: 39366151; PMCID:
+PMC11554290
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Hea
+Health Services
+Soc
+Social Sciences
+Translation:
+Humans
+PH
+Public Health
+Housing instability patterns among low-income, urban Black young adults in California and associations with mental health outcomes: baseline data from a randomized waitlist-controlled trial. BMC Public Health. 2024 09 13; 24(1):2492.
+Nakphong MK
+, Bright DJ, Koreitem A, Mocello AR,
+Lisha NE
+,
+Leslie HH
+, Estrada I, Libby MK,
+Lippman SA
+, Lightfoot MA.  PMID: 39272039; PMCID:
+PMC11396585
+.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+The QuEST LAC network uses data to promote evidence-based policies for health in Latin America. Nat Med. 2024 07; 30(7):1811-1812.
+García PJ,
+Leslie H
+, Medina-Ranilla J, Espinoza-Pajuelo L, Guglielmino M, Roberti J, Mazzoni A, García-Elorrio E.  PMID: 38862715.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Med
+Medicine (General)
+Mol
+Molecular Biology
+Translation:
+Humans
+Users' perception of quality as a driver of private healthcare use in Mexico: Insights from the People's Voice Survey. PLoS One. 2024; 19(6):e0306179.
+Doubova SV,
+Leslie HH
+, Pérez-Cuevas R, Kruk ME, Arsenault C.  PMID: 38917130; PMCID:
+PMC11198766
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Addressing the unmet needs of women with breast cancer in Mexico: a non-randomised pilot study of the digital ePRO intervention. BMJ Open. 2024 06 21; 14(6):e087240.
+Contreras Sánchez SE, Doubova SV, Martinez Vega IP, Grajales Álvarez R, Villalobos Valencia R, Dip Borunda AK, Lio Mondragón L, Martínez Pineda WJ, Nuñez Cerrillo JG, Huerta López AD, Zalapa Velázquez R, Mendoza Ortiz V, Vázquez Zamora VJ, Montiel Jarquín ÁJ, García Galicia A, Talamantes Gómez EI, Sánchez Reyes R, Aguirre Gómez J, Ayala Anzures ME, Zapata Tarrés M, Monroy A,
+Leslie HH
+.  PMID: 38908841; PMCID:
+PMC11328655
+.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Adapting and testing measures of organizational context in primary care clinics in KwaZulu-Natal, South Africa. BMC Health Serv Res. 2024 Jun 18; 24(1):744.
+Leslie HH
+,
+Lippman SA
+, van Heerden A, Manaka MN, Joseph P, Weiner BJ,
+Steward WT
+.  PMID: 38886792; PMCID:
+PMC11184827
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Life skills and reproductive health empowerment intervention for newly married women and their families to reduce unintended pregnancy in India: protocol for the TARANG cluster randomised controlled trial. BMJ Open. 2024 04 30; 14(4):e086778.
+Diamond-Smith N
+,
+Gopalakrishnan L
+,
+Leslie H
+, Katz E,
+Harper C
+,
+Weiser S
+, Patil SR.  PMID: 38688674; PMCID:
+PMC11086273
+.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+CT
+Clinical Trials
+Availability of basic infection control items and personal protection equipment in 7948 health facilities in eight low- and middle-income countries: Evidence from national health system surveys. J Glob Health. 2024 Mar 01; 14:04042.
+Hakim S, Chowdhury MAB, Uddin MJ,
+Leslie HH
+.  PMID: 38426844; PMCID:
+PMC10906347
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Hea
+Health Services
+Pub
+Public Health
+Translation:
+Humans
+PH
+Public Health
+Informal payments in health facilities in Peru in 2018: Analysis of a cross-sectional survey. PLOS Glob Public Health. 2024; 4(1):e0001837.
+Espinoza-Pajuelo L, Mallma P,
+Leslie HH
+, García PJ.  PMID: 38241208; PMCID:
+PMC10798543
+.
+View in:
+PubMed
+Mentions:
+1
+Inequalities in health system coverage and quality: a cross-sectional survey of four Latin American countries. Lancet Glob Health. 2024 01; 12(1):e145-e155.
+Roberti J,
+Leslie HH
+, Doubova SV, Ranilla JM, Mazzoni A, Espinoza L, Calderón R, Arsenault C, García-Elorrio E, García PJ.  PMID: 38096887; PMCID:
+PMC10716623
+.
+View in:
+PubMed
+Mentions:
+22
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+PH
+Public Health
+Health system quality and COVID-19 vaccination: a cross-sectional analysis in 14 countries. Lancet Glob Health. 2024 01; 12(1):e156-e165.
+Arsenault C, Lewis TP, Kapoor NR, Okiro EA,
+Leslie HH
+, Armeni P, Jarhyan P, Doubova SV, Wright KD, Aryal A, Kounnavong S, Mohan S, Odipo E, Lee HY, Shin J, Ayele W, Medina-Ranilla J, Espinoza-Pajuelo L, Derseh Mebratie A, García Elorrio E, Mazzoni A, Oh J, SteelFisher GK, Tarricone R, Kruk ME.  PMID: 38096888; PMCID:
+PMC10716622
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+PH
+Public Health
+A systematic review of population and patient perspectives and experiences as measured in Latin American and Caribbean surveys. Health Policy Plan. 2023 Nov 28; 38(10):1225-1241.
+Medina-Ranilla J, Espinoza-Pajuelo L, Mazzoni A, Roberti J, García-Elorrio E,
+Leslie HH
+, García PJ.  PMID: 37803966.
+View in:
+PubMed
+Mentions:
+1
+Fields:
+Hea
+Health Services Research
+Pub
+Public Health
+Translation:
+Humans
+Design and evaluation of a digital health intervention with proactive follow-up by nurses to improve healthcare and outcomes for patients with breast cancer in Mexico: protocol for a randomised clinical trial. BMJ Open. 2023 11 06; 13(11):e077322.
+Contreras Sánchez SE, Doubova SV, Grajales Álvarez R, Dip Borunda AK, Martínez Pineda WJ, Nuñez Cerrillo JG, Silva Bravo F, Zalapa Velázquez R, Gutiérrez De la Barrera M,
+Leslie HH
+.  PMID: 37931967; PMCID:
+PMC10632859
+.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+CT
+Clinical Trials
+Measuring people's views on health system performance: Design and development of the People's Voice Survey. PLoS Med. 2023 10; 20(10):e1004294.
+Lewis TP, Kapoor NR, Aryal A, Bazua-Lobato R, Carai S, Clarke-Deelder E, Croke K, Dayalu R, Espinoza-Pajuelo L, Fink G, Garcia PJ, Garcia-Elorrio E, Getachew T, Jarhyan P, Kassa M, Kim SA, Mazzoni A, Medina-Ranilla J, Mohan S, Molla G, Moshabela M, Naidoo I, Nzinga J, Oh J, Okiro EA, Prabhakaran D, Roberti J, SteelFisher G, Taddele T, Tadele A, Wang X, Xu R,
+Leslie HH
+, Kruk ME.  PMID: 37801441; PMCID:
+PMC10588880
+.
+View in:
+PubMed
+Mentions:
+13
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Exploring the Relationship Between Anticipated Stigma and Community Shared Concerns about HIV on Defaulting from HIV Care in Rural South Africa. Stigma Health. 2024 May; 9(2):173-180.
+Browne EN, Stoner MCD, Kabudula C, Dufour MK,
+Neilands TB
+,
+Leslie HH
+, West RL, Peacock D, Gómez-Olivé FX, Kahn K, Pettifor A,
+Lippman SA
+.  PMID: 38983717; PMCID:
+PMC11230650
+.
+View in:
+PubMed
+Mentions:
+3
+A small area model to assess temporal trends and sub-national disparities in healthcare quality. Nat Commun. 2023 07 28; 14(1):4555.
+Allorant A, Fullman N,
+Leslie HH
+, Sarr M, Gueye D, Eliakimu E, Wakefield J, Dieleman JL, Pigott D, Puttkammer N, Reiner RC.  PMID: 37507373; PMCID:
+PMC10382513
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Bio
+Biology
+Sci
+Science
+Translation:
+Humans
+Comparing observed occurrence of mistreatment during childbirth with women's self-report: a validation study in Ghana, Guinea and Nigeria. BMJ Glob Health. 2023 07; 5(Suppl 2).
+Mehrtash H, Bohren MA, Adu-Bonsaffoh K, Irinyenikan TA, Berger BO, Maya E, Balde MD, Maung TM, Aderoba AK, Tuncalp Ö,
+Leslie HH
+.  PMID: 37479486; PMCID:
+PMC10366988
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Translation:
+Humans
+Estimating the Prevalence of over- and Under-Reporting in HIV Testing, Status and Treatment in Rural Northeast South Africa: A Comparison of a Survey and Clinic Records. AIDS Behav. 2023 Oct; 27(10):3248-3257.
+Leslie HH
+, Kabudula CW, West RL, Kang Dufour MS, Julien A, Masilela NG, Tollman SM, Pettifor A, Kahn K,
+Lippman SA
+.  PMID: 37004687; PMCID:
+PMC10066974
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Beh
+Behavioral Sciences
+Translation:
+Humans
+Population Preferences for Primary Care Models for Hypertension in Karnataka, India. JAMA Netw Open. 2023 03 01; 6(3):e232937.
+Leslie HH
+, Babu GR, Dolcy Saldanha N, Turcotte-Tremblay AM, Ravi D, Kapoor NR, Shapeti SS, Prabhakaran D, Kruk ME.  PMID: 36917109; PMCID:
+PMC10015308
+.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Prevalence, motivation, and outcomes of clinic transfer in a clinical cohort of people living with HIV in North West Province, South Africa. BMC Health Serv Res. 2022 Dec 26; 22(1):1584.
+Leslie HH
+, Mooney AC, Gilmore HJ, Agnew E, Grignon JS, deKadt J,
+Shade SB
+, Ratlhagana MJ, Sumitani J, Barnhart S,
+Steward WT
+,
+Lippman SA
+.  PMID: 36572869; PMCID:
+PMC9791728
+.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Understanding the factors that impact effective uptake and maintenance of HIV care programs in South African primary health care clinics. Arch Public Health. 2022 Oct 09; 80(1):221.
+van Heerden A, Ntinga X,
+Lippman SA
+,
+Leslie HH
+,
+Steward WT
+.  PMID: 36210476; PMCID:
+PMC9548388
+.
+View in:
+PubMed
+Mentions:
+7
+The road to recovery: an interrupted time series analysis of policy intervention to restore essential health services in Mexico during the COVID-19 pandemic. J Glob Health. 2022 Jul 23; 12:05033.
+Doubova SV, Arsenault C, Contreras-Sánchez SE, Borrayo-Sánchez G,
+Leslie HH
+.  PMID: 35866236; PMCID:
+PMC9304921
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Hea
+Health Services
+Pub
+Public Health
+Translation:
+Humans
+PH
+Public Health
+The association between institutional delivery and neonatal mortality based on the quality of maternal and newborn health system in India. Sci Rep. 2022 04 13; 12(1):6220.
+Lee HY,
+Leslie HH
+, Oh J, Kim R, Kumar A, Subramanian SV, Kruk ME.  PMID: 35418654; PMCID:
+PMC9007995
+.
+View in:
+PubMed
+Mentions:
+25
+Fields:
+Sci
+Science
+Translation:
+Humans
+Overcoming disruptions in essential health services during the COVID-19 pandemic in Mexico. BMJ Glob Health. 2022 03; 7(3).
+Doubova SV, Robledo-Aburto ZA, Duque-Molina C, Borrayo-Sánchez G, González-León M, Avilés-Hernández R, Contreras-Sánchez SE,
+Leslie HH
+, Kruk M, Pérez-Cuevas R, Arsenault C.  PMID: 35260393; PMCID:
+PMC8905410
+.
+View in:
+PubMed
+Mentions:
+12
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Translation:
+Humans
+Cells
+PH
+Public Health
+Evaluating patient-reported outcome measures in Peru: a cross-sectional study of satisfaction and net promoter score using the 2016 EnSuSalud survey. BMJ Qual Saf. 2022 08; 31(8):599-608.
+Leslie HH
+, Lee HY, Blouin B, Kruk ME, García PJ.  PMID: 35121652; PMCID:
+PMC9304114
+.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+Hea
+Health Services
+Hea
+Health Services Research
+Translation:
+Humans
+Stability of healthcare quality measures for maternal and child services: Analysis of the continuous service provision assessment of health facilities in Senegal, 2012-2018. Trop Med Int Health. 2022 01; 27(1):68-80.
+Leslie HH
+, Hategeka C, Ndour PI, Nimako K, Dieng M, Diallo A, Ndiaye Y.  PMID: 34865274; PMCID:
+PMC9300084
+.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Pub
+Public Health
+Tro
+Tropical Medicine
+Translation:
+Humans
+Erratum: Variance estimation for effective coverage measures: A simulation study. J Glob Health. 2021; 11:01009.
+Leslie H
+.  PMID: 34804507; PMCID:
+PMC8576354
+.
+View in:
+PubMed
+Mentions:
+Fields:
+Hea
+Health Services
+Pub
+Public Health
+Disruption in essential health services in Mexico during COVID-19: an interrupted time series analysis of health information system data. BMJ Glob Health. 2021 09; 6(9).
+Doubova SV,
+Leslie HH
+, Kruk ME, Pérez-Cuevas R, Arsenault C.  PMID: 34470746; PMCID:
+PMC8413469
+.
+View in:
+PubMed
+Mentions:
+69
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Translation:
+Humans
+Cells
+PH
+Public Health
+Methodological considerations for linking household and healthcare provider data for estimating effective coverage: a systematic review. BMJ Open. 2021 08 26; 11(8):e045704.
+Carter ED,
+Leslie HH
+, Marchant T, Amouzou A, Munos MK.  PMID: 34446481; PMCID:
+PMC8395298
+.
+View in:
+PubMed
+Mentions:
+13
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Development of measures for assessing mistreatment of women during facility-based childbirth based on labour observations. BMJ Glob Health. 2021 08; 5(Suppl 2).
+Berger BO, Strobino DM, Mehrtash H, Bohren MA, Adu-Bonsaffoh K,
+Leslie HH
+, Irinyenikan TA, Maung TM, Balde MD, Tunçalp Ö.  PMID: 34362791; PMCID:
+PMC8353173
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Translation:
+Humans
+Women's report of mistreatment during facility-based childbirth: validity and reliability of community survey measures. BMJ Glob Health. 2021 08; 5(Suppl 2).
+Leslie HH
+, Sharma J, Mehrtash H, Berger BO, Irinyenikan TA, Balde MD, Mon NO, Maya E, Soumah AM, Adu-Bonsaffoh K, Maung TM, Bohren MA, Tunçalp Ö.  PMID: 34362792; PMCID:
+PMC8353172
+.
+View in:
+PubMed
+Mentions:
+9
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Translation:
+Humans
+Providers' definitions of quality and barriers to providing quality care: a qualitative study in rural Mpumalanga Province, South Africa. J Glob Health Sci. 2021 Jun; 3(1).
+West RL,
+Lippman SA
+, Twine R, Maritze M, Kahn K,
+Leslie HH
+.  PMID: 35419555; PMCID:
+PMC9004593
+.
+View in:
+PubMed
+Mentions:
+8
+Health Care Providers' Challenges to High-Quality HIV Care and Antiretroviral Treatment Retention in Rural South Africa. Qual Health Res. 2021 03; 31(4):722-735.
+Julien A, Anthierens S, Van Rie A, West R, Maritze M, Twine R, Kahn K,
+Lippman SA
+, Pettifor A,
+Leslie HH
+.  PMID: 33570470; PMCID:
+PMC8221833
+.
+View in:
+PubMed
+Mentions:
+16
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Health care provider time in public primary care facilities in Lima, Peru: a cross-sectional time motion study. BMC Health Serv Res. 2021 Feb 06; 21(1):123.
+Leslie HH
+, Laos D, Cárcamo C, Pérez-Cuevas R, García PJ.  PMID: 33549079; PMCID:
+PMC7865111
+.
+View in:
+PubMed
+Mentions:
+6
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Effective coverage of nutrition interventions across the continuum of care in Bangladesh: insights from nationwide cross-sectional household and health facility surveys. BMJ Open. 2021 01 20; 11(1):e040109.
+Nguyen PH, Khuong LQ, Pramanik P, Billah SM, Menon P, Piwoz E,
+Leslie HH
+.  PMID: 33472778; PMCID:
+PMC7818835
+.
+View in:
+PubMed
+Mentions:
+13
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Measuring Organizational Readiness for Implementing Change in Primary Care Facilities in Rural Bushbuckridge, South Africa. Int J Health Policy Manag. 2022 07 01; 11(7):912-918.
+Leslie HH
+, West R, Twine R, Masilela N,
+Steward WT
+, Kahn K,
+Lippman SA
+.  PMID: 33300775; PMCID:
+PMC9808169
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Hea
+Health Services
+Pub
+Public Health
+Translation:
+Humans
+Quality of clinical management of children diagnosed with malaria: A cross-sectional assessment in 9 sub-Saharan African countries between 2007-2018. PLoS Med. 2020 09; 17(9):e1003254.
+Cohen JL,
+Leslie HH
+, Saran I, Fink G.  PMID: 32925906; PMCID:
+PMC7489507
+.
+View in:
+PubMed
+Mentions:
+17
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Assessment of Bypass of the Nearest Primary Health Care Facility Among Women in Ghana. JAMA Netw Open. 2020 08 03; 3(8):e2012552.
+Bell G, Macarayan EK, Ratcliffe H, Kim JH, Otupiri E, Lipsitz S, Hirschhorn L, Awoonor-Williams JK, Nimako BA, Ofosu A,
+Leslie H
+, Bitton A, Schwarz D.  PMID: 32785634; PMCID:
+PMC7424402
+.
+View in:
+PubMed
+Mentions:
+20
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Quality of clinical assessment and child mortality: a three-country cross-sectional study. Health Policy Plan. 2020 Aug 01; 35(7):878-887.
+Perales NA, Wei D, Khadka A,
+Leslie HH
+, Hamadou S, Yama GC, Robyn PJ, Shapira G, Kruk ME, Fink G.  PMID: 32577749.
+View in:
+PubMed
+Mentions:
+8
+Fields:
+Hea
+Health Services Research
+Pub
+Public Health
+Translation:
+Humans
+Examining coverage, content, and impact of maternal nutrition interventions: the case for quality-adjusted coverage measurement. J Glob Health. 2020 Jun; 10(1):010501.
+Joseph NT, Piwoz E, Lee D, Malata A,
+Leslie HH
+, Countdown Coverage Technical Working Group.  PMID: 32082545; PMCID:
+PMC7020656
+.
+View in:
+PubMed
+Mentions:
+15
+Fields:
+Hea
+Health Services
+Pub
+Public Health
+Translation:
+Humans
+Variance estimation for effective coverage measures: A simulation study. J Glob Health. 2020 06; 10(1):010506.
+Sauer SM, Pullum T, Wang W, Mallick L,
+Leslie HH
+.  PMID: 32257160; PMCID:
+PMC7101480
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Hea
+Health Services
+Pub
+Public Health
+Translation:
+Humans
+Treatment as Prevention-Provider Knowledge and Counseling Lag Behind Global Campaigns. J Acquir Immune Defic Syndr. 2020 02 01; 83(2):e9-e12.
+Lippman SA
+, West R, Gómez-Olivé FX,
+Leslie HH
+, Twine R, Gottert A, Kahn K, Pettifor A.  PMID: 31929409; PMCID:
+PMC6961802
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Factors associated with positive user experience with primary healthcare providers in Mexico: a multilevel modelling approach using national cross-sectional data. BMJ Open. 2020 01 14; 10(1):e029818.
+Holt K
+, Doubova SV, Lee D, Perez-Cuevas R,
+Leslie HH
+.  PMID: 31941761; PMCID:
+PMC7045193
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Antibiotic exposure among children younger than 5 years in low-income and middle-income countries: a cross-sectional study of nationally representative facility-based and household-based surveys. Lancet Infect Dis. 2020 02; 20(2):179-187.
+Fink G, D'Acremont V,
+Leslie HH
+, Cohen J.  PMID: 31843383.
+View in:
+PubMed
+Mentions:
+106
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Assessing health system performance: effective coverage at the Mexican Institute of Social Security. Health Policy Plan. 2019 Nov 01; 34(Supplement_2):ii67-ii76.
+Leslie HH
+, Doubova SV, Pérez-Cuevas R.  PMID: 31723962.
+View in:
+PubMed
+Mentions:
+16
+Fields:
+Hea
+Health Services Research
+Pub
+Public Health
+Translation:
+Humans
+High quality health systems in the SDG era: Country-specific priorities for improving quality of care. PLoS Med. 2019 10; 16(10):e1002946.
+Thapa G, Jhalani M, García-Saisó S, Malata A, Roder-DeWan S,
+Leslie HH
+.  PMID: 31581260; PMCID:
+PMC6776256
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Effect of continuum-of-care intervention package on improving contacts and quality of maternal and newborn healthcare in Ghana: a cluster randomised controlled trial. BMJ Open. 2019 09 11; 9(9):e025347.
+Okawa S, Gyapong M,
+Leslie H
+, Shibanuma A, Kikuchi K, Yeji F, Tawiah C, Addei S, Nanishi K, Oduro AR, Owusu-Agyei S, Ansah E, Asare GQ, Yasuoka J, Hodgson A, Jimba M, Ghana EMBRACE Implementation Research Project Team.  PMID: 31511278; PMCID:
+PMC6738678
+.
+View in:
+PubMed
+Mentions:
+12
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Exploring the association between sick child healthcare utilisation and health facility quality in Malawi: a cross-sectional study. BMJ Open. 2019 07 27; 9(7):e029631.
+Liu L,
+Leslie HH
+, Joshua M, Kruk ME.  PMID: 31352421; PMCID:
+PMC6661667
+.
+View in:
+PubMed
+Mentions:
+11
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Predicted effect of regionalised delivery care on neonatal mortality, utilisation, financial risk, and patient utility in Malawi: an agent-based modelling analysis. Lancet Glob Health. 2019 07; 7(7):e932-e939.
+Shrime MG, Iverson KR, Yorlets R, Roder-DeWan S, Gage AD,
+Leslie H
+, Malata A.  PMID: 31200892; PMCID:
+PMC6581692
+.
+View in:
+PubMed
+Mentions:
+8
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Advances in the measurement of coverage for RMNCH and nutrition: from contact to effective coverage. BMJ Glob Health. 2019; 4(Suppl 4):e001297.
+Amouzou A,
+Leslie HH
+, Ram M, Fox M, Jiwani SS, Requejo J, Marchant T, Munos MK, Vaz LME, Weiss W, Hayashi C, Boerma T.  PMID: 31297252; PMCID:
+PMC6590972
+.
+View in:
+PubMed
+Mentions:
+88
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Understanding the role of resilience resources, antiretroviral therapy initiation, and HIV-1 RNA suppression among people living with HIV in South Africa: a prospective cohort study. AIDS. 2019 06 01; 33 Suppl 1:S71-S79.
+Katz IT, Bogart LM, Dietrich JJ,
+Leslie HH
+, Iyer HS, Leone D, Magidson JF, Earnshaw VA, Courtney I, Tshabalala G, Fitzmaurice GM, Orrell C, Gray G, Bangsberg DR.  PMID: 31397725; PMCID:
+PMC6712569
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Cells
+Latent class analysis of the social determinants of health-seeking behaviour for delivery among pregnant women in Malawi. BMJ Glob Health. 2019; 4(2):e000930.
+Yorlets RR, Iverson KR,
+Leslie HH
+, Gage AD, Roder-DeWan S, Nsona H, Shrime MG.  PMID: 30997159; PMCID:
+PMC6441245
+.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Quality gap in maternal and newborn healthcare: a cross-sectional study in Myanmar. BMJ Glob Health. 2019; 4(2):e001078.
+Okawa S, Win HH,
+Leslie HH
+, Nanishi K, Shibanuma A, Aye PP, Jimba M.  PMID: 30997160; PMCID:
+PMC6441248
+.
+View in:
+PubMed
+Mentions:
+19
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Measuring quality of care for all women and newborns: how do we know if we are doing it right? A review of facility assessment tools. Lancet Glob Health. 2019 05; 7(5):e624-e632.
+Brizuela V,
+Leslie HH
+, Sharma J, Langer A, Tunçalp Ö.  PMID: 30898495.
+View in:
+PubMed
+Mentions:
+62
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Reasons for low utilisation of public facilities among households with hypertension: analysis of a population-based survey in India. BMJ Glob Health. 2018; 3(6):e001002.
+Kujawski SA,
+Leslie HH
+, Prabhakaran D, Singh K, Kruk ME.  PMID: 30622745; PMCID:
+PMC6307571
+.
+View in:
+PubMed
+Mentions:
+27
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Barriers and opportunities to improve the foundations for high-quality healthcare in the Mexican Health System. Health Policy Plan. 2018 Dec 01; 33(10):1073-1082.
+Doubova SV, García-Saisó S, Pérez-Cuevas R, Sarabia-González O, Pacheco-Estrello P,
+Leslie HH
+, Santamaría C, Torres-Arreola LDP, Infante-Castañeda C.  PMID: 30544258; PMCID:
+PMC6415720
+.
+View in:
+PubMed
+Mentions:
+7
+Fields:
+Hea
+Health Services Research
+Pub
+Public Health
+Translation:
+Humans
+Health systems thinking: A new generation of research to improve healthcare quality. PLoS Med. 2018 10; 15(10):e1002682.
+Leslie HH
+, Hirschhorn LR, Marchant T, Doubova SV, Gureje O, Kruk ME.  PMID: 30376581; PMCID:
+PMC6207294
+.
+View in:
+PubMed
+Mentions:
+19
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Patient-centered primary care and self-rated health in 6 Latin American and Caribbean countries: Analysis of a public opinion cross-sectional survey. PLoS Med. 2018 10; 15(10):e1002673.
+Guanais F, Doubova SV,
+Leslie HH
+, Perez-Cuevas R, García-Elorrio E, Kruk ME.  PMID: 30300422; PMCID:
+PMC6177127
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Health system measurement: Harnessing machine learning to advance global health. PLoS One. 2018; 13(10):e0204958.
+Leslie HH
+, Zhou X, Spiegelman D, Kruk ME.  PMID: 30289935; PMCID:
+PMC6173424
+.
+View in:
+PubMed
+Mentions:
+4
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+High-quality health systems in the Sustainable Development Goals era: time for a revolution. Lancet Glob Health. 2018 11; 6(11):e1196-e1252.
+Kruk ME, Gage AD, Arsenault C, Jordan K,
+Leslie HH
+, Roder-DeWan S, Adeyi O, Barker P, Daelmans B, Doubova SV, English M, García-Elorrio E, Guanais F, Gureje O, Hirschhorn LR, Jiang L, Kelley E, Lemango ET, Liljestrand J, Malata A, Marchant T, Matsoso MP, Meara JG, Mohanan M, Ndiaye Y, Norheim OF, Reddy KS, Rowe AK, Salomon JA, Thapa G, Twum-Danso NAY, Pate M.  PMID: 30196093; PMCID:
+PMC7734391
+.
+View in:
+PubMed
+Mentions:
+1759
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Quality governance in a pluralistic health system: Mexican experience and challenges. Lancet Glob Health. 2018 11; 6(11):e1149-e1152.
+Doubova SV, García-Saiso S, Pérez-Cuevas R, Sarabia-González O, Pacheco-Estrello P, Infante-Castañeda C, Santamaría C, Del Pilar Torres-Arreola L,
+Leslie HH
+.  PMID: 30196095.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Pub
+Public Health
+Does quality influence utilization of primary health care? Evidence from Haiti. Global Health. 2018 06 20; 14(1):59.
+Gage AD,
+Leslie HH
+, Bitton A, Jerome JG, Joseph JP, Thermidor R, Kruk ME.  PMID: 29925416; PMCID:
+PMC6011404
+.
+View in:
+PubMed
+Mentions:
+34
+Fields:
+Hea
+Health Services Research
+Pub
+Public Health
+Translation:
+Humans
+Can India's primary care facilities deliver? A cross-sectional assessment of the Indian public health system's capacity for basic delivery and newborn services. BMJ Open. 2018 06 04; 8(6):e020532.
+Sharma J,
+Leslie HH
+, Regan M, Nambiar D, Kruk ME.  PMID: 29866726; PMCID:
+PMC5988146
+.
+View in:
+PubMed
+Mentions:
+19
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+PH
+Public Health
+Distribution and determinants of pneumonia diagnosis using Integrated Management of Childhood Illness guidelines: a nationally representative study in Malawi. BMJ Glob Health. 2018; 3(2):e000506.
+Uwemedimo OT, Lewis TP, Essien EA, Chan GJ, Nsona H, Kruk ME,
+Leslie HH
+.  PMID: 29662688; PMCID:
+PMC5898357
+.
+View in:
+PubMed
+Mentions:
+27
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Content of Care in 15,000 Sick Child Consultations in Nine Lower-Income Countries. Health Serv Res. 2018 08; 53(4):2084-2098.
+Kruk ME, Gage AD, Mbaruku GM,
+Leslie HH
+.  PMID: 29516468; PMCID:
+PMC6052007
+.
+View in:
+PubMed
+Mentions:
+18
+Fields:
+Hea
+Health Services Research
+Translation:
+Humans
+Context matters: Community social cohesion and health behaviors in two South African areas. Health Place. 2018 03; 50:98-104.
+Lippman SA
+,
+Leslie HH
+,
+Neilands TB
+, Twine R, Grignon JS, MacPhail C, Morris J, Rebombo D, Sesane M,
+El Ayadi AM
+, Pettifor A, Kahn K.  PMID: 29414427; PMCID:
+PMC5962353
+.
+View in:
+PubMed
+Mentions:
+16
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Translation:
+Humans
+Association between infrastructure and observed quality of care in 4 healthcare services: A cross-sectional study of 4,300 facilities in 8 countries. PLoS Med. 2017 Dec; 14(12):e1002464.
+Leslie HH
+, Sun Z, Kruk ME.  PMID: 29232377; PMCID:
+PMC5726617
+.
+View in:
+PubMed
+Mentions:
+109
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Service readiness of health facilities in Bangladesh, Haiti, Kenya, Malawi, Namibia, Nepal, Rwanda, Senegal, Uganda and the United Republic of Tanzania. Bull World Health Organ. 2017 Nov 01; 95(11):738-748.
+Leslie HH
+, Spiegelman D, Zhou X, Kruk ME.  PMID: 29147054; PMCID:
+PMC5677617
+.
+View in:
+PubMed
+Mentions:
+103
+Fields:
+Pub
+Public Health
+Translation:
+PH
+Public Health
+Effective coverage of primary care services in eight high-mortality countries. BMJ Glob Health. 2017; 2(3):e000424.
+Leslie HH
+, Malata A, Ndiaye Y, Kruk ME.  PMID: 29632704; PMCID:
+PMC5887868
+.
+View in:
+PubMed
+Mentions:
+68
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+The determinants and outcomes of good provider communication: a cross-sectional study in seven African countries. BMJ Open. 2017 07 02; 7(6):e014888.
+Larson E,
+Leslie HH
+, Kruk ME.  PMID: 28674138; PMCID:
+PMC5734554
+.
+View in:
+PubMed
+Mentions:
+33
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+The Lancet Global Health Commission on High Quality Health Systems-where's the complexity? - Authors' reply. Lancet Glob Health. 2017 06; 5(6):e572.
+Kruk ME, Marchant T, Doubova S,
+Leslie HH
+, Pate M.  PMID: 28495258.
+View in:
+PubMed
+Mentions:
+5
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Variation in quality of primary-care services in Kenya, Malawi, Namibia, Rwanda, Senegal, Uganda and the United Republic of Tanzania. Bull World Health Organ. 2017 Jun 01; 95(6):408-418.
+Kruk ME, Chukwuma A, Mbaruku G,
+Leslie HH
+.  PMID: 28603307; PMCID:
+PMC5463807
+.
+View in:
+PubMed
+Mentions:
+65
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Quality of basic maternal care functions in low-income countries - Authors' reply. Lancet Glob Health. 2017 05; 5(5):e486.
+Kruk ME,
+Leslie HH
+.  PMID: 28395840.
+View in:
+PubMed
+Mentions:
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Assessing the quality of primary care in Haiti. Bull World Health Organ. 2017 Mar 01; 95(3):182-190.
+Gage AD,
+Leslie HH
+, Bitton A, Jerome JG, Thermidor R, Joseph JP, Kruk ME.  PMID: 28250531; PMCID:
+PMC5328114
+.
+View in:
+PubMed
+Mentions:
+33
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Poor Quality for Poor Women? Inequities in the Quality of Antenatal and Delivery Care in Kenya. PLoS One. 2017; 12(1):e0171236.
+Sharma J,
+Leslie HH
+, Kundu F, Kruk ME.  PMID: 28141840; PMCID:
+PMC5283741
+.
+View in:
+PubMed
+Mentions:
+79
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Financial hardship on the path to Universal Health Coverage in the Gulf States. Health Policy. 2017 Mar; 121(3):315-320.
+Alshamsan R,
+Leslie H
+, Majeed A, Kruk M.  PMID: 28089280.
+View in:
+PubMed
+Mentions:
+12
+Fields:
+Hea
+Health Services Research
+Pub
+Public Health
+Translation:
+Humans
+Community Mobilization for HIV Testing Uptake: Results From a Community Randomized Trial of a Theory-Based Intervention in Rural South Africa. J Acquir Immune Defic Syndr. 2017 01 01; 74 Suppl 1:S44-S51.
+Lippman SA
+,
+Neilands TB
+, MacPhail C, Peacock D, Maman S, Rebombo D, Twine R, Selin A,
+Leslie HH
+, Kahn K, Pettifor A.  PMID: 27930611; PMCID:
+PMC5147031
+.
+View in:
+PubMed
+Mentions:
+22
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Scaling-up health information systems to improve HIV treatment: An assessment of initial patient monitoring systems in Mozambique. Int J Med Inform. 2017 Jan; 97:322-330.
+Hochgesang M,
+Zamudio-Haas S
+, Moran L, Nhampossa L, Packel L,
+Leslie H
+, Richards J,
+Shade SB
+.  PMID: 27919390; PMCID:
+PMC6056312
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Med
+Medical Informatics
+Translation:
+Humans
+Cells
+Obstetric Facility Quality and Newborn Mortality in Malawi: A Cross-Sectional Study. PLoS Med. 2016 Oct; 13(10):e1002151.
+Leslie HH
+, Fink G, Nsona H, Kruk ME.  PMID: 27755547; PMCID:
+PMC5068819
+.
+View in:
+PubMed
+Mentions:
+53
+Fields:
+Med
+Medicine (General)
+Translation:
+Humans
+Quality of basic maternal care functions in health facilities of five African countries: an analysis of national health system surveys. Lancet Glob Health. 2016 11; 4(11):e845-e855.
+Kruk ME,
+Leslie HH
+, Verguet S, Mbaruku GM, Adanu RMK, Langer A.  PMID: 27670090.
+View in:
+PubMed
+Mentions:
+186
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Training And Supervision Did Not Meaningfully Improve Quality Of Care For Pregnant Women Or Sick Children In Sub-Saharan Africa. Health Aff (Millwood). 2016 09 01; 35(9):1716-24.
+Leslie HH
+, Gage A, Nsona H, Hirschhorn LR, Kruk ME.  PMID: 27605655.
+View in:
+PubMed
+Mentions:
+70
+Fields:
+Hea
+Health Services Research
+Pub
+Public Health
+Translation:
+Humans
+Development, validation, and performance of a scale to measure community mobilization. Soc Sci Med. 2016 05; 157:127-37.
+Lippman SA
+,
+Neilands TB
+,
+Leslie HH
+, Maman S, MacPhail C, Twine R, Peacock D, Kahn K, Pettifor A.  PMID: 27085071; PMCID:
+PMC4853196
+.
+View in:
+PubMed
+Mentions:
+39
+Fields:
+Hea
+Health Services
+Soc
+Social Sciences
+Translation:
+Humans
+Collective efficacy, alcohol outlet density, and young men's alcohol use in rural South Africa. Health Place. 2015 Jul; 34:190-8.
+Leslie HH
+, Ahern J, Pettifor AE, Twine R, Kahn K, Gómez-Olivé FX,
+Lippman SA
+.  PMID: 26071651; PMCID:
+PMC4497916
+.
+View in:
+PubMed
+Mentions:
+17
+Fields:
+Epi
+Epidemiology
+Pub
+Public Health
+Translation:
+Humans
+Outcomes Up to 12 Months After Treatment With Loop Electrosurgical Excision Procedure for Cervical Intraepithelial Neoplasia Among HIV-Infected Women. J Acquir Immune Defic Syndr. 2015 Jun 01; 69(2):200-5.
+Huchko MJ,
+Leslie H
+, Maloba M, Zakaras J, Bukusi E,
+Cohen CR
+.  PMID: 25647529; PMCID:
+PMC4446153
+.
+View in:
+PubMed
+Mentions:
+10
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Novel handwashes are superior to soap and water in removal of Clostridium difficile spores from the hands. Am J Infect Control. 2015 May 01; 43(5):530-2.
+Isaacson D,
+Haller B
+,
+Leslie H
+, Roemer M,
+Winston L
+.  PMID: 25952050.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Com
+Communicable Diseases
+Translation:
+Humans
+Cells
+PH
+Public Health
+Cervical cancer precursors and hormonal contraceptive use in HIV-positive women: application of a causal model and semi-parametric estimation methods. PLoS One. 2014; 9(6):e101090.
+Leslie HH
+, Karasek DA, Harris LF, Chang E, Abdulrahim N, Maloba M, Huchko MJ.  PMID: 24979709; PMCID:
+PMC4076246
+.
+View in:
+PubMed
+Mentions:
+2
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Factors associated with recurrence of cervical intraepithelial neoplasia 2+ after treatment among HIV-infected women in Western Kenya. J Acquir Immune Defic Syndr. 2014 Jun 01; 66(2):188-92.
+Huchko MJ,
+Leslie H
+, Maloba M, Bukusi EA,
+Cohen CR
+.  PMID: 24662299; PMCID:
+PMC4166547
+.
+View in:
+PubMed
+Mentions:
+9
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Translation:
+Humans
+Descriptive characteristics and health outcomes of the food by prescription nutrition supplementation program for adults living with HIV in Nyanza Province, Kenya. PLoS One. 2014; 9(3):e91403.
+Nagata JM
+,
+Cohen CR
+, Young SL, Wamuyu C, Armes MN, Otieno BO,
+Leslie HH
+,
+Dandu M
+,
+Stewart CC
+, Bukusi EA,
+Weiser SD
+.  PMID: 24646586; PMCID:
+PMC3960130
+.
+View in:
+PubMed
+Mentions:
+19
+Fields:
+Med
+Medicine (General)
+Sci
+Science
+Translation:
+Humans
+Authors' reply: Impact of loop electrosurgical excision procedure for cervical intraepithelial neoplasia on HIV-1 genital shedding: a prospective cohort study: population and statistical queries. BJOG. 2014 Feb; 121(3):372.
+Huchko MJ,
+Leslie HH
+,
+Smith-McCune K
+.  PMID: 24428454.
+View in:
+PubMed
+Mentions:
+Fields:
+Gyn
+Gynecology
+Obs
+Obstetrics
+Translation:
+Humans
+Cells
+A comparison of two visual inspection methods for cervical cancer screening among HIV-infected women in Kenya. Bull World Health Organ. 2014 Mar 01; 92(3):195-203.
+Huchko MJ, Sneden J,
+Leslie HH
+, Abdulrahim N, Maloba M, Bukusi E,
+Cohen CR
+.  PMID: 24700979; PMCID:
+PMC3949589
+.
+View in:
+PubMed
+Mentions:
+14
+Fields:
+Pub
+Public Health
+Translation:
+Humans
+Impact of expanded antiretroviral use on incidence and prevalence of tuberculosis in children with HIV in Kenya. Int J Tuberc Lung Dis. 2013 Oct; 17(10):1291-7.
+Abuogi LL, Mwachari C,
+Leslie HH
+,
+Shade SB
+, Otieno J, Yienya N, Sanguli L, Amukoye E,
+Cohen CR
+.  PMID: 24025380; PMCID:
+PMC5454479
+.
+View in:
+PubMed
+Mentions:
+24
+Fields:
+Pul
+Pulmonary Medicine
+Translation:
+Humans
+Risk factors for cervical precancer detection among previously unscreened HIV-infected women in Western Kenya. Int J Cancer. 2014 Feb 01; 134(3):740-5.
+Huchko MJ,
+Leslie H
+, Sneden J, Maloba M, Abdulrahim N, Bukusi EA,
+Cohen CR
+.  PMID: 23900762; PMCID:
+PMC3839664
+.
+View in:
+PubMed
+Mentions:
+18
+Fields:
+Neo
+Neoplasms
+Translation:
+Humans
+Impact of loop electrosurgical excision procedure for cervical intraepithelial neoplasia on HIV-1 genital shedding: a prospective cohort study. BJOG. 2013 Sep; 120(10):1233-9.
+Huchko MJ, Woo VG, Liegler T,
+Leslie H
+,
+Smith-McCune K
+,
+Sawaya GF
+, Bukusi EA,
+Cohen CR
+.  PMID: 23647852; PMCID:
+PMC3739995
+.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Gyn
+Gynecology
+Obs
+Obstetrics
+Translation:
+Humans
+Cells
+Integration of HIV Care with Primary Health Care Services: Effect on Patient Satisfaction and Stigma in Rural Kenya. AIDS Res Treat. 2013; 2013:485715.
+Odeny TA, Penner J, Lewis-Kulzer J,
+Leslie HH
+,
+Shade SB
+, Adero W, Kioko J,
+Cohen CR
+, Bukusi EA.  PMID: 23738055; PMCID:
+PMC3664481
+.
+View in:
+PubMed
+Mentions:
+42
+Social participation and drug use in a cohort of Brazilian sex workers. J Epidemiol Community Health. 2013 Jun; 67(6):491-7.
+Leslie HH
+, Ahern J, Chinaglia M, Kerrigan D,
+Lippman SA
+.  PMID: 23505308.
+View in:
+PubMed
+Mentions:
+3
+Fields:
+Epi
+Epidemiology
+Hea
+Health Services
+Pub
+Public Health
+Translation:
+Humans
+Predictors of linkage to care following community-based HIV counseling and testing in rural Kenya. AIDS Behav. 2012 Jul; 16(5):1295-307.
+Hatcher AM, Turan JM,
+Leslie HH
+, Kanya LW, Kwena Z, Johnson MO,
+Shade SB
+, Bukusi EA, Doyen A,
+Cohen CR
+.  PMID: 22020756; PMCID:
+PMC3590795
+.
+View in:
+PubMed
+Mentions:
+76
+Fields:
+Acq
+Acquired Immunodeficiency Synd
+Beh
+Behavioral Sciences
+Translation:
+Humans
+This graph shows the total number of publications by year. To see the data as text,
+click here
+.
+This graph shows the total number of publications by year. To return to the graph,
+click here
+.
+This graph shows the number and percent of publications by field.
+            Fields are based on how the National Library of Medicine (NLM) classifies the publications' journals and might not represent the specific topics of the publications.
+            Note that an individual publication can be assigned to more than one field. As a result, the publication counts in this graph might add up to more than the number of publications the person has written.
+            To see the data as text,
+click here
+.
+This graph shows the number and percent of publications by field.
+            Fields are based on how the National Library of Medicine (NLM) classifies the publications' journals and might not represent the specific topics of the publications.
+            Note that an individual publication can be assigned to more than one field. As a result, the publication counts in this graph might add up to more than the number of publications the person has written.
+            To see the data as text,
+click here
+.
+Start with:
+newest
+oldest
+Include:
+line numbers
+double spacing
+all authors
+publication IDs
+Hannah's Networks
+Concepts
+                (302)
+Derived automatically from this person's publications.
+Health Facilities
+Quality of Health Care
+Maternal Health Services
+Primary Health Care
+Child Health Services
+Explore
+_
+Co-Authors
+                (23)
+People in Profiles who have published with this person.
+Lippman, Sheri
+UCSF
+Holt, Kelsey
+UCSF
+Steward, Wayne
+UCSF
+Gopalakrishnan, Lakshmi
+UCSF
+Cohen, Craig
+UCSF
+Explore
+_
+Similar People
+                (60)
+People who share similar concepts with this person.
+Afulani, Patience
+UCSF
+Fonarow, Gregg
+UCLA
+Stein, Danielle
+UCSD
+Strathdee, Steffanie
+UCSD
+Cohen, Craig
+UCSF
+Explore
+_
+Same Department
+Greene, Claire
+Kifle, Betelhem
+McCoy, Ian
+Muiru, Anthony
+Tabacco, Aaron
+Search Department
+_
+UCSF Profiles is managed by the UCSF
+Clinical and Translational Science Institute (CTSI)
+, 
+							part of the Clinical and Translational Science Award program funded by the National Center for Advancing 
+							Translational Sciences (Grant Number UL1 TR000004) at the National Institutes of Health (NIH).
+We use cookies to operate our website. We also use cookies to analyze our site’s performance and improve your experience on our site. 
+                            For more information about how we use cookies, please see our
+Website Terms of Use
+.
+							This site is running Profiles RNS version UCSF-v3.1.0-72-gd3069631 on PROFILES-PWEB04
+.
+Home
+Contact us
+Copyright ©
+The Regents of the University of California.
