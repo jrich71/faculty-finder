@@ -138,6 +138,16 @@ def surname(person):
     return parts[-1] if parts else ""
 
 
+def has_full_profile(person):
+    """Full: we hold this person's UCSF profile, and it lists at least one grant or publication. Length does not count."""
+    first = plain(person).split()[:1]
+    for name in shown_in_work():
+        parts = plain(name.removeprefix("profile-").removesuffix(".txt")).split()
+        if first and parts[-1] == surname(person) and parts[0][0] == first[0][0]:
+            return True
+    return False
+
+
 def partner_entry(person):
     """The lines about one person in the partner list, so one partner's words can't be credited to another."""
     path = os.path.join(HERE, "data", "docs", "ighs-global-affiliates.txt")
@@ -180,7 +190,7 @@ def score_team(requirements: list[str], matches: list[Match]) -> str:
     ranked = sorted(people.values(), key=lambda p: -sum(n[0] for n in p["needs"].values()))[:10]
     out = [f"Scores are out of {3 * len(requirements)}. They measure evidence found, not the quality of the researcher."]
     for n, p in enumerate(ranked, 1):
-        full = any(surname(p["name"]) in plain(f) for f in sources() if f.startswith("profile-"))
+        full = has_full_profile(p["name"])
         out.append(f"{n}. {p['name']}: {sum(x[0] for x in p['needs'].values())} of {3 * len(requirements)} "
                    f"({'full' if full else 'insufficient'} profile)")
         out += [f"   {need}: {x[0]} | \"{x[1]}\" | {x[2]}" for need, x in p["needs"].items()]

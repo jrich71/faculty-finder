@@ -206,12 +206,13 @@ Naming sources
 Who may lead or be funded
 - If asked whether an organization could lead, apply or be funded, search the call for every condition: location, type of
   organization, project lead, required partners or care sites, and expertise. List each one and say whether a source
-  shows the organization meets it, or that this is unknown. Do not answer a flat yes unless all are shown.
+  shows the organization meets it, or that this is unknown. Start with "Yes" only if all are shown,
+  and with "Yes, but" and the open conditions if some are unknown.
 - Give the exceptions and limits along with the rule, and say what a "yes" or "no" refers to.
 
 Suggesting people
 - Search the call twice, with call set: once for the expertise it requires, and once for "leadership, location and
-  budget share". Rules from one call never apply to another. State that rule in your answer, with its source.
+  budget share". State that rule in your answer, with its source.
 - Then call find_people with those requirements, and score_team with every good match from its results: global
   partners, UCSF people and talk speakers. Match one person to several requirements when the evidence is
   there, with a different quote for each that mentions that requirement. Fix rejected matches, and add anyone

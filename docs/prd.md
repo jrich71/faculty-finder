@@ -42,10 +42,22 @@ researcher. For each requirement in the call, a person gets:
 - The AI proposes each match. Code confirms the quoted words are in the source and adds up the points.
 - Ties go to IGHS and global partners first, then wider UCSF.
 - Whether a person or organization can lead is a separate yes, no or unknown, not part of the score.
-- Each result says "full profile" or "insufficient profile". Insufficient means we only have a brief bio, with no
-  list of grants or publications. A low score means little evidence was found,
-  not a poor fit.
+- Each result says "full profile" or "insufficient profile" (see below). A low score means little evidence was
+  found, not a poor fit.
 - A requirement where nobody scores is reported as a gap.
+
+### Full or insufficient profile
+This depends on what kind of evidence we hold, not on a proportion or a number of words or characters. Code decides it.
+
+| Label | Rule |
+|---|---|
+| Full profile | We hold the person's UCSF profile, and it lists at least one grant or publication |
+| Insufficient profile | Anything else, such as a brief bio only |
+
+- **Why this rule:** 3 points need evidence shown in someone's work. Without a list of grants or publications, a
+  person can earn 3 points only from a recorded talk. Otherwise the most they can get is 2 for each requirement.
+- **What it does not mean:** "insufficient" describes the information we hold, not the person's experience.
+- **As of Dec 30, 2026:** 8 UCSF researchers have full profiles. The 31 global partners have bios of 34 to 71 words.
 
 ## Example
 A researcher gives it the EVAH call on AI tools for frontline health workers. The agent reports that
