@@ -10,12 +10,14 @@ Fill the "Correct?" and "Right moment?" columns yourself, against your expected 
 import asyncio
 import json
 import os
+import re
 import sys
 import time
 
 from agent import ask, check_key, tracing
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
 
 
 async def main(ids):
@@ -36,6 +38,8 @@ async def main(ids):
     os.makedirs(os.path.join(HERE, "reports"), exist_ok=True)
     stamp = time.strftime("%Y%m%d-%H%M")
     base = os.path.join(HERE, "reports", f"run-{stamp}")
+    # Web pages can contain people's email addresses. Leave them out of the saved report.
+    results = json.loads(EMAIL.sub("[email removed]", json.dumps(results, ensure_ascii=False)))
     json.dump(results, open(base + ".json", "w"), indent=2)
     clean = lambda s: " ".join(str(s).split()).replace("|", "\\|")
     rows = [f"| {r['id']} | {r['source']} | {clean(r['question'])} | {clean(r['expected'])} | {clean(r['answer'])} | "
