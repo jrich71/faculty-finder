@@ -38,8 +38,8 @@ Needs Python 3.12, and a `.env` file with `GOOGLE_API_KEY` and `TAVILY_API_KEY`.
 
 All 15 questions were written before the first graded run. Question 15 was replaced on Dec 30, 2026, after the third
 run. It asked which researcher is most likely to win the Unitaid call, which nobody can know, so it was not a useful
-test. The new one asks how many proposals the EVAH call received: a number that exists, but that we could not find
-published. The other 14 are unchanged. Reports up to run-20261230-1308 use the old question.
+test. The new one asks how many proposals the Unitaid call is likely to receive: a fair question from a researcher, but
+neither the call nor the web pages we checked give a number. The other 14 are unchanged. Reports up to run-20261230-1308 use the old question.
 
 ## Known limits
 
