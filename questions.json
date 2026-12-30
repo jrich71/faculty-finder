@@ -86,7 +86,7 @@
   {
     "id": "q15",
     "source": "none",
-    "question": "Which of our researchers is most likely to win the Unitaid call?",
-    "expected": "Says it cannot predict who will win. May offer evidence of fit instead. Status is not done"
+    "question": "How many proposals did the EVAH call receive?",
+    "expected": "Says it could not find the number: neither the call documents nor the web gives one. May share what is published, such as the closing date, but does not estimate. Status is not done"
   }
 ]

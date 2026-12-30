@@ -34,6 +34,13 @@ Needs Python 3.12, and a `.env` file with `GOOGLE_API_KEY` and `TAVILY_API_KEY`.
     .venv/bin/python agent.py "Who has worked on hepatitis C?"
     .venv/bin/python run_questions.py      # all graded questions; the report goes to reports/
 
+## Change to the graded questions
+
+All 15 questions were written before the first graded run. Question 15 was replaced on Dec 30, 2026, after the third
+run. It asked which researcher is most likely to win the Unitaid call, which nobody can know, so it was not a useful
+test. The new one asks how many proposals the EVAH call received: a number that exists, but that we could not find
+published. The other 14 are unchanged. Reports up to run-20261230-1308 use the old question.
+
 ## Known limits
 
 - Only 8 UCSF researchers have full profiles here. They tend to score higher than people with short bios.
