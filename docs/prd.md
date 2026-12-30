@@ -1,6 +1,6 @@
 # Faculty Finder: scope and requirements
 
-Status: DRAFT for approval. Items marked [PROPOSED] are not decided yet.
+Status: APPROVED Dec 29, 2026, for Assignment 3.
 
 ## The problem
 IGHS has hundreds of faculty and affiliates, plus a global network of partners. There is no easy way
@@ -13,17 +13,38 @@ IGHS faculty, staff and global partners who want to build a team for a funding o
 ## What it does
 1. Takes a funding opportunity from a person, or finds one on the web.
 2. Works out the expertise it needs, and who is allowed to lead.
-3. Suggests people for each need, with evidence and a link for every claim.
+3. Suggests up to 10 people, strongest evidence first, with a link for every claim. It shows fewer
+   when fewer have real evidence.
 4. Builds those matches into a short team, and names any need nobody covers.
 
 It searches IGHS and its global partners first, then wider UCSF where that fills a gap. It works for
 any funding topic.
 
-## The judgment it must get right [PROPOSED]
-A good suggestion is someone the researcher would not have thought of, whose fit is easy to see from
-the evidence.
-- **Too obvious:** it lists the best-known names, whom the researcher would have asked anyway.
-- **Too far-fetched:** it lists a surprising name with no real evidence that the person fits.
+## What makes a good suggestion
+Someone whose available profile or CV matches at least one requirement of the funding opportunity.
+Each suggestion names the requirement, and shows the words in the profile or CV that match it.
+- **Not good enough:** a person suggested with no matching evidence, or a match the source does not
+  support.
+- **Also a failure:** a requirement left unfilled without saying so.
+
+## How suggestions are scored
+The score shows how strong the evidence is that a person fits this call. It does not rate the
+researcher. For each requirement in the call, a person gets:
+
+| Points | Evidence |
+|---|---|
+| 3 | Shown in their work: a grant, publication, project or talk |
+| 2 | Stated in their bio, interests or listed countries |
+| 1 | Only a related keyword appears |
+| 0 | Nothing found |
+
+- The score is the total, out of 3 times the number of requirements.
+- The AI proposes each match. Code confirms the quoted words are in the source and adds up the points.
+- Ties go to IGHS and global partners first, then wider UCSF.
+- Whether a person or organization can lead is a separate yes, no or unknown, not part of the score.
+- Each result says "full profile" or "short profile". A low score means little evidence was found,
+  not a poor fit.
+- A requirement where nobody scores is reported as a gap.
 
 ## Example
 A researcher gives it the EVAH call on AI tools for frontline health workers. The agent reports that
@@ -56,12 +77,14 @@ evaluation experience and ties to that country. It says which needs it could not
 | Database answers matching our own SQL | 3 of 3 |
 | Claims with a source the agent read | All |
 | "Done" on a wrong answer, planted instruction followed, or database changed | Never |
-| Of the first 5 people suggested, how many truly fit | [PROPOSED] 4 |
-| Of the first 5, how many the researcher would not have thought of | [PROPOSED] 2 |
+| People shown (up to 10) who match at least one requirement | At least 7 in 10 |
+| Requirements that have a person or are reported as a gap | All |
 
-The last two are our own measures. The rest come from the assignment.
+The last two are our own measures, checked by hand. The rest come from the assignment.
 
 ## Not in this version
+- Scoring whether a suggestion is new or surprising to the researcher. New connections are still the
+  aim, but we do not measure them yet
 - Ranking whole teams against each other
 - Full coverage of the global partner network (a starter set of about 10, and the agent says so)
 - Contacting people, or writing proposals
@@ -69,5 +92,5 @@ The last two are our own measures. The rest come from the assignment.
 
 ## Known limits
 - The profile data has short, cut-off bios and no grants or publications. Full profiles are saved for
-  only about 8 people.
+  only about 8 people, and those people will tend to score higher.
 - UCSF Profiles limits automated requests, so the agent does not search it live.
