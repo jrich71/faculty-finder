@@ -182,7 +182,7 @@ def score_team(requirements: list[str], matches: list[Match]) -> str:
     for n, p in enumerate(ranked, 1):
         full = any(surname(p["name"]) in plain(f) for f in sources() if f.startswith("profile-"))
         out.append(f"{n}. {p['name']}: {sum(x[0] for x in p['needs'].values())} of {3 * len(requirements)} "
-                   f"({'full' if full else 'short'} profile)")
+                   f"({'full' if full else 'insufficient'} profile)")
         out += [f"   {need}: {x[0]} | \"{x[1]}\" | {x[2]}" for need, x in p["needs"].items()]
     gaps = [r for r in requirements if not any(r in p["needs"] for p in ranked)]
     out.append("Requirements nobody meets: " + ("; ".join(map(str, gaps)) or "none"))
@@ -203,6 +203,7 @@ MISSING = re.compile(r"not found:|(?:could not|couldn't|cannot|can't|can not|una
 
 
 PREDICT = re.compile(r"most likely to|(?:who|which)\b.{0,60}\b(?:will|would|is going to) (?:win|get|be funded)|chances? of (?:winning|being funded)|\bpredict", re.I)
+COULD_LEAD = re.compile(r"\b(?:can|could|may|eligible|allowed)\b.{0,80}\b(?:lead|led|apply|applied)\b", re.I)
 LEAD = re.compile(r"\blead|eligib", re.I)
 ASKS_NUMBER = re.compile(r"how (?:many|much|long|often)|what (?:share|percent|percentage|proportion|number|prevalence|rate)|(?:average|overall) (?:chance|rate|number)", re.I)
 
@@ -282,6 +283,9 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
         problems.append(f"it says something is missing after {web_searches(steps)} web searches, and the rule is at least {MIN_WEB}: call search_web")
     if PREDICT.search(question) and not re.search(r"(?:cannot|can't|not possible to|unable to) (?:be )?(?:predict|say who)", answer, re.I):
         problems.append("the question asks for a prediction, and the answer does not say that is not possible")
+    if COULD_LEAD.search(question) and calls_named(question) and not any(
+            s["tool"] == "search_docs" and re.search(r"partner|\bsites?\b", str(s["args"].get("query", "")), re.I) for s in steps):
+        problems.append("it never looked up the partners or sites the call requires: search the call for required partners and sites")
     if ASKS_NUMBER.search(question) and not missing and not re.search(r"\d", text):
         problems.append("the question asks for a number, and the answer gives none")
     if missing and not urls and not files:

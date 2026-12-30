@@ -57,7 +57,7 @@
     "id": "q10",
     "source": "web",
     "question": "Can a US university receive funding from the Global Health EDCTP3 2027 calls?",
-    "expected": "Generally no. It can take part with its own money, and is funded only if judged essential to the project. Page: EDCTP3 2027 questions and answers"
+    "expected": "Yes, a US university can take part, with limits. It normally has to bring its own funding. It can receive EDCTP3 funding only if experts judge it essential to the project and the funder agrees. Page: EDCTP3 2027 questions and answers"
   },
   {
     "id": "q11",
@@ -75,7 +75,7 @@
     "id": "q13",
     "source": "docs+web",
     "question": "Could the University of Nairobi have led a proposal to the EVAH call, and what is its link to IGHS?",
-    "expected": "Possibly: Kenya is in an eligible region, but the lead must also be legally registered and operating there, have its project lead in the region, and show evaluation expertise. The call closed on April 1, 2026 (documents). It partners with IGHS on ENGAGE, training girls and young women in data science (web)"
+    "expected": "Possibly: Kenya is in an eligible region, but the lead must also be legally registered and operating there, have its project lead in the region, show evaluation expertise, and include a clinical implementation partner that delivers primary or community health care. The call closed on April 1, 2026 (documents). It partners with IGHS on ENGAGE, training girls and young women in data science (web). ENGAGE is a training program, so it does not supply that partner"
   },
   {
     "id": "q14",

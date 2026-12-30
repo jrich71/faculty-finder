@@ -213,6 +213,21 @@ def search(query, kind, k=8, per_file=3, group="", speaker="", call=""):
     return hits
 
 
+def best_parts(question, page, k=3):
+    """The parts of a long web page that best match the question, in page order."""
+    parts = list(windows(page))
+    counts = [Counter(words(p)) for p in parts]
+    df = Counter(w for c in counts for w in c)
+    ask = set(words(question))
+    rough = sorted(range(len(parts)), key=lambda i: -sum(math.log(1 + len(parts) / df[w]) for w in ask if w in counts[i]))[:12]
+    if len(rough) > k:
+        q, vectors = embed([question], query=True)[0], embed([parts[i] for i in rough])
+        meaning = sorted(range(len(rough)), key=lambda j: -sum(a * b for a, b in zip(q, vectors[j])))
+        score = {rough[j]: 1 / (10 + j) + 1 / (10 + meaning.index(j)) for j in range(len(rough))}
+        rough = sorted(rough, key=lambda i: -score[i])[:k]
+    return [parts[i] for i in sorted(rough)]
+
+
 def build():
     import shutil
     from qdrant_client import QdrantClient, models

@@ -29,7 +29,7 @@ from google.genai import types
 from mcp import StdioServerParameters
 
 from checks import MAX_WEB, MIN_WEB, check_status, same_search, score_team
-from search_index import overviews, search
+from search_index import best_parts, overviews, search
 
 load_dotenv()
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -138,6 +138,7 @@ def search_videos(query: str, speaker: str = "") -> str:
 def search_web(query: str, tool_context: ToolContext) -> str:
     """Search the internet for current or public information. Every result carries its URL.
 
+    Each result has a summary, then the parts of the full page that best match the question.
     Limit: 4 different searches for each question. Repeating a search with the same words is refused."""
     done = tool_context.state.get("web_searches", [])
     if same_search(query) in done:
@@ -150,9 +151,13 @@ def search_web(query: str, tool_context: ToolContext) -> str:
     try:
         if os.environ.get("TAVILY_API_KEY"):
             r = requests.post("https://api.tavily.com/search", timeout=30, json={
-                "api_key": os.environ["TAVILY_API_KEY"], "query": query, "max_results": 5})
+                "api_key": os.environ["TAVILY_API_KEY"], "query": query, "max_results": 5,
+                "include_raw_content": "markdown"})
             r.raise_for_status()
-            hits = [(h["title"], h["url"], h.get("content", "")) for h in r.json().get("results", [])]
+            asked = " ".join(p.text or "" for p in getattr(tool_context.user_content, "parts", None) or []) or query
+            hits = [(h["title"], h["url"], h.get("content", "") + "".join(
+                        f"\n[from the full page] {part}" for part in best_parts(asked, h.get("raw_content") or "")))
+                    for h in r.json().get("results", [])]
         else:
             r = requests.get("https://serpapi.com/search.json", timeout=30, params={
                 "q": query, "api_key": os.environ["SERP_API_KEY"], "engine": "google", "num": 5})
@@ -177,7 +182,7 @@ INSTRUCTION = f"""You help researchers at the UCSF Institute for Global Health S
 build teams for funding opportunities, and answer questions about the people, calls and talks involved.
 
 What to look for
-- In a funding call: the expertise it needs, who may lead, the amount, the length and the deadline.
+- In a funding call: the expertise it needs, who may lead, partners or care sites it must include, the amount, the length and the deadline.
 - In people's profiles, bios and talks: evidence that they have done or know what the call needs, and where they work.
 - On the web: funding opportunities, and public facts about funders and organizations.
 
@@ -198,6 +203,12 @@ Naming sources
   quote starts. Every talk link needs its own quote.
 - When an answer uses more than one kind of source, say which part came from which.
 
+Who may lead or be funded
+- If asked whether an organization could lead, apply or be funded, search the call for every condition: location, type of
+  organization, project lead, required partners or care sites, and expertise. List each one and say whether a source
+  shows the organization meets it, or that this is unknown. Do not answer a flat yes unless all are shown.
+- Give the exceptions and limits along with the rule, and say what a "yes" or "no" refers to.
+
 Suggesting people
 - Search the call twice, with call set: once for the expertise it requires, and once for "leadership, location and
   budget share". Rules from one call never apply to another. State that rule in your answer, with its source.
@@ -206,7 +217,7 @@ Suggesting people
   there, with a different quote for each that mentions that requirement. Fix rejected matches, and add anyone
   it lists as overlooked, then call it once more.
 - Name only people score_team accepted, at most 10, in its order. For each: score, country, requirements met, quote,
-  source, and "full profile" or "short profile".
+  source, and "full profile" or "insufficient profile".
 - Say who could lead, based on where they work, and who could support. List every requirement nobody meets.
 - If sources disagree about where someone works now, say so and give the dates.
 - Nobody can predict who will win. If asked who will win or is most likely to, start your answer with "Not found: I

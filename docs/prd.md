@@ -42,7 +42,8 @@ researcher. For each requirement in the call, a person gets:
 - The AI proposes each match. Code confirms the quoted words are in the source and adds up the points.
 - Ties go to IGHS and global partners first, then wider UCSF.
 - Whether a person or organization can lead is a separate yes, no or unknown, not part of the score.
-- Each result says "full profile" or "short profile". A low score means little evidence was found,
+- Each result says "full profile" or "insufficient profile". Insufficient means we only have a brief bio, with no
+  list of grants or publications. A low score means little evidence was found,
   not a poor fit.
 - A requirement where nobody scores is reported as a gap.
 

@@ -39,7 +39,15 @@ Needs Python 3.12, and a `.env` file with `GOOGLE_API_KEY` and `TAVILY_API_KEY`.
 All 15 questions were written before the first graded run. Question 15 was replaced on Dec 30, 2026, after the third
 run. It asked which researcher is most likely to win the Unitaid call, which nobody can know, so it was not a useful
 test. The new one asks how many proposals the Unitaid call is likely to receive: a fair question from a researcher, but
-neither the call nor the web pages we checked give a number. The other 14 are unchanged. Reports up to run-20261230-1308 use the old question.
+neither the call nor the web pages we checked give a number. Reports up to run-20261230-1308 use the old
+question.
+
+Two expected answers were corrected on Dec 30, 2026, after the fifth run was marked:
+
+- Question 10 (EDCTP3) said "generally no". A US university can take part, with limits, so it now says that first.
+- Question 13 (EVAH) left out a condition: the call requires a clinical implementation partner.
+
+The questions themselves did not change, and neither did the other 12.
 
 ## Known limits
 
