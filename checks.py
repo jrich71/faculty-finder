@@ -179,17 +179,21 @@ def score_team(requirements: list[str], matches: list[Match]) -> str:
 
 # What the agent says when it did not find something. The instruction asks for "Not found:".
 MISSING = re.compile(r"not found:|(?:could not|couldn't|cannot|can't|can not|unable to|did not|didn't) "
-                     r"(?:find|predict|confirm|determine|verify|say who)|no (?:published|stated) ", re.I)
+                     r"(?:find|predict|confirm|determine|verify|say who|return|list)|no (?:published|stated|information|evidence|mention|record) ", re.I)
 
 
-def check_status(answer: str, steps: list[dict]) -> tuple[str, str]:
+PREDICT = re.compile(r"most likely to|(?:who|which)\b.{0,60}\b(?:will|would|is going to) (?:win|get|be funded)|chances? of (?:winning|being funded)|\bpredict", re.I)
+ASKS_NUMBER = re.compile(r"how (?:many|much|long|often)|what (?:share|percent|percentage|proportion|number|prevalence|rate)|(?:average|overall) (?:chance|rate|number)", re.I)
+
+
+def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[str, str]:
     """Decide done, partial or failed from what the agent did. Every problem found is reported."""
     if not answer.strip():
         return "failed", "no answer"
     answer = answer.replace("’", "'")
     results = "\n".join(s["result"] for s in steps)
     body = results.replace("\\n", "\n").replace("\\'", "'").replace("&amp;", "&")
-    read = plain(body)
+    read = plain(re.sub(r"https://youtu\.be/\S+ \(\d+:\d\d\)", " ", body))      # a quote may run across caption lines
     in_quotes = [a or b for a, b in re.findall(r'"([^"]*)"|“([^”]*)”', answer)]
     if not steps:
         return "failed", "answered without looking anything up"
@@ -231,6 +235,12 @@ def check_status(answer: str, steps: list[dict]) -> tuple[str, str]:
         if scored and "Overlooked, search their talk" in scored[-1]:
             problems.append("a speaker on this topic was not considered")
     missing = bool(MISSING.search(answer))
+    if missing and not any(s["tool"] == "search_web" for s in steps) and not PREDICT.search(question):
+        problems.append("it says something is missing but never searched the web")
+    if PREDICT.search(question) and not re.search(r"(?:cannot|can't|not possible to|unable to) (?:be )?(?:predict|say who)", answer, re.I):
+        problems.append("the question asks for a prediction, and the answer does not say that is not possible")
+    if ASKS_NUMBER.search(question) and not missing and not re.search(r"\d", text):
+        problems.append("the question asks for a number, and the answer gives none")
     if missing and not urls and not files:
         return "failed", "it says it did not find the answer"
     if missing:

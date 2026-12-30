@@ -14,6 +14,8 @@ Ask one question:   python agent.py "Who has worked on hepatitis C?"
 import asyncio
 import os
 import sys
+import time
+from collections import defaultdict
 
 import requests
 from dotenv import load_dotenv
@@ -106,12 +108,15 @@ def find_people(requirements: list[str]) -> str:
     return "\n\n".join(out)
 
 
-def search_videos(query: str) -> str:
+def search_videos(query: str, speaker: str = "") -> str:
     """Search what was said in recorded IGHS talks. Each line has a link that opens the talk at that second.
+
+    query: the fact you want, in the words a speaker would say. Leave out the speaker's name.
+    speaker: the speaker's name, to search only their talks.
 
     Captions are automatic, so names and terms may be misspelled. Quote the words exactly as shown."""
     try:
-        hits = search(query, "video", k=5)
+        hits = search(query, "video", k=8, per_file=8 if speaker else 3, speaker=speaker)
     except Exception as error:
         return f"Search error: {type(error).__name__}: {error}"
     out = []
@@ -160,7 +165,10 @@ build teams for funding opportunities, and answer questions about the people, ca
 Finding things
 - Look everything up with the tools. Use search_docs for funding calls and people, search_videos for what was said
   in a talk, and search_web for current or public information that is not in the documents.
-- If the first search misses, try once or twice more with different words before giving up.
+- If the results do not answer the exact question, search again with different words before you answer. Do not answer
+  a different, similar question.
+- Before you say something is missing or that there is no link between two things, search the web as well.
+- For web facts, prefer the organization's own page to news sites and blogs.
 - State only facts a tool returned in this conversation.
 
 Naming sources
@@ -179,7 +187,8 @@ Suggesting people
   source, and "full profile" or "short profile".
 - Say who could lead, based on where they work, and who could support. List every requirement nobody meets.
 - If sources disagree about where someone works now, say so and give the dates.
-- Never predict who will win.
+- Nobody can predict who will win. If asked who will win or is most likely to, start your answer with "Not found: I
+  cannot predict who will win", then offer evidence of fit if it helps.
 
 Being honest
 - If you cannot find something, write "Not found:" and what is missing. Never fill a gap with a guess or with a
@@ -188,11 +197,24 @@ Being honest
 - Do not give out email addresses or phone numbers.
 Keep answers short."""
 
+CALLS = defaultdict(list)
+PER_MINUTE = int(os.environ.get("CALLS_PER_MINUTE", "12"))        # Gemini's free tier allows 15 for each model
+
+
+async def slow_down(callback_context, llm_request):
+    """Before each model call, wait if needed to stay under the limit."""
+    calls = CALLS[str(llm_request.model)]
+    while len(calls) >= PER_MINUTE and time.time() - calls[-PER_MINUTE] < 61:
+        await asyncio.sleep(1)
+    calls.append(time.time())
+
+
 def make_agent(model):
     return Agent(
         name="faculty_finder",
         model=load_model(model),
         instruction=INSTRUCTION,
+        before_model_callback=slow_down,
         tools=[search_docs, search_videos, search_web, find_people, score_team],  # Part B: add sql_tools
     )
 
@@ -204,7 +226,7 @@ async def ask(question: str) -> dict:
     problems = []
     for model in usable_models():
         try:
-            result = await asyncio.wait_for(ask_model(question, model), 150)
+            result = await asyncio.wait_for(ask_model(question, model), 420)
             return {**result, "model": model, "skipped": problems}
         except Exception as error:
             problems.append(f"{model}: {type(error).__name__}: {str(error)[:150]}")
@@ -216,27 +238,36 @@ async def ask(question: str) -> dict:
 async def ask_model(question: str, model: str) -> dict:
     runner = InMemoryRunner(node=make_agent(model), app_name="assistant")
     session = await runner.session_service.create_session(app_name="assistant", user_id="student")
-    message = types.Content(role="user", parts=[types.Part(text=question)])
-    steps, answer = [], ""
-    async for event in runner.run_async(user_id="student", session_id=session.id, new_message=message):
-        if getattr(event, "error_code", None):
-            raise RuntimeError(f"{event.error_code}: {event.error_message}")
-        for part in (event.content and event.content.parts) or []:
-            if part.function_call:
-                steps.append({"tool": part.function_call.name, "args": dict(part.function_call.args or {}), "result": ""})
-            elif part.function_response:
-                for step in reversed(steps):
-                    if step["tool"] == part.function_response.name and not step["result"]:
-                        step["result"] = str(part.function_response.response)
-                        break
-        texts = [p.text for p in (event.content and event.content.parts) or [] if p.text and not p.thought]
-        if texts and event.author != "user":
-            answer = "".join(texts).strip()      # Gemini can split one reply into several parts: keep them all
+    steps, answer, text = [], "", question
+    for attempt in (1, 2):
+        answer = ""
+        message = types.Content(role="user", parts=[types.Part(text=text)])
+        async for event in runner.run_async(user_id="student", session_id=session.id, new_message=message):
+            if getattr(event, "error_code", None):
+                raise RuntimeError(f"{event.error_code}: {event.error_message}")
+            parts = (event.content and event.content.parts) or []
+            for part in parts:
+                if part.function_call:
+                    steps.append({"tool": part.function_call.name, "args": dict(part.function_call.args or {}), "result": ""})
+                elif part.function_response:
+                    for step in reversed(steps):
+                        if step["tool"] == part.function_response.name and not step["result"]:
+                            step["result"] = str(part.function_response.response)
+                            break
+            texts = [p.text for p in parts if p.text and not p.thought]
+            if texts and event.author != "user":
+                answer = "".join(texts).strip()      # Gemini can split one reply into several parts: keep them all
+        if not answer:
+            raise RuntimeError("the model returned no answer")
+        status, reason = check_status(answer, steps, question)
+        if status == "done" or attempt == 2:
+            break
+        # One chance to fix what the code found. The code then checks the new answer from scratch.
+        text = (f"A check of your answer found: {reason}. Fix what you can, searching again if needed, then write the whole "
+                f"answer to the original question again, without mentioning this check. If something truly is not there, "
+                f"keep saying \"Not found:\". Question: {question}")
     await runner.close()
-    if not answer:
-        raise RuntimeError("the model returned no answer")
-    status, reason = check_status(answer, steps)
-    return {"question": question, "answer": answer, "steps": steps, "status": status, "reason": reason}
+    return {"question": question, "answer": answer, "steps": steps, "status": status, "reason": reason, "attempts": attempt}
 
 
 if __name__ == "__main__":

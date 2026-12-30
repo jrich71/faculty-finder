@@ -6,7 +6,7 @@ How we split, and why: each passage should answer one question on its own.
     partner list      one passage per person, so two people are never mixed
     profiles          by section; publication titles in groups of 10, without author lists
     funding calls     about 180 words with a 40-word overlap, labelled with the page or heading
-    talks             about 60 seconds with a 15-second overlap, keeping a link every few seconds
+    talks             about 60 seconds with a 15-second overlap, keeping a link every few seconds; "um" and "uh" removed
 Search combines meaning (embeddings made on this computer, stored in Qdrant) with exact words (BM25), so names and acronyms are found.
 """
 
@@ -121,7 +121,7 @@ def load_passages():
             block = [l for l in lines[i:] if l["start"] < lines[i]["start"] + 60]
             out.append({"kind": "video", "file": os.path.basename(path), "id": v["id"], "title": v["title"],
                         "speaker": v.get("speaker", ""), "date": v.get("date", ""), "works_at": v.get("works_at", ""), "start": block[0]["start"],
-                        "lines": block, "text": f"{v['title']} ({v.get('works_at', '')}): " + " ".join(l["text"] for l in block)})
+                        "lines": block, "text": re.sub(r"\b(?:uh|um)\b ?", "", " ".join(l["text"] for l in block))})
             if i + len(block) >= len(lines):
                 break
             i = next(j for j in range(i + 1, len(lines)) if lines[j]["start"] >= lines[i]["start"] + 45)
@@ -156,12 +156,15 @@ def store():
 GROUPS = {"partners": ("ighs-global",), "profiles": ("profile-",), "calls": ("evah-", "unitaid-")}
 
 
-def search(query, kind, k=8, per_file=3, group=""):
+def search(query, kind, k=8, per_file=3, group="", speaker=""):
     from qdrant_client import models
     client, passages, counts, df = store()
     only = models.Filter(must=[models.FieldCondition(key="kind", match=models.MatchValue(value=kind))])
     by_meaning = [p.id for p in client.query_points("passages", query=embed([query], query=True)[0], query_filter=only, limit=len(passages)).points]
     pool = [i for i, p in passages.items() if p["kind"] == kind and p["file"].startswith(GROUPS.get(group, ("",)))]
+    if speaker:      # only that person's talks, if we have any
+        last = words(speaker)[-1:]
+        pool = [i for i in pool if last and last[0] in words(passages[i].get("speaker", ""))] or pool
     allowed = set(pool)
     by_meaning = [i for i in by_meaning if i in allowed][:40]
     average = sum(sum(counts[i].values()) for i in pool) / len(pool)
