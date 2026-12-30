@@ -86,7 +86,7 @@ def find_people(requirements: list[str]) -> str:
             out.append("--- TALKS (the speakers are candidates too)")
             for h in search(need, "video", k=2, per_file=1):
                 line = h["lines"][0]
-                out.append(f"[talk: {h['title']} | speaker: {h['speaker']} | date: {h['date']} | https://youtu.be/{h['id']}?t={line['start']}]\n"
+                out.append(f"[talk: {h['title']} | speaker: {h['works_at']} | date: {h['date']} | https://youtu.be/{h['id']}?t={line['start']}]\n"
                            + " ".join(l["text"] for l in h["lines"]))
     except Exception as error:
         return f"Search error: {type(error).__name__}: {error}"
@@ -104,7 +104,7 @@ def search_videos(query: str) -> str:
     out = []
     for h in hits:
         lines = "\n".join(f"https://youtu.be/{h['id']}?t={l['start']} ({l['start'] // 60}:{l['start'] % 60:02d}) {l['text']}" for l in h["lines"])
-        out.append(f"[talk: {h['title']} | speaker: {h['speaker']} | date: {h['date']}]\n{lines}")
+        out.append(f"[talk: {h['title']} | speaker: {h['works_at']} | date: {h['date']}]\n{lines}")
     note = 'Give each fact as a short quote of up to 25 words, copied exactly, then the link of the line it starts on.\n\n'
     return note + "\n\n".join(out) if out else "No results found."
 
@@ -160,7 +160,8 @@ Suggesting people
 - First search the call for the expertise it requires and who is allowed to lead.
 - Then call find_people with those requirements, and score_team with every good match from its results: global
   partners, UCSF people and talk speakers. Match one person to several requirements when the evidence is
-  there, with a different quote for each that mentions that requirement. Fix rejected matches once, or drop them.
+  there, with a different quote for each that mentions that requirement. Fix rejected matches, and add anyone
+  it lists as overlooked, then call it once more.
 - Name only people score_team accepted, at most 10, in its order. For each: score, country, requirements met, quote,
   source, and "full profile" or "short profile".
 - Say who could lead, based on where they work, and who could support. List every requirement nobody meets.

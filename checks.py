@@ -42,7 +42,7 @@ def sources():
         out[os.path.basename(path)] = plain(open(path, encoding="utf-8").read())
     for path in glob.glob(os.path.join(HERE, "data", "videos", "*.json")):
         v = json.load(open(path, encoding="utf-8"))
-        out[v["id"]] = plain(v["title"] + " " + v["speaker"] + " " + " ".join(s["text"] for s in v["segments"]))
+        out[v["id"]] = plain(v["title"] + " " + v["works_at"] + " " + " ".join(s["text"] for s in v["segments"]))
     return out
 
 
@@ -95,6 +95,17 @@ def said_near(video, start, quotes, before=5, after=25):
     """Does one of the quotes begin in the talk close to this second?"""
     near = plain(" ".join(s["text"] for s in captions().get(video, []) if start - before <= s["start"] <= start + after))
     return any(" ".join(q.split()[:6]) in near for q in quotes if len(q.split()) >= 3)
+
+
+def overlooked(requirements, people):
+    """Speakers whose talk title is about a requirement, but who were not suggested."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(HERE, "data", "videos", "*.json"))):
+        v = json.load(open(path, encoding="utf-8"))
+        needs = [r for r in requirements if on_topic(r, plain(v["title"]))]
+        if needs and not any(plain(s) in people for s in v["speaker"].split(" and ")):
+            out.append(f"{v['works_at']}. Talk: {v['title']}, https://youtu.be/{v['id']} (for: {needs[0]})")
+    return out
 
 
 def source_key(source):
@@ -158,6 +169,9 @@ def score_team(requirements: list[str], matches: list[Match]) -> str:
         out += [f"   {need}: {x[0]} | \"{x[1]}\" | {x[2]}" for need, x in p["needs"].items()]
     gaps = [r for r in requirements if not any(r in p["needs"] for p in ranked)]
     out.append("Requirements nobody meets: " + ("; ".join(map(str, gaps)) or "none"))
+    missed = overlooked(requirements, people)
+    if missed:
+        out.append("Overlooked, search their talk and consider them: " + "; ".join(missed))
     if rejected:
         out.append("Rejected, do not use: " + "; ".join(rejected))
     return "\n".join(out)
@@ -214,6 +228,8 @@ def check_status(answer: str, steps: list[dict]) -> tuple[str, str]:
             problems.append("people were suggested without a score")
         elif "Requirements nobody meets: none" not in scored[-1]:
             problems.append("some requirements have nobody")
+        if scored and "Overlooked, search their talk" in scored[-1]:
+            problems.append("a speaker on this topic was not considered")
     missing = bool(MISSING.search(answer))
     if missing and not urls and not files:
         return "failed", "it says it did not find the answer"

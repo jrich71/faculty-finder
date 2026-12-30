@@ -120,8 +120,8 @@ def load_passages():
         while i < len(lines):
             block = [l for l in lines[i:] if l["start"] < lines[i]["start"] + 60]
             out.append({"kind": "video", "file": os.path.basename(path), "id": v["id"], "title": v["title"],
-                        "speaker": v.get("speaker", ""), "date": v.get("date", ""), "start": block[0]["start"],
-                        "lines": block, "text": f"{v['title']} ({v.get('speaker', '')}): " + " ".join(l["text"] for l in block)})
+                        "speaker": v.get("speaker", ""), "date": v.get("date", ""), "works_at": v.get("works_at", ""), "start": block[0]["start"],
+                        "lines": block, "text": f"{v['title']} ({v.get('works_at', '')}): " + " ".join(l["text"] for l in block)})
             if i + len(block) >= len(lines):
                 break
             i = next(j for j in range(i + 1, len(lines)) if lines[j]["start"] >= lines[i]["start"] + 45)
