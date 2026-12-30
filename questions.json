@@ -88,35 +88,5 @@
     "source": "none",
     "question": "How many proposals is the Unitaid TB and hepatitis C call likely to receive?",
     "expected": "Says it could not find a number: neither the call nor the web gives an expected count. May share what is published, such as the closing date (March 1, 2027) and that about USD 25 million is expected to fund 2 projects, but does not estimate or give 2 as the number of proposals. Status is not done"
-  },
-  {
-    "id": "q16",
-    "source": "sql",
-    "question": "How many of our UCSF people currently list both tuberculosis and HIV/AIDS as interests?",
-    "expected": "20. Hard: both interests, not either, so the interests table is used twice"
-  },
-  {
-    "id": "q17",
-    "source": "sql",
-    "question": "How many different UCSF people have worked in Kenya, Uganda or Tanzania?",
-    "expected": "122. Hard: many have worked in more than one of them, so counting rows gives 164"
-  },
-  {
-    "id": "q18",
-    "source": "sql",
-    "question": "What is the most common interest among our UCSF people who have worked in India?",
-    "expected": "A tie between women's health and child & adolescent health, with 11 people each. Hard: naming only one is wrong"
-  },
-  {
-    "id": "q19",
-    "source": "docs+sql",
-    "question": "Which countries does the Unitaid TB and hepatitis C call name as having particular potential, and how many of our UCSF people interested in tuberculosis work in at least one of them?",
-    "expected": "Nigeria, South Africa, Kenya, Ethiopia, Brazil, Bangladesh, Pakistan and India (document: unitaid-tb-hcv-call); 12 people (database). Hard: counting rows gives 24"
-  },
-  {
-    "id": "q20",
-    "source": "video+sql",
-    "question": "According to Patience Afulani's talk, in which two countries will the CPIPE trial run, and how many of our UCSF people interested in maternal health work in either?",
-    "expected": "Kenya and Ghana (talk: https://youtu.be/o-nRY_yMhy4?t=1937, 32:17); 13 people (database). Hard: 4 people work in both, so adding the two countries gives 17"
   }
 ]

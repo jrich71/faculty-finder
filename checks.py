@@ -1,6 +1,5 @@
 """Checks made by code, not by the AI: the evidence score and the status line."""
 
-import csv
 import glob
 import json
 import os
@@ -25,7 +24,7 @@ class Match(BaseModel):
     evidence: Literal["work", "stated", "keyword"] = Field(
         description="work: a grant, publication, project or talk. stated: bio, interests or country. keyword: only a related word")
     quote: str = Field(description="4 to 30 words in a row, copied exactly from one passage")
-    source: str = Field(description="The file name of that passage, the talk's link, or \"database\" (then quote a listed interest or the bio)")
+    source: str = Field(description="The file name of that passage, or the talk's link")
 
 
 def plain(text):
@@ -82,7 +81,7 @@ def points_for(evidence, key, quote):
     """Where the quote comes from sets the points, not the AI. The AI can only lower them to 1 (keyword)."""
     if evidence == "keyword":
         return 1
-    is_talk = not key.endswith(".txt") and key != "database"
+    is_talk = not key.endswith(".txt")
     return 3 if is_talk or quote in shown_in_work().get(key, "") else 2
 
 
@@ -127,38 +126,11 @@ def overlooked_partners(requirements, people):
 
 
 def source_key(source):
-    if re.match(r"\W*(?:database|people|interests|countries)\b", source, re.I):
-        return "database"
     video = re.search(r"(?:youtu\.be/|v=)([\w-]{11})", source)
     if video:
         return video[1]
     name = os.path.basename(source.strip())
     return name if name in sources() else name + ".txt"
-
-
-@lru_cache(1)
-def database_people():
-    """What the database says about each person (name -> role and text), read from the same CSV files it is built from."""
-    folder, out, ids = os.path.join(HERE, "data", "tables"), {}, {}
-    if not os.path.exists(os.path.join(folder, "people.csv")):
-        return out
-    read = lambda name: csv.DictReader(open(os.path.join(folder, name + ".csv"), encoding="utf-8", newline=""))
-    for r in read("people"):
-        ids[r["person_id"]] = key = plain(r["name"].split(",")[0])
-        out[key] = {"role": r["role"], "text": [r["name"], r["organization"], r["bio"]]}
-    for name, column in (("interests", "interest"), ("countries", "place")):
-        for r in read(name):
-            out[ids[r["person_id"]]]["text"].append(r[column])
-    return out
-
-
-def database_entry(person):
-    words = plain(person.split(",")[0]).split()
-    for name, entry in database_people().items():
-        parts = name.split()
-        if words and parts[-1] == words[-1] and parts[0] == words[0]:
-            return entry
-    return None
 
 
 def surname(person):
@@ -218,15 +190,11 @@ def score_team(requirements: list[str], matches: list[Match]) -> str:
         m = m if isinstance(m, dict) else m.model_dump()
         person, need, quote = str(m.get("person", "")), m.get("requirement"), plain(m.get("quote", ""))
         key = source_key(str(m.get("source", "")))
-        if key == "database":
-            entry = database_entry(person)
-            body = plain(" ".join(entry["text"])) if entry else ""
-        else:
-            body = partner_entry(person) if key.startswith("ighs-global") else sources().get(key, "")
+        body = partner_entry(person) if key.startswith("ighs-global") else sources().get(key, "")
         why = ("unknown requirement" if need not in requirements else
                "unknown evidence type" if m.get("evidence") not in EVIDENCE else
                "source not found, or the person is not in it" if not body or not surname(person) or surname(person) not in body else
-               "quote too short" if not quote or (len(quote.split()) < 3 and key != "database") else
+               "quote too short" if len(quote.split()) < 3 else
                "quote is not in the source" if quote not in body else
                "the quote does not mention this requirement" if not on_topic(need, quote) else "")
         if why:
@@ -237,10 +205,7 @@ def score_team(requirements: list[str], matches: list[Match]) -> str:
         points = points_for(m["evidence"], key, quote)
         if points > entry["needs"].get(need, (0,))[0]:
             entry["needs"][need] = (points, m["quote"], m["source"])
-    def order(p):          # best score first; ties go to IGHS core faculty and global partners
-        ours = partner_entry(p["name"]) or (database_entry(p["name"]) or {}).get("role") == "core faculty"
-        return -sum(n[0] for n in p["needs"].values()), not ours
-    ranked = sorted(people.values(), key=order)[:10]
+    ranked = sorted(people.values(), key=lambda p: -sum(n[0] for n in p["needs"].values()))[:10]
     out = [f"Scores are out of {3 * len(requirements)}. They measure evidence found, not the quality of the researcher."]
     for n, p in enumerate(ranked, 1):
         in_work = any(x[0] == 3 and str(source_key(x[2])).startswith("profile-") for x in p["needs"].values())
@@ -268,7 +233,6 @@ MISSING = re.compile(r"not found:|(?:could not|couldn't|cannot|can't|can not|una
 
 PREDICT = re.compile(r"most likely to|(?:who|which)\b.{0,60}\b(?:will|would|is going to) (?:win|get|be funded)|chances? of (?:winning|being funded)|\bpredict", re.I)
 COULD_LEAD = re.compile(r"\b(?:can|could|may|eligible|allowed)\b.{0,80}\b(?:lead|led|apply|applied)\b", re.I)
-COUNT_PEOPLE = re.compile(r"how many\b.{0,40}\b(?:people|researchers|faculty|affiliates|partners)\b", re.I)
 LEAD = re.compile(r"\blead|eligib", re.I)
 ASKS_NUMBER = re.compile(r"how (?:many|much|long|often)|what (?:share|percent|percentage|proportion|number|prevalence|rate)|(?:average|overall) (?:chance|rate|number)", re.I)
 
@@ -307,15 +271,8 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
     problems += [f"no such file: {f}" for f in sorted(made_up)]
     files = {f.removesuffix(".txt") for f in files if f.removesuffix(".txt") + ".txt" in sources() or f.endswith(".txt")}
     problems += [f"file not in any result: {f}" for f in files if f not in body]
-    queries = [s for s in steps if s["tool"] == "run_query" and "SQL:" in s["result"]]
-    used_database = bool(queries) or any(s["tool"] == "find_experts" and "people match" in s["result"] for s in steps)
-    from_database = used_database and re.search(r"\bdatabase\b|\bSELECT\b", answer)
-    if not urls and not files and not from_database:
+    if not urls and not files:
         problems.append("no source is named")
-    if queries and not re.search(r"\bSELECT\b", answer):
-        problems.append("it used the database but does not show the query")
-    if COUNT_PEOPLE.search(question) and not queries:
-        problems.append("the question asks how many of our people, and no database query was run")
     for quote in (q for q in in_quotes if len(q) >= 25):
         pieces = [plain(p) for p in re.split(r"\.\.\.|…|\[[^\]]*\]", quote)]
         if any(p and p not in read for p in pieces):
@@ -360,7 +317,7 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
         problems.append("it never looked up the partners or sites the call requires: search the call for required partners and sites")
     if ASKS_NUMBER.search(question) and not missing and not re.search(r"\d", text):
         problems.append("the question asks for a number, and the answer gives none")
-    if missing and not urls and not files and not from_database:
+    if missing and not urls and not files:
         rule = [p for p in problems if "call search_web" in p]
         return "failed", "; ".join(["it says it did not find the answer"] + rule)
     if missing:
