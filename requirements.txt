@@ -5,3 +5,5 @@ requests
 python-dotenv
 arize-phoenix-otel
 openinference-instrumentation-google-adk
+qdrant-client
+openai
