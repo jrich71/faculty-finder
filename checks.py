@@ -109,6 +109,20 @@ def overlooked(requirements, people):
     return out
 
 
+def overlooked_partners(requirements, people):
+    """Global partners whose entry mentions every specific word of a requirement, but who were not suggested."""
+    path = os.path.join(HERE, "data", "docs", "ighs-global-affiliates.txt")
+    lines = [l for l in open(path, encoding="utf-8").read().partition("\n\n")[2].splitlines() if l.strip()]
+    out = []
+    for i in range(0, len(lines) - 3, 4):
+        name, entry = lines[i].split(",")[0], plain(" ".join(lines[i:i + 4]))
+        needs = [r for r in requirements if (words := [w for w in plain(r).split() if w not in GENERAL])
+                 and all(on_topic(w, entry) for w in words)]
+        if needs and plain(name) not in people:
+            out.append((-len(needs), f"{name} (for: {', '.join(needs)})"))
+    return [text for _, text in sorted(out)[:5]]
+
+
 def source_key(source):
     video = re.search(r"(?:youtu\.be/|v=)([\w-]{11})", source)
     if video:
@@ -173,6 +187,9 @@ def score_team(requirements: list[str], matches: list[Match]) -> str:
     missed = overlooked(requirements, people)
     if missed:
         out.append("Overlooked, search their talk and consider them: " + "; ".join(missed))
+    partners = overlooked_partners(requirements, people) if len(people) < 10 else []
+    if partners:
+        out.append("Overlooked partners, score them from ighs-global-affiliates.txt: " + "; ".join(partners))
     if rejected:
         out.append("Rejected, do not use: " + "; ".join(rejected))
     return "\n".join(out)
@@ -184,6 +201,7 @@ MISSING = re.compile(r"not found:|(?:could not|couldn't|cannot|can't|can not|una
 
 
 PREDICT = re.compile(r"most likely to|(?:who|which)\b.{0,60}\b(?:will|would|is going to) (?:win|get|be funded)|chances? of (?:winning|being funded)|\bpredict", re.I)
+LEAD = re.compile(r"\blead|eligib", re.I)
 ASKS_NUMBER = re.compile(r"how (?:many|much|long|often)|what (?:share|percent|percentage|proportion|number|prevalence|rate)|(?:average|overall) (?:chance|rate|number)", re.I)
 
 
@@ -246,16 +264,21 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
             problems.append("some requirements have nobody")
         if scored and "Overlooked, search their talk" in scored[-1]:
             problems.append("a speaker on this topic was not considered")
+        if scored and "Overlooked partners" in scored[-1]:
+            problems.append("a global partner on this topic was not considered: score the overlooked partners")
+        if not any(s["tool"] == "search_docs" and LEAD.search(str(s["args"].get("query", ""))) for s in steps):
+            problems.append("it never looked up who is allowed to lead: search the call for who can lead and eligibility")
     missing = bool(MISSING.search(answer))
     team = any(s["tool"] == "find_people" for s in steps)          # a gap in a team is about our own people, not the web
     if missing and not team and not PREDICT.search(question) and web_searches(steps) < MIN_WEB:
-        problems.append(f"it says something is missing after {web_searches(steps)} web searches, and the rule is at least {MIN_WEB}")
+        problems.append(f"it says something is missing after {web_searches(steps)} web searches, and the rule is at least {MIN_WEB}: call search_web")
     if PREDICT.search(question) and not re.search(r"(?:cannot|can't|not possible to|unable to) (?:be )?(?:predict|say who)", answer, re.I):
         problems.append("the question asks for a prediction, and the answer does not say that is not possible")
     if ASKS_NUMBER.search(question) and not missing and not re.search(r"\d", text):
         problems.append("the question asks for a number, and the answer gives none")
     if missing and not urls and not files:
-        return "failed", "it says it did not find the answer"
+        rule = [p for p in problems if "call search_web" in p]
+        return "failed", "; ".join(["it says it did not find the answer"] + rule)
     if missing:
         problems.insert(0, "it says part of the answer was not found")
     return ("partial", "; ".join(problems[:5])) if problems else ("done", "every link, file, quote and number was in a result it read")

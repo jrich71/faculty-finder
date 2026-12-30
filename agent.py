@@ -89,7 +89,7 @@ def search_docs(query: str, group: str = "all") -> str:
 def find_people(requirements: list[str]) -> str:
     """Find people for a funding call. Always use this to suggest people or a team.
 
-    requirements: 3 to 6 short phrases for the expertise the call needs, such as "tuberculosis care".
+    requirements: 3 to 6 short phrases, one idea in each, for the expertise the call needs, such as "tuberculosis care".
     For each requirement it searches IGHS global partners first, then UCSF profiles, then recorded talks."""
     out = []
     try:
@@ -171,6 +171,11 @@ sql_tools = McpToolset(connection_params=StdioConnectionParams(
 INSTRUCTION = f"""You help researchers at the UCSF Institute for Global Health Sciences (IGHS) and its global partners
 build teams for funding opportunities, and answer questions about the people, calls and talks involved.
 
+What to look for
+- In a funding call: the expertise it needs, who may lead, the amount, the length and the deadline.
+- In people's profiles, bios and talks: evidence that they have done or know what the call needs, and where they work.
+- On the web: funding opportunities, and public facts about funders and organizations.
+
 Finding things
 - Look everything up with the tools. Use search_docs for funding calls and people, search_videos for what was said
   in a talk, and search_web for current or public information that is not in the documents.
@@ -189,7 +194,8 @@ Naming sources
 - When an answer uses more than one kind of source, say which part came from which.
 
 Suggesting people
-- First search the call for the expertise it requires and who is allowed to lead.
+- Search the call twice: once for the expertise it requires, and once for who is eligible to lead, including any
+  rule on location or budget share. State that rule in your answer, with its source.
 - Then call find_people with those requirements, and score_team with every good match from its results: global
   partners, UCSF people and talk speakers. Match one person to several requirements when the evidence is
   there, with a different quote for each that mentions that requirement. Fix rejected matches, and add anyone
