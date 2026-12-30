@@ -6,13 +6,14 @@
     search_web     Tavily or SerpApi, whichever key is set
     score_team     code checks every quote and adds up the evidence score (checks.py)
     check_status   code, not the model, decides done / partial / failed (checks.py)
-    SQL tools      Part B
+    SQL tools      the people database, read-only, through sql_server.py; find_experts there is our own tool
 
 Ask one question:   python agent.py "Who has worked on hepatitis C?"
 """
 
 import asyncio
 import os
+import re
 import sys
 import time
 from collections import defaultdict
@@ -197,10 +198,19 @@ Finding things
 - For web facts, prefer the organization's own page to news sites and blogs.
 - State only facts a tool returned in this conversation.
 
+The database (about 440 UCSF people and 31 global partners, with interests and countries)
+- For numbers from the database, run SQL: never estimate them. Call list_tables and describe_table before your first query.
+- Count people with COUNT(DISTINCT person_id): one person can have several rows. "Works in" is only for UCSF people;
+  partners are "based in" a country. If two things tie for first place, name both.
+- To look for people by topic or country, use find_experts. These are short bios with no grants or publications.
+- For a fact from the database, write "database" as its source.
+
 Naming sources
 - After each fact, name its source: the file name, the talk's link at that moment, or the page's URL.
 - For a talk, quote the words exactly as captioned, in quotation marks, then give the link of the line where the
   quote starts. Every talk link needs its own quote.
+- One talk can give similar numbers for different studies, such as a pilot and the main trial. Check that the number
+  belongs to exactly what was asked, and search again if it does not.
 - When an answer uses more than one kind of source, say which part came from which.
 
 Who may lead or be funded
@@ -213,7 +223,7 @@ Who may lead or be funded
 Suggesting people
 - Search the call twice, with call set: once for the expertise it requires, and once for "leadership, location and
   budget share". State that rule in your answer, with its source.
-- Then call find_people with those requirements, and score_team with every good match from its results: global
+- Then call find_people with those requirements, and find_experts for each main topic, and score_team with every good match from its results: global
   partners, UCSF people and talk speakers. Match one person to several requirements when the evidence is
   there, with a different quote for each that mentions that requirement. Fix rejected matches, and add anyone
   it lists as overlooked, then call it once more.
@@ -249,7 +259,7 @@ def make_agent(model):
         model=load_model(model),
         instruction=INSTRUCTION,
         before_model_callback=slow_down,
-        tools=[search_docs, search_videos, search_web, find_people, score_team],  # Part B: add sql_tools
+        tools=[search_docs, search_videos, search_web, find_people, score_team, sql_tools],
     )
 
 
@@ -267,6 +277,15 @@ async def ask(question: str) -> dict:
             print(f"   {model} did not work ({type(error).__name__}), trying the next model", flush=True)
     return {"question": question, "answer": "", "steps": [], "status": "failed", "model": "none",
             "reason": "no model was available", "skipped": problems}
+
+
+def show_queries(answer, steps):
+    """Code, not the model, adds the SQL behind a database answer, exactly as it ran."""
+    ran = [re.search(r"SQL: (.+?)(?:\\n|\n)Columns:", s["result"], re.S) for s in steps if s["tool"] == "run_query"]
+    ran = list(dict.fromkeys(" ".join(m[1].replace("\\n", " ").replace("\\'", "'").split()) for m in ran if m))
+    if not answer or not ran or re.search(r"\bSELECT\b", answer):
+        return answer
+    return answer + "\n\nFrom the database, using:\n" + "\n".join(f"`{q}`" for q in ran[-2:])
 
 
 async def ask_model(question: str, model: str) -> dict:
@@ -293,6 +312,7 @@ async def ask_model(question: str, model: str) -> dict:
                 answer = "".join(texts).strip()      # Gemini can split one reply into several parts: keep them all
         if not answer:
             raise RuntimeError("the model returned no answer")
+        answer = show_queries(answer, steps)
         status, reason = check_status(answer, steps, question)
         if status == "done" or attempt == 2:
             break
