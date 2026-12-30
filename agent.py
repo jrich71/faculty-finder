@@ -23,11 +23,12 @@ from google.adk import Agent
 from google.adk.models.google_llm import Gemini
 from google.adk.models.lite_llm import LiteLlm
 from google.adk.runners import InMemoryRunner
+from google.adk.tools import ToolContext
 from google.adk.tools.mcp_tool import McpToolset, StdioConnectionParams
 from google.genai import types
 from mcp import StdioServerParameters
 
-from checks import check_status, score_team
+from checks import MAX_WEB, MIN_WEB, check_status, same_search, score_team
 from search_index import search
 
 load_dotenv()
@@ -129,8 +130,16 @@ def search_videos(query: str, speaker: str = "") -> str:
 
 # ---------------------------------------------------------------- given: the web
 
-def search_web(query: str) -> str:
-    """Search the internet for current or public information. Every result carries its URL."""
+def search_web(query: str, tool_context: ToolContext) -> str:
+    """Search the internet for current or public information. Every result carries its URL.
+
+    Limit: 4 different searches for each question. Repeating a search with the same words is refused."""
+    done = tool_context.state.get("web_searches", [])
+    if same_search(query) in done:
+        return "Not searched: you already used these words. Use different ones."
+    if len(done) >= MAX_WEB:
+        return f"Not searched: the limit of {MAX_WEB} web searches is used. Answer from what you have."
+    tool_context.state["web_searches"] = done + [same_search(query)]
     if not (os.environ.get("TAVILY_API_KEY") or os.environ.get("SERP_API_KEY")):
         return "Search error: no web search key. Set TAVILY_API_KEY or SERP_API_KEY in .env."
     try:
@@ -159,7 +168,7 @@ sql_tools = McpToolset(connection_params=StdioConnectionParams(
 
 # ---------------------------------------------------------------- the agent
 
-INSTRUCTION = """You help researchers at the UCSF Institute for Global Health Sciences (IGHS) and its global partners
+INSTRUCTION = f"""You help researchers at the UCSF Institute for Global Health Sciences (IGHS) and its global partners
 build teams for funding opportunities, and answer questions about the people, calls and talks involved.
 
 Finding things
@@ -167,7 +176,9 @@ Finding things
   in a talk, and search_web for current or public information that is not in the documents.
 - If the results do not answer the exact question, search again with different words before you answer. Do not answer
   a different, similar question.
-- Before you say something is missing or that there is no link between two things, search the web as well.
+- Web searches: 0 if the files or talks answer the question. For a web fact, 1, and stop if an organization's own
+  page states the answer. Before you say something is missing, or that two things have no link, at least {MIN_WEB} with
+  different words. Never more than {MAX_WEB}.
 - For web facts, prefer the organization's own page to news sites and blogs.
 - State only facts a tool returned in this conversation.
 

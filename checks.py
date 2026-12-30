@@ -12,6 +12,7 @@ from pydantic import BaseModel, Field
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EVIDENCE = ("work", "stated", "keyword")
+MIN_WEB, MAX_WEB = 2, 4        # web searches needed before "Not found", and the most allowed for one question
 
 
 class Match(BaseModel):
@@ -186,6 +187,17 @@ PREDICT = re.compile(r"most likely to|(?:who|which)\b.{0,60}\b(?:will|would|is g
 ASKS_NUMBER = re.compile(r"how (?:many|much|long|often)|what (?:share|percent|percentage|proportion|number|prevalence|rate)|(?:average|overall) (?:chance|rate|number)", re.I)
 
 
+def same_search(query):
+    """Two searches count as one if they use the same words in any order."""
+    return " ".join(sorted(set(plain(query).split())))
+
+
+def web_searches(steps):
+    """How many different web searches really ran and worked."""
+    return len({same_search(s["args"].get("query", "")) for s in steps if s["tool"] == "search_web"
+                and not re.search(r"Not searched:|Search error", s["result"])})
+
+
 def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[str, str]:
     """Decide done, partial or failed from what the agent did. Every problem found is reported."""
     if not answer.strip():
@@ -235,8 +247,9 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
         if scored and "Overlooked, search their talk" in scored[-1]:
             problems.append("a speaker on this topic was not considered")
     missing = bool(MISSING.search(answer))
-    if missing and not any(s["tool"] == "search_web" for s in steps) and not PREDICT.search(question):
-        problems.append("it says something is missing but never searched the web")
+    team = any(s["tool"] == "find_people" for s in steps)          # a gap in a team is about our own people, not the web
+    if missing and not team and not PREDICT.search(question) and web_searches(steps) < MIN_WEB:
+        problems.append(f"it says something is missing after {web_searches(steps)} web searches, and the rule is at least {MIN_WEB}")
     if PREDICT.search(question) and not re.search(r"(?:cannot|can't|not possible to|unable to) (?:be )?(?:predict|say who)", answer, re.I):
         problems.append("the question asks for a prediction, and the answer does not say that is not possible")
     if ASKS_NUMBER.search(question) and not missing and not re.search(r"\d", text):
