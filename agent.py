@@ -2,6 +2,7 @@
 
     search_docs    funding calls, UCSF profiles and the IGHS global partner list
     search_videos  what was said in IGHS talks, with a link to the moment
+    find_people    for each requirement: global partners, then UCSF profiles, then talks
     search_web     Tavily or SerpApi, whichever key is set
     score_team     code checks every quote and adds up the evidence score (checks.py)
     check_status   code, not the model, decides done / partial / failed (checks.py)
@@ -29,7 +30,7 @@ from search_index import search
 
 load_dotenv()
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODEL_NAME = os.environ.get("MODEL", "gemini-flash-latest")
+MODEL_NAME = os.environ.get("MODEL", "gemini-3.5-flash-lite")
 # A name with a slash (openai/...) goes through LiteLLM. Otherwise it is Gemini, which waits and retries when busy.
 MODEL = LiteLlm(model=MODEL_NAME) if "/" in MODEL_NAME else Gemini(
     model=MODEL_NAME, retry_options=types.HttpRetryOptions(attempts=5, initial_delay=5, max_delay=60))
@@ -69,6 +70,29 @@ def search_docs(query: str, group: str = "all") -> str:
     return "\n\n".join(f"[{h['file']} | {h['section']} | {h['link']}]\n{h['text']}" for h in hits) or "No results found."
 
 
+def find_people(requirements: list[str]) -> str:
+    """Find people for a funding call. Always use this to suggest people or a team.
+
+    requirements: 3 to 6 short phrases for the expertise the call needs, such as "tuberculosis care".
+    For each requirement it searches IGHS global partners first, then UCSF profiles, then recorded talks."""
+    out = []
+    try:
+        for need in requirements[:6]:
+            out.append(f"##### REQUIREMENT: {need}")
+            for label, hits in (("GLOBAL PARTNERS", search(need, "doc", k=5, group="partners")),
+                                ("UCSF PROFILES", search(need, "doc", k=5, per_file=1, group="profiles"))):
+                out.append(f"--- {label}")
+                out += [f"[{h['file']} | {h['section']} | {h['link']}]\n{h['text']}" for h in hits]
+            out.append("--- TALKS (the speakers are candidates too)")
+            for h in search(need, "video", k=2, per_file=1):
+                line = h["lines"][0]
+                out.append(f"[talk: {h['title']} | speaker: {h['speaker']} | date: {h['date']} | https://youtu.be/{h['id']}?t={line['start']}]\n"
+                           + " ".join(l["text"] for l in h["lines"]))
+    except Exception as error:
+        return f"Search error: {type(error).__name__}: {error}"
+    return "\n\n".join(out)
+
+
 def search_videos(query: str) -> str:
     """Search what was said in recorded IGHS talks. Each line has a link that opens the talk at that second.
 
@@ -81,7 +105,8 @@ def search_videos(query: str) -> str:
     for h in hits:
         lines = "\n".join(f"https://youtu.be/{h['id']}?t={l['start']} ({l['start'] // 60}:{l['start'] % 60:02d}) {l['text']}" for l in h["lines"])
         out.append(f"[talk: {h['title']} | speaker: {h['speaker']} | date: {h['date']}]\n{lines}")
-    return "\n\n".join(out) or "No results found."
+    note = 'Give each fact as a short quote of up to 25 words, copied exactly, then the link of the line it starts on.\n\n'
+    return note + "\n\n".join(out) if out else "No results found."
 
 
 # ---------------------------------------------------------------- given: the web
@@ -127,15 +152,18 @@ Finding things
 
 Naming sources
 - After each fact, name its source: the file name, the talk's link at that moment, or the page's URL.
-- For a talk, quote one sentence word for word in quotation marks, and link to the line where it starts.
+- For a talk, quote the words exactly as captioned, in quotation marks, then give the link of the line where the
+  quote starts. Every talk link needs its own quote.
 - When an answer uses more than one kind of source, say which part came from which.
 
 Suggesting people
-- First find what the call requires, and who is allowed to lead. Then search for people for each requirement,
-  among IGHS and its global partners first, then wider UCSF.
-- Call score_team before naming a team. Suggest only people it accepted, at most 10, in its order, with their score,
-  the requirement each one meets, the quote, the source, and "full profile" or "short profile".
-- Say who could lead and who could support, and list every requirement nobody meets.
+- First search the call for the expertise it requires and who is allowed to lead.
+- Then call find_people with those requirements, and score_team with every good match from its results: global
+  partners, UCSF people and talk speakers. Match one person to several requirements when the evidence is
+  there, with a different quote for each that mentions that requirement. Fix rejected matches once, or drop them.
+- Name only people score_team accepted, at most 10, in its order. For each: score, country, requirements met, quote,
+  source, and "full profile" or "short profile".
+- Say who could lead, based on where they work, and who could support. List every requirement nobody meets.
 - If sources disagree about where someone works now, say so and give the dates.
 - Never predict who will win.
 
@@ -150,7 +178,7 @@ agent = Agent(
     name="faculty_finder",
     model=MODEL,
     instruction=INSTRUCTION,
-    tools=[search_docs, search_videos, search_web, score_team],  # Part B: add sql_tools
+    tools=[search_docs, search_videos, search_web, find_people, score_team],  # Part B: add sql_tools
 )
 
 
@@ -170,8 +198,9 @@ async def ask(question: str) -> dict:
                     if step["tool"] == part.function_response.name and not step["result"]:
                         step["result"] = str(part.function_response.response)
                         break
-            elif part.text and not part.thought:
-                answer = part.text.strip()
+        texts = [p.text for p in (event.content and event.content.parts) or [] if p.text and not p.thought]
+        if texts and event.author != "user":
+            answer = "".join(texts).strip()      # Gemini can split one reply into several parts: keep them all
     await runner.close()
     status, reason = check_status(answer, steps)
     return {"question": question, "answer": answer, "steps": steps, "status": status, "reason": reason}

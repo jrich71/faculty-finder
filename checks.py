@@ -6,14 +6,32 @@ import os
 import re
 import unicodedata
 from functools import lru_cache
+from typing import Literal
+
+from pydantic import BaseModel, Field
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-POINTS = {"work": 3, "stated": 2, "keyword": 1}
+EVIDENCE = ("work", "stated", "keyword")
+
+
+class Match(BaseModel):
+    """One person meeting one requirement."""
+    person: str = Field(description="Full name")
+    requirement: str = Field(description="Copied exactly from the requirements list")
+    evidence: Literal["work", "stated", "keyword"] = Field(
+        description="work: a grant, publication, project or talk. stated: bio, interests or country. keyword: only a related word")
+    quote: str = Field(description="4 to 30 words in a row, copied exactly from one passage")
+    source: str = Field(description="The file name of that passage, or the talk's link")
 
 
 def plain(text):
-    text = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode()
-    return " ".join(re.findall(r"[a-z0-9%$]+", text.lower()))
+    """Lower case, no punctuation, and without "um", "uh" or a word said twice in a row."""
+    text = unicodedata.normalize("NFKD", str(text).replace("’", "'")).encode("ascii", "ignore").decode()
+    out = []
+    for w in re.findall(r"[a-z0-9%$]+", text.lower()):
+        if w not in ("um", "uh") and (not out or w != out[-1]):
+            out.append(w)
+    return " ".join(out)
 
 
 @lru_cache(1)
@@ -26,6 +44,57 @@ def sources():
         v = json.load(open(path, encoding="utf-8"))
         out[v["id"]] = plain(v["title"] + " " + v["speaker"] + " " + " ".join(s["text"] for s in v["segments"]))
     return out
+
+
+@lru_cache(1)
+def shown_in_work():
+    """The parts of each profile that list real work: grants and publications."""
+    from search_index import load_passages
+    out = {}
+    for p in load_passages():
+        if p["file"].startswith("profile-") and p["section"].split()[0] in ("funding", "publications"):
+            out[p["file"]] = out.get(p["file"], "") + " " + plain(p["text"])
+    return out
+
+
+# Words too general to show that a quote is about a requirement ("prevention" could be of anything).
+GENERAL = set("""a an and or the of in on for to with at by from people person study studies research researcher health
+    healthcare global care clinical prevention treatment services service delivery program programs experience expertise
+    capacity work working based level low middle high income country countries international team training
+    development management science sciences medicine medical public""".split())
+SAME = [("tb", "tuberculosis"), ("hcv", "hepatitis"), ("ai", "artificial"), ("pregnancy", "maternal", "perinatal", "antenatal"),
+        ("anesthesia", "anaesthesia"), ("surgery", "surgical"), ("economics", "economic", "cost", "financing"),
+        ("digital", "informatics", "mhealth"), ("implementation", "implement"), ("evaluation", "evaluating", "trial")]
+
+
+def on_topic(requirement, quote):
+    """Does the quote mention what the requirement is about, or a close synonym?"""
+    need = [w for w in plain(requirement).split() if w not in GENERAL] or plain(requirement).split()
+    wanted = set(need) | {s for group in SAME for s in group if set(group) & set(need)}
+    return any(q == w or (len(w) > 4 and q[:5] == w[:5]) for q in quote.split() for w in wanted)
+
+
+def points_for(evidence, key, quote):
+    """Where the quote comes from sets the points, not the AI. The AI can only lower them to 1 (keyword)."""
+    if evidence == "keyword":
+        return 1
+    is_talk = not key.endswith(".txt")
+    return 3 if is_talk or quote in shown_in_work().get(key, "") else 2
+
+
+@lru_cache(1)
+def captions():
+    out = {}
+    for path in glob.glob(os.path.join(HERE, "data", "videos", "*.json")):
+        v = json.load(open(path, encoding="utf-8"))
+        out[v["id"]] = v["segments"]
+    return out
+
+
+def said_near(video, start, quotes, before=5, after=25):
+    """Does one of the quotes begin in the talk close to this second?"""
+    near = plain(" ".join(s["text"] for s in captions().get(video, []) if start - before <= s["start"] <= start + after))
+    return any(" ".join(q.split()[:6]) in near for q in quotes if len(q.split()) >= 3)
 
 
 def source_key(source):
@@ -51,39 +120,33 @@ def partner_entry(person):
     return ""
 
 
-def score_team(requirements_json: str, matches_json: str) -> str:
+def score_team(requirements: list[str], matches: list[Match]) -> str:
     """Check and score suggested people for a funding call. Call this once, before you name a team.
 
-    requirements_json: a JSON list of the call's expertise requirements, 3 to 6 short strings.
-    matches_json: a JSON list of objects, one for each person and requirement they match:
-        {"person": "full name", "requirement": "copied exactly from the list",
-         "evidence": "work" (a grant, publication, project or talk), "stated" (bio, interests or country)
-                     or "keyword" (only a related word appears),
-         "quote": "6 to 30 words copied exactly from the source", "source": "file name or talk link"}
+    requirements: the same list you gave find_people.
+    matches: one entry for each person and requirement they meet.
     Returns up to 10 people with scores, the matches that were rejected, and requirements nobody meets.
     """
-    try:
-        requirements, matches = json.loads(requirements_json), json.loads(matches_json)
-        assert isinstance(requirements, list) and requirements and isinstance(matches, list)
-    except (ValueError, AssertionError):
-        return "Error: both arguments must be JSON lists."
+    if not requirements or not matches:
+        return "Error: give the requirements and at least one match."
     people, rejected = {}, []
     for m in matches:
-        m = m if isinstance(m, dict) else {}
+        m = m if isinstance(m, dict) else m.model_dump()
         person, need, quote = str(m.get("person", "")), m.get("requirement"), plain(m.get("quote", ""))
         key = source_key(str(m.get("source", "")))
         body = partner_entry(person) if key.startswith("ighs-global") else sources().get(key, "")
         why = ("unknown requirement" if need not in requirements else
-               "unknown evidence type" if m.get("evidence") not in POINTS else
+               "unknown evidence type" if m.get("evidence") not in EVIDENCE else
                "source not found, or the person is not in it" if not body or not surname(person) or surname(person) not in body else
                "quote too short" if len(quote.split()) < 3 else
-               "quote is not in the source" if quote not in body else "")
+               "quote is not in the source" if quote not in body else
+               "the quote does not mention this requirement" if not on_topic(need, quote) else "")
         if why:
             rejected.append(f"{person or '?'} / {need}: {why}")
             continue
         entry = people.setdefault(plain(person.split(",")[0]), {"name": person, "needs": {}, "files": set()})
         entry["files"].add(key)
-        points = POINTS[m["evidence"]]
+        points = points_for(m["evidence"], key, quote)
         if points > entry["needs"].get(need, (0,))[0]:
             entry["needs"][need] = (points, m["quote"], m["source"])
     ranked = sorted(people.values(), key=lambda p: -sum(n[0] for n in p["needs"].values()))[:10]
@@ -111,7 +174,9 @@ def check_status(answer: str, steps: list[dict]) -> tuple[str, str]:
         return "failed", "no answer"
     answer = answer.replace("’", "'")
     results = "\n".join(s["result"] for s in steps)
-    read, body = plain(results), results.replace("\\n", "\n").replace("&amp;", "&")
+    body = results.replace("\\n", "\n").replace("\\'", "'").replace("&amp;", "&")
+    read = plain(body)
+    in_quotes = [a or b for a, b in re.findall(r'"([^"]*)"|“([^”]*)”', answer)]
     if not steps:
         return "failed", "answered without looking anything up"
     errors = [s["tool"] for s in steps if re.search(r"(?:Search error|^Error|'result': [\"']Error|not built yet)", s["result"])]
@@ -126,10 +191,14 @@ def check_status(answer: str, steps: list[dict]) -> tuple[str, str]:
     problems += [f"file not in any result: {f}" for f in files if f not in body]
     if not urls and not files:
         problems.append("no source is named")
-    for quote in re.findall(r"[\"“]([^\"“”]{25,}?)[\"”]", answer):
+    for quote in (q for q in in_quotes if len(q) >= 25):
         pieces = [plain(p) for p in re.split(r"\.\.\.|…|\[[^\]]*\]", quote)]
         if any(p and p not in read for p in pieces):
             problems.append(f"quote not in any result: {quote[:60]}")
+    quoted = [plain(q) for q in in_quotes]
+    for video, start in sorted({(v, int(t)) for u in urls for v, t in re.findall(r"youtu\.be/([\w-]{11})\?t=(\d+)", u)}):
+        if not said_near(video, start, quoted):
+            problems.append(f"no quote matches the talk at {start // 60}:{start % 60:02d}")
     asked = " ".join(json.dumps(s["args"]) for s in steps if s["tool"] != "score_team")
     text = re.sub(r"https?://\S+|\b\d{1,2}:\d{2}(?::\d{2})?\b|(?m:^\s*\d+[.)])", " ", answer)
     text = re.sub(r"\b(?:%s)\S*" % "|".join(map(re.escape, files)), " ", text) if files else text
@@ -139,8 +208,12 @@ def check_status(answer: str, steps: list[dict]) -> tuple[str, str]:
             problems.append(f"number not in any result: {number}")
     if errors:
         problems.append("a tool failed: " + ", ".join(sorted(set(errors))))
-    if any(s["tool"] == "score_team" and "Rejected, do not use" in s["result"] for s in steps[-1:]):
-        problems.append("some suggested matches were rejected")
+    if any(s["tool"] == "find_people" for s in steps):
+        scored = [s["result"] for s in steps if s["tool"] == "score_team" and "Scores are out of" in s["result"]]
+        if not scored:
+            problems.append("people were suggested without a score")
+        elif "Requirements nobody meets: none" not in scored[-1]:
+            problems.append("some requirements have nobody")
     missing = bool(MISSING.search(answer))
     if missing and not urls and not files:
         return "failed", "it says it did not find the answer"
