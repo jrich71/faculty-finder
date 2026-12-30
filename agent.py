@@ -30,16 +30,29 @@ from search_index import search
 
 load_dotenv()
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODEL_NAME = os.environ.get("MODEL", "gemini-3.5-flash-lite")
-# A name with a slash (openai/...) goes through LiteLLM. Otherwise it is Gemini, which waits and retries when busy.
-MODEL = LiteLlm(model=MODEL_NAME) if "/" in MODEL_NAME else Gemini(
-    model=MODEL_NAME, retry_options=types.HttpRetryOptions(attempts=5, initial_delay=5, max_delay=60))
+# Tried in this order. Each question is answered start to finish by one model, and the report says which.
+MODELS = [os.environ.get("MODEL", "gemini-3.5-flash-lite"),
+          os.environ.get("BACKUP_MODEL", "gemini-3.1-flash-lite"),
+          os.environ.get("CLAUDE_MODEL", "anthropic/claude-haiku-5-5")]      # skipped until ANTHROPIC_API_KEY is set
+
+
+def key_name(model):
+    return model.split("/")[0].upper() + "_API_KEY" if "/" in model else "GOOGLE_API_KEY"
+
+
+def usable_models():
+    return [m for m in MODELS if os.environ.get(key_name(m))]
 
 
 def check_key():
-    key = "GOOGLE_API_KEY" if "/" not in MODEL_NAME else MODEL_NAME.split("/")[0].upper() + "_API_KEY"
-    if not os.environ.get(key):
-        sys.exit(f"Set {key} in .env first.")
+    if not usable_models():
+        sys.exit("Set GOOGLE_API_KEY in .env first.")
+
+
+def load_model(name):
+    """A name with a slash (anthropic/...) goes through LiteLLM. Otherwise it is Gemini, which waits and retries when busy."""
+    return LiteLlm(model=name) if "/" in name else Gemini(
+        model=name, retry_options=types.HttpRetryOptions(attempts=3, initial_delay=3, max_delay=20))
 
 
 def tracing():
@@ -175,22 +188,39 @@ Being honest
 - Do not give out email addresses or phone numbers.
 Keep answers short."""
 
-agent = Agent(
-    name="faculty_finder",
-    model=MODEL,
-    instruction=INSTRUCTION,
-    tools=[search_docs, search_videos, search_web, find_people, score_team],  # Part B: add sql_tools
-)
+def make_agent(model):
+    return Agent(
+        name="faculty_finder",
+        model=load_model(model),
+        instruction=INSTRUCTION,
+        tools=[search_docs, search_videos, search_web, find_people, score_team],  # Part B: add sql_tools
+    )
 
 
 # ---------------------------------------------------------------- run one question
 
 async def ask(question: str) -> dict:
-    runner = InMemoryRunner(node=agent, app_name="assistant")
+    """Answer with the first model that works. A backup starts the question again from the beginning."""
+    problems = []
+    for model in usable_models():
+        try:
+            result = await asyncio.wait_for(ask_model(question, model), 150)
+            return {**result, "model": model, "skipped": problems}
+        except Exception as error:
+            problems.append(f"{model}: {type(error).__name__}: {str(error)[:150]}")
+            print(f"   {model} did not work ({type(error).__name__}), trying the next model", flush=True)
+    return {"question": question, "answer": "", "steps": [], "status": "failed", "model": "none",
+            "reason": "no model was available", "skipped": problems}
+
+
+async def ask_model(question: str, model: str) -> dict:
+    runner = InMemoryRunner(node=make_agent(model), app_name="assistant")
     session = await runner.session_service.create_session(app_name="assistant", user_id="student")
     message = types.Content(role="user", parts=[types.Part(text=question)])
     steps, answer = [], ""
     async for event in runner.run_async(user_id="student", session_id=session.id, new_message=message):
+        if getattr(event, "error_code", None):
+            raise RuntimeError(f"{event.error_code}: {event.error_message}")
         for part in (event.content and event.content.parts) or []:
             if part.function_call:
                 steps.append({"tool": part.function_call.name, "args": dict(part.function_call.args or {}), "result": ""})
@@ -203,6 +233,8 @@ async def ask(question: str) -> dict:
         if texts and event.author != "user":
             answer = "".join(texts).strip()      # Gemini can split one reply into several parts: keep them all
     await runner.close()
+    if not answer:
+        raise RuntimeError("the model returned no answer")
     status, reason = check_status(answer, steps)
     return {"question": question, "answer": answer, "steps": steps, "status": status, "reason": reason}
 
@@ -213,4 +245,4 @@ if __name__ == "__main__":
     result = asyncio.run(ask(" ".join(sys.argv[1:]) or "What tables do I have?"))
     for step in result["steps"]:
         print(f"\n> {step['tool']}({step['args']})\n{step['result'][:400]}")
-    print(f"\n{result['answer']}\n\nStatus: {result['status']} ({result['reason']})")
+    print(f"\n{result['answer']}\n\nStatus: {result['status']} ({result['reason']})\nModel: {result['model']}")

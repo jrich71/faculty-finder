@@ -24,12 +24,14 @@ async def main(ids):
         sys.exit("No questions.json yet: run `cp questions.example.json questions.json`, then write your own.")
     questions = json.load(open(path))
     questions = [q for q in questions if not ids or q["id"] in ids]
-    results = []
-    for q in questions:
-        print(f"{q['id']}: {q['question']}")
-        r = await ask(q["question"])
-        results.append({**q, **r})
-        print(f"   {r['status']} · tools: {', '.join(s['tool'] for s in r['steps']) or 'none'}")
+    three_at_a_time = asyncio.Semaphore(3)
+
+    async def run(q):
+        async with three_at_a_time:
+            r = await ask(q["question"])            # a model error is recorded as failed; it never stops the run
+            print(f"{q['id']} {r['status']} · {r['model']} · tools: {', '.join(s['tool'] for s in r['steps']) or 'none'}", flush=True)
+            return {**q, **r}
+    results = await asyncio.gather(*(run(q) for q in questions))
 
     os.makedirs(os.path.join(HERE, "reports"), exist_ok=True)
     stamp = time.strftime("%Y%m%d-%H%M")
@@ -37,9 +39,9 @@ async def main(ids):
     json.dump(results, open(base + ".json", "w"), indent=2)
     clean = lambda s: " ".join(str(s).split()).replace("|", "\\|")
     rows = [f"| {r['id']} | {r['source']} | {clean(r['question'])} | {clean(r['expected'])} | {clean(r['answer'])} | "
-            f"{', '.join(s['tool'] for s in r['steps'])} | {r['status']}: {clean(r['reason'])} |  |  |" for r in results]
-    head = ("| id | source | question | expected | answer | tools | status | Correct? | Right moment? |\n"
-            "|---|---|---|---|---|---|---|---|---|")
+            f"{', '.join(s['tool'] for s in r['steps'])} | {r['status']}: {clean(r['reason'])} | {r['model']} |  |  |" for r in results]
+    head = ("| id | source | question | expected | answer | tools | status | model | Correct? | Right moment? |\n"
+            "|---|---|---|---|---|---|---|---|---|---|")
     open(base + ".md", "w").write(f"# Run {stamp}\n\n{head}\n" + "\n".join(rows) + "\n")
     print(f"\nWrote {base}.md and .json")
 
